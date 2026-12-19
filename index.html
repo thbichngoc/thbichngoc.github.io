@@ -1,25 +1,25 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-l="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hong Bich Ngoc Tran · Marketing Portfolio</title>
-<meta name="claude:search" content="A one-page English marketing portfolio website for an entry-level marketer, built like a bold editorial magazine. Visitors browse an introduction with photos, an experience timeline with highlighted numbers, five case studies that each have their own brand colour with large galleries of posts, slides, videos and a mock store website, a research study with a model diagram, creative videos, a dark personal section about gaming, concerts, baking, cafés and travel postcards, a testimonial and contact details. The section menu stays pinned at the top while scrolling. Also known as an online CV or personal resume site.">
+<meta name="claude:search" content="A bilingual English and Vietnamese one-page marketing portfolio website for an entry-level marketer, styled like a bold editorial magazine. Flag buttons switch the language. Visitors browse an introduction with graduation photos, an experience timeline with highlighted numbers and screenshots, five colour-coded case studies with galleries, videos and a mock store website, a research model diagram, a university club memories section, creative videos and photo series with tool logos, a dark personal section about gaming, concerts, baking, painting, tutoring, writing and travel postcards, a testimonial and contact details. The section menu stays pinned at the top. Also known as an online CV or personal resume site.">
+<script>try{const q=new URLSearchParams(location.search).get('lang');const l=q||localStorage.getItem('lang');if(l==='vi'||l==='en'){document.documentElement.dataset.l=l;document.documentElement.lang=l}}catch(e){}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..900,0..100,0..1;1,9..144,400..900,0..100,0..1&family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Pinyon+Script&display=swap">
 <style>
-/* VOICE: bold, confident, editorial — a marketer's personal magazine that a recruiter remembers
-   IDEA: each case study is its own magazine feature in its client's colours; numbers set like cover lines
-   PICTURE: real work at large size everywhere — portrait cover, phones of posts, slide spreads, videos, a mock store
-   COLOUR and TYPE: wine red (matches the CV) for the frame, one signature colour per case; Fraunces heavy + italic for voice, Be Vietnam Pro for reading
-   LAYOUT: pinned menu; wine cover; full-bleed coloured case bands; dark personal bento with travel postcards; wine contact band */
-:root{color-scheme:light dark;--paper:light-dark(#fbf7f5,#130b0e);--ink:light-dark(#1e1515,#f6ecee);--mute:light-dark(#5e4f53,#c2afb4);--wine:light-dark(#7a1d39,#4a1222);--wtx:light-dark(#7a1d39,#f2a9bc);--gold:light-dark(#9c6c1f,#e6bd66);--blush:light-dark(#f4e5e8,#22141a);--line:light-dark(#e5d3d7,#3b2a30);--card:light-dark(#fff,#1c1216);--hl:light-dark(#f6cfd9,#6b2238)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+/* VOICE: bold, confident, editorial: a marketer's personal magazine that a recruiter remembers
+   IDEA: each case is its own feature in its client's colours; numbers set like cover lines
+   PICTURE: real work at large size: portrait cover, phones of posts, slide spreads, videos, a mock store, club memories
+   COLOUR and TYPE: wine red (matches the CV) frame, one signature colour per case; Fraunces heavy + italic, Be Vietnam Pro for reading (both cover Vietnamese)
+   LAYOUT: pinned menu with language flags; wine cover; full-bleed coloured case bands; blue club band; dark personal bento with travel postcards; wine contact */
+:root{color-scheme:light dark;--paper:light-dark(#fbf7f5,#130b0e);--ink:light-dark(#1e1515,#f6ecee);--mute:light-dark(#5e4f53,#c2afb4);--wine:light-dark(#7a1d39,#4a1222);--wtx:light-dark(#7a1d39,#f2a9bc);--gold:light-dark(#9c6c1f,#e6bd66);--blush:light-dark(#f4e5e8,#22141a);--line:light-dark(#e5d3d7,#3b2a30);--card:light-dark(#fff,#1c1216);--hl:light-dark(#f6cfd9,#6b2238);--top:68px}
+html[data-l=en] span[lang=vi],html[data-l=vi] span[lang=en]{display:none!important}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:78px}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--top) + 10px)}
 body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.65 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3,h4,.serif,.kick,.quote,.quote2,.pull,.lines b,.metric b,.cstats b,.big b,.glabel,.when,.role,.mail,blockquote,.cols h4,.tile .who,.duo figcaption,#lbcap,.pc figcaption,.obcard,.brand{font-variation-settings:"WONK" 0,"SOFT" 30}
-h1,h2,h3,h4,.serif{font-family:Fraunces,Georgia,serif;font-optical-sizing:auto;line-height:1.02;text-wrap:balance;margin:0}
+h1,h2,h3,h4{font-family:Fraunces,Georgia,serif;font-optical-sizing:auto;font-variation-settings:"WONK" 0,"SOFT" 30;line-height:1.04;text-wrap:balance;margin:0}
 h2{font-size:clamp(40px,5.6vw,68px);font-weight:750;letter-spacing:-.02em}
 h2 i,h3 i{font-weight:500}
 h3{font-size:30px;font-weight:700;letter-spacing:-.01em}
@@ -38,59 +38,77 @@ mark{background:linear-gradient(transparent 56%,var(--hl) 56%);color:inherit;fon
 a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:8px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:16px 0 0;padding:0}
 .chips li{font-size:14.5px;font-weight:600;padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card)}
+.ext{font-weight:700;color:var(--wtx);text-underline-offset:3px}
 /* pinned menu */
 .top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;align-items:center;gap:18px;padding:0 max(5vw,18px);height:68px}
-.brand{font:700 22px Fraunces,serif;text-decoration:none;white-space:nowrap;letter-spacing:-.01em}
+.top .wrap{display:flex;align-items:center;gap:16px;padding:0 max(3vw,18px);height:68px;max-width:1400px}
+.brand{flex:none;font:700 22px Fraunces,serif;text-decoration:none;white-space:nowrap;letter-spacing:-.01em}
 .brand i{font-weight:500;color:var(--wtx)}
 .menu{display:flex;gap:2px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
 .menu::-webkit-scrollbar{display:none}
-.menu a{flex:none;text-decoration:none;font-weight:600;font-size:15px;padding:9px 13px;border-radius:999px;color:var(--mute);transition:color .2s,background .2s}
+.menu a{flex:none;text-decoration:none;font-weight:600;font-size:15px;padding:9px 12px;border-radius:999px;color:var(--mute);transition:color .2s,background .2s}
 .menu a:hover{color:var(--ink)}
 .menu a.on{color:var(--paper);background:var(--ink)}
+.lang{flex:none;display:flex;gap:4px;padding:4px;border-radius:999px;background:var(--blush)}
+.lang button{display:flex;align-items:center;gap:6px;height:36px;padding:0 10px;border:0;border-radius:999px;background:none;color:var(--mute);font:700 13px "Be Vietnam Pro",sans-serif;cursor:pointer}
+.lang svg{width:22px;height:15px;border-radius:3px;box-shadow:0 0 0 1px #0000001f}
+.lang button[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:0 2px 8px #1e15151f}
 .hire{flex:none;min-height:44px;padding:0 20px;background:var(--wine);border-color:var(--wine);color:#fff}
 .hire:hover{background:var(--wine);filter:brightness(1.15)}
 /* cover */
-.cover{background:var(--wine);color:#fbeff2;padding-top:clamp(36px,4.5vw,64px);position:relative;overflow:hidden}
-.cover::before{content:"";position:absolute;width:820px;height:820px;border-radius:50%;border:1px solid #ffffff1c;left:50%;top:30px;translate:-50% 0}
-.cover h1{white-space:nowrap;font-size:clamp(48px,13.2vw,190px);font-weight:900;line-height:.84;text-align:center;letter-spacing:-.035em;position:relative;text-transform:uppercase}
-.cover h1 i{font-weight:600;color:#f1c873}
-.issue{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:15px;font-weight:500;color:#ecd0d7;border-bottom:1px solid #ffffff33;padding-bottom:14px;margin-bottom:clamp(24px,3vw,40px)}
-.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.85fr) minmax(0,1fr);gap:clamp(20px,3vw,48px);align-items:end;margin-top:22px;position:relative}
-.frame{margin-top:-64px}
+.cover{background:var(--wine);color:#fbeff2;padding-top:clamp(30px,4vw,56px);position:relative;overflow:hidden}
+.cover::before{content:"";position:absolute;width:900px;height:900px;border-radius:50%;border:1px solid #ffffff1c;left:50%;top:40px;translate:-50% 0}
+.issue{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:15px;font-weight:500;color:#ecd0d7;border-bottom:1px solid #ffffff33;padding-bottom:14px;margin-bottom:clamp(14px,2vw,28px);position:relative}
+.nameplate{text-align:center;position:relative}
+.hi{display:block;font:clamp(34px,4.4vw,60px)/1 "Pinyon Script",cursive;color:#f1c873;margin-bottom:-.1em}
+.cover h1{font-size:clamp(110px,25vw,330px);font-weight:900;line-height:.86;letter-spacing:-.02em;color:#fff6f8;text-shadow:.03em .03em 0 #e8507f,.06em .06em 0 #f1c873}
+.fullname{display:inline-block;margin-top:clamp(22px,2.4vw,32px);font-weight:700;font-size:clamp(13px,1.4vw,17px);letter-spacing:.2em;text-transform:uppercase;color:#fbeff2;border:1.5px solid #ffffff59;border-radius:999px;padding:8px 20px}
+.cgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.85fr) minmax(0,1fr);gap:clamp(20px,3vw,48px);align-items:end;margin-top:clamp(28px,3.5vw,48px);position:relative}
 .intro .role{font:italic 600 clamp(28px,2.6vw,36px)/1.12 Fraunces,serif;color:#f1c873;margin-bottom:14px}
 .intro p{color:#f6e3e8;font-size:18px}
 .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
 .portrait{aspect-ratio:3/4;border-radius:999px 999px 22px 22px;overflow:hidden;box-shadow:0 30px 60px #0000004d;border:6px solid #fbeff2;background:#e7aebd}
-.portrait img{width:100%;height:100%;object-fit:cover;object-position:71% 60%}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:45% 40%}
 .lines{list-style:none;margin:0;padding:0}
 .lines li{padding:12px 0;border-top:1px solid #ffffff33}
-.lines b{display:block;font:800 clamp(46px,4.4vw,58px)/1 Fraunces,serif;color:#f1c873;letter-spacing:-.02em}
+.lines b{display:block;font:800 clamp(44px,4.2vw,56px)/1 Fraunces,serif;color:#f1c873;letter-spacing:-.02em}
 .lines span{font-size:15.5px;color:#f6e3e8}
 /* reveal */
 .js .rv{opacity:0;translate:0 26px;transition:opacity .8s ease,translate .8s ease}
 .js .rv.in{opacity:1;translate:0 0}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .rv{opacity:1;translate:0 0;transition:none}}
-/* clickable images + video */
+/* images, videos */
 .shot{display:block;width:100%;padding:0;border:0;background:var(--blush);cursor:zoom-in;border-radius:18px;overflow:hidden;position:relative}
 .shot img{width:100%;height:100%;object-fit:cover;transition:scale .5s ease}
 .shot:hover img{scale:1.035}
+.shot.x{display:none}
 .cap{font-size:15px;color:var(--mute);margin-top:10px;line-height:1.4;font-weight:500}
-video{display:block;width:100%;height:100%;background:#000;object-fit:contain}
-.vid{position:relative;border-radius:18px;overflow:hidden;background:#111}
-.vid .shot{height:100%;border-radius:0;background:#111}
-.vid .shot img{object-fit:contain}
+video{display:block;width:100%;height:100%;background:#000;object-fit:cover;border-radius:inherit}
+.vbox{border-radius:20px;overflow:hidden;background:#000;box-shadow:0 24px 50px #0000002e}
+.vbox.w{aspect-ratio:16/9}.vbox.w video{object-fit:contain}
+.yt{position:relative;border-radius:20px;overflow:hidden;background:#000;box-shadow:0 24px 50px #0000002e}
+.yt.w{aspect-ratio:16/9}.yt.v{aspect-ratio:9/16}
+.yt img{width:100%;height:100%;object-fit:cover}
+.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.play{position:absolute;inset:0;margin:auto;width:84px;height:84px;border-radius:50%;border:0;background:#ff0033;color:#fff;font-size:30px;cursor:pointer;box-shadow:0 10px 30px #0006;display:grid;place-items:center;padding-left:6px;transition:scale .2s}
+.play:hover{scale:1.08}
+.ytl{display:inline-block;margin-top:6px;font-weight:700;font-size:15px}
+.pframe{aspect-ratio:9/19.5;border:8px solid #1e1515;border-radius:32px;overflow:hidden;background:#fff}
+.pframe .shot{height:100%;border-radius:0;background:#fff}
+.pframe .shot img{object-position:top}
+.pframe.vid{background:#000}
+.more-n{position:absolute;inset:0;display:grid;place-items:center;background:#1e1515a6;color:#fff;font:800 26px Fraunces,serif;pointer-events:none}
 /* about */
 .about{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:center}
 .quote2{font:800 clamp(40px,5vw,64px)/1.02 Fraunces,serif;letter-spacing:-.02em}
 .quote2 em{font-style:italic;font-weight:500;color:var(--wtx)}
-.duo{position:relative;height:clamp(440px,48vw,600px)}
-.duo figure{position:absolute;margin:0;background:var(--card);padding:10px 10px 0;border-radius:18px;box-shadow:0 24px 50px #1e151524}
-.duo figure:first-child{left:0;top:0;width:58%;rotate:-3deg}
-.duo figure:last-child{right:0;bottom:0;width:62%;rotate:3deg}
-.duo .shot{border-radius:10px}
-.duo figure:first-child .shot{aspect-ratio:3/4}.duo figure:last-child .shot{aspect-ratio:4/3}
-.duo figcaption{font:italic 500 18px Fraunces,serif;padding:8px 4px 10px;color:var(--mute)}
+.trio{position:relative;height:clamp(520px,52vw,660px)}
+.trio figure{position:absolute;margin:0;background:var(--card);padding:10px 10px 0;border-radius:18px;box-shadow:0 24px 50px #1e151524}
+.trio .shot{border-radius:10px}
+.trio .f1{left:0;top:0;width:48%;rotate:-3deg;z-index:1}.trio .f1 .shot{aspect-ratio:3/4}
+.trio .f2{right:0;top:6%;width:56%;rotate:3deg}.trio .f2 .shot{aspect-ratio:4/3}
+.trio .f3{right:8%;bottom:0;width:58%;rotate:-1.5deg;z-index:2}.trio .f3 .shot{aspect-ratio:3/2}
+.trio figcaption{font:italic 500 17px Fraunces,serif;padding:8px 4px 10px;color:var(--mute)}
 .princ{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:64px}
 .princ div{background:var(--blush);border-radius:22px;padding:26px}
 .princ h3{font-size:30px;margin-bottom:10px;color:var(--wtx)}
@@ -101,7 +119,7 @@ video{display:block;width:100%;height:100%;background:#000;object-fit:contain}
 /* experience */
 .exp{background:var(--blush)}
 .tl{list-style:none;margin:44px 0 0;padding:0}
-.job{display:grid;grid-template-columns:190px minmax(0,1fr) 320px;gap:30px;padding:34px 0;border-top:1.5px solid var(--line)}
+.job{display:grid;grid-template-columns:180px minmax(0,1fr) 380px;gap:30px;padding:36px 0;border-top:1.5px solid var(--line)}
 .when{font:italic 600 24px/1.15 Fraunces,serif;color:var(--wtx)}
 .when small{display:block;font:600 14px "Be Vietnam Pro",sans-serif;color:var(--mute);margin-top:8px;font-style:normal}
 .job h3{font-size:34px}
@@ -109,28 +127,35 @@ video{display:block;width:100%;height:100%;background:#000;object-fit:contain}
 .job ul{margin:0;padding-left:20px;font-size:17.5px}
 .job ul li{margin:5px 0}
 .job .more{display:inline-block;margin-top:12px;font-weight:700;color:var(--wtx)}
-.jside{display:flex;flex-direction:column;gap:12px;align-items:flex-end}
+.jside{display:flex;flex-direction:column;gap:14px;align-items:flex-end}
 .metric{text-align:right}
 .metric b{display:block;font:800 64px/1 Fraunces,serif;color:var(--wtx);white-space:nowrap;letter-spacing:-.03em}
 .metric span{font-size:15px;font-weight:600;color:var(--mute)}
 .thumbs{display:flex;gap:10px;justify-content:flex-end;width:100%}
-.thumbs .shot{width:auto;flex:1;max-width:160px;aspect-ratio:3/4.4;border-radius:14px;border:1px solid var(--line)}
-.thumbs .shot.wide{max-width:320px;aspect-ratio:16/9}
+.thumbs .shot{flex:1;max-width:130px;aspect-ratio:3/4.4;border-radius:14px;border:1px solid var(--line);background:#fff}
+.thumbs .shot.wide{flex:2.2;max-width:none;aspect-ratio:16/10}
 .thumbs .shot img{object-position:top}
+.thumbs .pframe{width:170px;border-width:6px;border-radius:24px}
 /* cases */
 .chead{padding-bottom:10px}
 .case{--ct:var(--ink);--cm:var(--mute);background:light-dark(var(--t),var(--td));color:var(--ct);--hl:color-mix(in srgb,var(--a) 75%,transparent)}
 .case.dark{--ct:#f6eef0;--cm:#cdbfc4;background:var(--t)}
 .ctop{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:end}
 .ctag{display:inline-block;font-size:14.5px;font-weight:700;color:#fff;background:var(--c);padding:7px 14px;border-radius:999px;margin-bottom:18px}
+.lead-badge{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:15px;letter-spacing:.06em;text-transform:uppercase;background:var(--a);color:#1a0a0c;padding:7px 16px;border-radius:999px;margin:0 0 18px 8px;box-shadow:0 6px 18px #0000002a}
 .case h3.title{font-size:clamp(44px,5.4vw,76px);font-weight:850;letter-spacing:-.03em;line-height:.98}
 .case h3.title i{color:var(--c);font-weight:500}
 .case.dark h3.title i{color:var(--a)}
 .team{font-size:17px;font-weight:600;color:var(--cm);margin-top:14px}
+.team b{color:var(--ct)}
 .cstats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .cstats div{background:var(--c);color:#fff;border-radius:20px;padding:20px 22px}
 .cstats b{display:block;font:800 clamp(44px,4.6vw,62px)/1 Fraunces,serif;color:var(--a);letter-spacing:-.03em}
 .cstats span{display:block;margin-top:8px;font-size:15px;font-weight:600;line-height:1.35}
+.cstats .hero{grid-column:1/-1;display:flex;align-items:center;gap:18px}
+.cstats .hero b{font-size:clamp(56px,6vw,82px);flex:none}
+.cstats .hero span{margin:0;font-size:17px}
+.cstats .span{grid-column:1/-1}
 .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:44px}
 .cols>div{background:light-dark(#ffffffd9,#ffffff0d);border-radius:22px;padding:24px 26px;border-top:5px solid var(--c)}
 .case.dark .cols>div{background:#ffffff0f}
@@ -142,14 +167,13 @@ video{display:block;width:100%;height:100%;background:#000;object-fit:contain}
 .case.dark .pull{border-color:var(--a)}
 .glabel{font:italic 700 28px Fraunces,serif;margin:52px 0 16px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
 .glabel small{font:600 14.5px "Be Vietnam Pro",sans-serif;color:var(--cm)}
+.feature{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:28px;align-items:center}
+.feature h4{font:800 34px/1.05 Fraunces,serif;margin-bottom:10px}
+.feature p{color:var(--cm);font-size:17px}
 .proof{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
 .proof figure{margin:0}
-.pframe{aspect-ratio:9/19;border:8px solid #1e1515;border-radius:32px;overflow:hidden;background:#fff}
-.pframe .shot{height:100%;border-radius:0;background:#fff}
-.pframe .shot img{object-position:top}
-.pframe.vid{background:#000}
 .ai{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
-.ai .shot{aspect-ratio:1}
+.ai .shot{aspect-ratio:4/5}
 .phones{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 16px;scrollbar-width:thin}
 .phones figure{flex:none;width:230px;margin:0;scroll-snap-align:start}
 .arrows{display:flex;gap:8px}
@@ -159,23 +183,23 @@ video{display:block;width:100%;height:100%;background:#000;object-fit:contain}
 .slides figure:first-child{grid-column:1/-1}
 .slides .shot{aspect-ratio:16/9;background:#fff;box-shadow:0 18px 40px #0000001f}
 .slides .shot img{object-fit:contain}
-.slides.two{grid-template-columns:repeat(2,minmax(0,1fr))}
 .store{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .store figure{margin:0}
 .store .big{grid-column:1/-1}
-.store .shot,.store .vid{aspect-ratio:16/9;background:#000}
-.store .tall .shot{aspect-ratio:1/1.05;background:#f1dde4}
-.store .tall .shot img{object-position:top}
+.store .shot{aspect-ratio:16/9;background:#000}
+.pkrow{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:16px;align-items:start;margin-top:16px}
+.pkrow .mail .shot{height:min(560px,62vw);background:#f1dde4}
+.pkrow .mail .shot img{object-position:top}
 .tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
-.tools span{font-weight:600;font-size:15px;padding:8px 16px;border-radius:999px;background:#ffffff12;border:1.5px solid var(--c);color:#fff}
-.tools span b{color:var(--a)}
+.tools>span{font-weight:600;font-size:15px;padding:8px 16px;border-radius:999px;background:#ffffff12;border:1.5px solid var(--c);color:#fff}
+.tools b{color:var(--a)}
 .visit{margin-top:20px;background:var(--a);border-color:var(--a);color:#1a0a0c}
-.case figcaption.cap{color:var(--cm)}
+.case .cap{color:var(--cm)}
 .more2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:36px}
 .more2 article{border-radius:24px;overflow:hidden;background:var(--card);border:1px solid var(--line)}
 .more2 .art{aspect-ratio:16/8;display:grid;place-items:center;color:#fff;font:italic 700 44px Fraunces,serif;position:relative}
-.more2 .art .shot{position:absolute;inset:0;border-radius:0}
-.more2 .art.has{font-size:0}
+.more2 .art .shot{position:absolute;inset:0;border-radius:0;background:#fff}
+.more2 .art .shot img{object-fit:contain}
 .more2 .body{padding:22px 26px 26px;border-top:5px solid var(--c)}
 .more2 h3{font-size:30px;margin-bottom:8px}
 .more2 p{color:var(--mute);margin:0;font-size:17px}
@@ -186,32 +210,85 @@ video{display:block;width:100%;height:100%;background:#000;object-fit:contain}
 .facts{margin:0}
 .facts div{display:grid;grid-template-columns:110px minmax(0,1fr);gap:14px;padding:12px 0;border-bottom:1px solid var(--line);font-size:16.5px}
 .facts dt{color:var(--mute)}.facts dd{margin:0;font-weight:600}
-.model{margin-top:44px;display:grid;grid-template-columns:minmax(0,1fr) 250px 200px;gap:28px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:26px;padding:clamp(18px,3vw,36px)}
-.fig{position:relative;height:340px}.fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
-.n rect{fill:var(--blush);stroke:var(--line)}.n text{fill:var(--ink);font:700 15.5px "Be Vietnam Pro",sans-serif}.n .sub{fill:var(--mute);font-size:13px;font-weight:600}
-.n.y rect{fill:var(--wine);stroke:none}.n.y text{fill:#fbeff2}.n.y .sub{fill:#f1c873}
-.arw{fill:var(--gold)}.edge{fill:none;stroke:var(--gold);stroke-width:2.5}
+.model{margin-top:44px;background:var(--card);border:1px solid var(--line);border-radius:26px;padding:clamp(18px,3vw,36px)}
+.mgrid{display:grid;grid-template-columns:minmax(0,1fr) 250px;gap:32px;align-items:center}
+.fig{height:420px;overflow-x:auto;overflow-y:hidden}
+.fig>svg{display:block;width:max(100%,740px);height:100%;overflow:visible}
+.n rect{stroke-width:2}.n text{font:700 15px "Be Vietnam Pro",sans-serif;fill:#1e1515}
+.n.dep text{fill:#fff}
+.n.mod rect{stroke-dasharray:6 5}
+.edge{fill:none;stroke:var(--gold);stroke-width:2.5}
+.edge.mod{stroke:var(--mute);stroke-dasharray:7 6}
+.hl{font:italic 700 15px Fraunces,serif;fill:var(--gold)}
+.arw{fill:var(--gold)}.arw2{fill:var(--mute)}
+.swipe{display:none;font-size:14px;color:var(--mute);font-weight:600}
 .big b{display:block;font:800 clamp(72px,7.5vw,100px)/1 Fraunces,serif;color:var(--wtx);letter-spacing:-.03em}
 .big p{color:var(--mute);font-size:16.5px;margin-top:10px}
+.big .paper{margin-top:18px;max-width:150px}
 .paper .shot{aspect-ratio:3/4;border:1px solid var(--line);background:#fff}
 .paper .shot img{object-position:top}
+.legend{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:16px;font-size:14.5px;color:var(--mute);font-weight:600}
+.legend>span{display:inline-flex;align-items:center;gap:8px}
+.legend i{width:26px;border-top:2.5px solid var(--gold)}
+.legend i.d{border-top:2.5px dashed var(--mute)}
+/* community (IU Buddy) */
+.club{background:#1631b8;color:#f3f5ff;position:relative;overflow:hidden;--hl:#ffd54a8c}
+.club::before{content:"";position:absolute;inset:0;background:radial-gradient(50% 60% at 100% 0,#7b3ff2aa,transparent 70%),radial-gradient(40% 50% at 0 100%,#ff5fa255,transparent 70%);pointer-events:none}
+.club .wrap{position:relative}
+.club .kick{color:#ffd54a}
+.club h2{font-size:clamp(44px,6.2vw,84px);font-weight:850}
+.club h2 i{color:#ffd54a}
+.club .lead{color:#d9defa}
+.chead2{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:end}
+.cnum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.cnum div{background:#ffffff14;border:1px solid #ffffff2e;border-radius:20px;padding:18px}
+.cnum b{display:block;font:800 clamp(40px,4vw,54px)/1 Fraunces,serif;color:#ffd54a}
+.cnum span{display:block;margin-top:6px;font-size:14.5px;font-weight:600;color:#e5e9ff;line-height:1.35}
+.cfeat{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(0,1fr);gap:24px;margin-top:48px;align-items:stretch}
+.cfeat .vbox{align-self:center}
+.press{background:#fff;color:#1e1515;border-radius:22px;padding:26px;display:flex;flex-direction:column;gap:10px}
+.press .src{font-weight:800;font-size:13.5px;letter-spacing:.12em;text-transform:uppercase;color:#c8102e}
+.press h3{font-size:25px;line-height:1.15}
+.press p{font-size:16px;color:#5e4f53;margin:0}
+.press a{margin-top:auto;font-weight:700;color:#1631b8}
+.events{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:240px;gap:14px;margin-top:24px}
+.ev{position:relative;border-radius:20px;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:18px;isolation:isolate;background:#0e1f7a;cursor:zoom-in}
+.ev>*:not(.shot){pointer-events:none}
+.ev>.shot{position:absolute;inset:0;z-index:-1;border-radius:0;background:#0e1f7a}
+.ev>.shot::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,#0a1240d9)}
+.ev h3{font-size:24px;color:#fff;font-weight:800}
+.ev .cnt{position:absolute;top:14px;right:14px;font-size:13px;font-weight:800;background:#ffd54a;color:#1a1a1a;padding:4px 10px;border-radius:999px}
+.ev.w2{grid-column:span 2}.ev.h2{grid-row:span 2}
 /* creative */
-.cgrid2{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:28px;margin-top:44px;align-items:start}
-.hstack{display:grid;gap:28px}
-.work.row{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:22px;align-items:center}
-.work.row .txt{display:flex;flex-direction:column;gap:10px}
-.work{display:flex;flex-direction:column;gap:12px}
-.work.tk .vid{aspect-ratio:9/16;border:8px solid #1e1515;border-radius:32px}
-.work .vid.h{aspect-ratio:16/9}
-.work .tg{font-size:14.5px;font-weight:700;color:var(--gold)}
-.work h3{font-size:30px}
-.work p{color:var(--mute);font-size:17px;margin:0}
-.obcard{display:grid;place-items:center;text-align:center;height:100%;padding:20px;background:var(--wine);color:#fbeff2;font:italic 600 clamp(24px,2.4vw,32px)/1.15 Fraunces,serif}
-.obcard span{color:#f1c873}
-.goth{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:26px;align-items:center;margin-top:30px;background:var(--blush);border-radius:26px;padding:22px}
-.goth .shot{aspect-ratio:16/10}
-.goth h3{font-size:32px;margin:6px 0 8px}
-.goth p{color:var(--mute);font-size:17px;margin:0}
+.tk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:44px;background:#0f0f12;color:#f4f4f6;border-radius:30px;padding:clamp(20px,3vw,40px);--hl:#25f4ee80}
+.tk .ph{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.tk .pframe{border-color:#2a2a30}
+.tk .tg{color:#25f4ee}
+.tk h3{font-size:clamp(34px,3.6vw,48px);margin:6px 0 10px}
+.tk h3 i{color:#fe2c55}
+.tk p{color:#c9c9d1}
+.tnum{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:18px}
+.tnum div{border-radius:18px;padding:16px 18px;background:#1c1c22;border:1px solid #2e2e36}
+.tnum b{display:block;font:800 clamp(34px,3.4vw,46px)/1 Fraunces,serif;color:#25f4ee}
+.tnum div:nth-child(2) b,.tnum div:nth-child(3) b{color:#fe2c55}
+.tnum span{font-size:14px;color:#b5b5c0;font-weight:600}
+.tg{font-size:14.5px;font-weight:700;color:var(--gold)}
+.cw{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:32px;margin-top:28px;align-items:start}
+.cw article{display:flex;flex-direction:column;gap:10px}
+.cw h3{font-size:30px}
+.cw p{color:var(--mute);font-size:17px;margin:0}
+.goth{margin-top:28px;background:#130b0e;color:#f2e6e9;border-radius:30px;padding:clamp(20px,3vw,40px)}
+.gtop{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:28px;align-items:center}
+.gtop .shot{aspect-ratio:16/9.2;background:#fff}
+.goth h3{font-size:clamp(32px,3.4vw,44px);margin:6px 0 8px}
+.goth h3 i{color:#e2b862}
+.goth p{color:#cdbfc4;font-size:17px;margin:0}
+.gstrip{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:10px;margin-top:22px}
+.gstrip .shot{aspect-ratio:9/16;border-radius:12px;background:#000}
+.toolkit{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin:36px 0 0;padding:0}
+.toolkit li{display:flex;align-items:center;gap:10px;font-size:15px;font-weight:700;padding:7px 16px 7px 7px;border-radius:999px;border:1px solid var(--line);background:var(--card)}
+.toolkit .lg{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;flex:none;color:#fff;font:800 11.5px "Be Vietnam Pro",sans-serif}
+.toolkit .lg svg{width:18px;height:18px;fill:#fff}
 /* another dimension */
 .dim{background:#0e0a0b;color:#f6ecee;position:relative;overflow:hidden;--hl:#c8102e88}
 .dim::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 50% at 85% 0%,#c8102e38,transparent 70%),radial-gradient(40% 40% at 0% 100%,#e2b86224,transparent 70%);pointer-events:none}
@@ -219,40 +296,38 @@ video{display:block;width:100%;height:100%;background:#000;object-fit:contain}
 .dim h2{font-size:clamp(48px,7vw,92px);font-weight:850}
 .dim h2 i{font:clamp(52px,7.4vw,98px) "Pinyon Script",cursive;color:#e2b862;display:inline-block;margin-left:.1em;font-weight:400}
 .dim .lead{color:#d3c1c6}
-.bento{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:280px;gap:16px;margin-top:44px}
-.tile{position:relative;border-radius:24px;overflow:hidden;padding:24px;display:flex;flex-direction:column;justify-content:flex-end;border:1px solid #ffffff1a;isolation:isolate}
+.bento{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:310px;gap:16px;margin-top:44px}
+.tile{position:relative;border-radius:24px;overflow:hidden;padding:24px;display:flex;flex-direction:column;justify-content:flex-end;border:1px solid #ffffff1a;isolation:isolate;background:#1a1114;cursor:zoom-in}
 .tile>*:not(.shot){pointer-events:none}
-.tile>svg{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
-.tile.has>svg{display:none}
+.tile a{pointer-events:auto;color:#e2b862;font-weight:700;font-size:15px;margin-top:8px;align-self:flex-start;cursor:pointer}
 .tile>.shot,.pc>.shot{position:absolute;inset:0;z-index:-1;border-radius:0;background:#000}
-.tile>.shot::after,.pc>.shot::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,#000000d0)}
+.tile>.shot::after,.pc>.shot::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 18%,#000000a6 52%,#000000f2)}
+.tile h3,.tile p,.tile .who{text-shadow:0 1px 12px #000c}
 .tile .who{font:italic 600 20px Fraunces,serif;color:#e2b862}
 .tile h3{font-size:34px;color:#fff;margin:2px 0 6px;font-weight:800}
-.tile p{font-size:16px;color:#eadbdf;margin:0;max-width:46ch}
+.tile p{font-size:16px;color:#eadbdf;margin:0;max-width:52ch}
 .tile .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
-.tile .tags span{font-size:13.5px;font-weight:700;padding:5px 11px;border-radius:999px;background:#ffffff1f;border:1px solid #ffffff30}
-.t-game{grid-column:span 2;grid-row:span 2;background:linear-gradient(160deg,#2a0a10,#0e0a0b 60%)}
-.t-music{grid-column:span 2;background:linear-gradient(120deg,#3a0d1a,#1a0b10)}
-.t-bake{background:linear-gradient(160deg,#4a2a1c,#150d0a)}
-.t-cafe{background:linear-gradient(160deg,#3b2a20,#140e0b)}
-.t-photo{grid-column:span 2;background:#160b0e}
-.t-photo>.shot img{object-position:center 88%}
-.t-tutor{grid-column:span 2;background:linear-gradient(160deg,#2c2414,#0f0c08)}
+.tile .tags>span{font-size:13.5px;font-weight:700;padding:5px 11px;border-radius:999px;background:#ffffff26;border:1px solid #ffffff38}
+.cnt{position:absolute;top:16px;right:16px;font-size:13px;font-weight:800;background:#e2b862;color:#1a1a1a;padding:4px 10px;border-radius:999px}
+.prize{display:inline-block;align-self:flex-start;font-size:13px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:#c8102e;color:#fff;padding:5px 12px;border-radius:999px;margin-bottom:8px}
+.t-game{grid-column:span 2;grid-row:span 2}
+.t-music,.t-tutor,.t-write{grid-column:span 2}
 .travel{margin-top:56px}
 .travel h3{font-size:clamp(34px,4vw,48px);font-weight:800}
 .travel h3 i{color:#e2b862}
 .travel .lead{margin-top:10px}
-.pcs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:26px}
-.pc{position:relative;aspect-ratio:4/5;border-radius:20px;overflow:hidden;margin:0;display:flex;flex-direction:column;justify-content:flex-end;padding:18px;isolation:isolate;border:1px solid #ffffff1a;background:linear-gradient(170deg,var(--g1),var(--g2))}
+.pcs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:26px}
+.pc{position:relative;aspect-ratio:3/4;border-radius:20px;overflow:hidden;margin:0;display:flex;flex-direction:column;justify-content:flex-end;padding:16px;isolation:isolate;border:1px solid #ffffff1a}
 .pc>*:not(.shot){pointer-events:none}
-.pc figcaption{font:800 28px/1 Fraunces,serif;color:#fff}
-.pc figcaption small{display:block;font:600 13.5px "Be Vietnam Pro",sans-serif;color:#e2b862;margin-top:6px}
+.pc figcaption{font:800 25px/1 Fraunces,serif;color:#fff}
+.pc figcaption small{display:block;font:600 13px "Be Vietnam Pro",sans-serif;color:#e2b862;margin-top:6px}
+.pc .num{position:absolute;top:12px;left:14px;font:italic 700 15px Fraunces,serif;color:#fff;opacity:.9}
 /* testimonial */
 .testi{text-align:center;max-width:960px;margin:0 auto}
 .testi blockquote{margin:0;font:italic 600 clamp(28px,3.4vw,42px)/1.22 Fraunces,serif}
 .testi blockquote::before{content:"“";display:block;font-size:100px;line-height:.6;color:var(--gold);margin-bottom:8px}
 .testi cite{display:block;margin-top:24px;font-style:normal;font-weight:700;font-size:19px}
-.testi cite span{display:block;font-weight:500;color:var(--mute);font-size:16px}
+.testi cite>span{display:block;font-weight:500;color:var(--mute);font-size:16px}
 /* contact */
 .contact{background:var(--wine);color:#fbeff2;text-align:center}
 .contact h2{font-size:clamp(46px,7vw,96px);font-weight:850}
@@ -264,7 +339,7 @@ video{display:block;width:100%;height:100%;background:#000;object-fit:contain}
 footer{padding:24px max(5vw,18px);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:15px;color:var(--mute)}
 /* lightbox */
 dialog#lb{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100vw;height:100dvh;color:#fff}
-dialog#lb::backdrop{background:#0d0809f0}
+dialog#lb::backdrop{background:#0d0809f2}
 .lbin{height:100%;display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:10px;padding:14px max(3vw,12px) 18px}
 .lbbar{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:15px;color:#d9c6cb}
 .lbbar button,.lbnav button{min-width:48px;height:48px;border-radius:999px;border:1px solid #ffffff55;background:#ffffff12;color:#fff;font:700 15px "Be Vietnam Pro",sans-serif;cursor:pointer;padding:0 16px}
@@ -272,12 +347,11 @@ dialog#lb::backdrop{background:#0d0809f0}
 .lbimg img{max-width:100%;max-height:100%;object-fit:contain;border-radius:10px;box-shadow:0 20px 60px #000}
 .lbnav{display:flex;justify-content:center;align-items:center;gap:14px}
 #lbcap{text-align:center;font:italic 500 21px Fraunces,serif;max-width:60ch}
-@media(max-width:1400px){.hire{display:none}}
-@media(max-width:1100px){.job{grid-template-columns:160px minmax(0,1fr)}.jside{grid-column:2;align-items:flex-start}.metric{text-align:left}.thumbs{justify-content:flex-start}.model{grid-template-columns:minmax(0,1fr) 230px}.paper{display:none}.cols{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:900px){.ctop{grid-template-columns:minmax(0,1fr)}.proof{grid-template-columns:repeat(2,minmax(0,1fr))}.bento{grid-template-columns:repeat(2,minmax(0,1fr))}.t-game{grid-row:span 1}.model{grid-template-columns:minmax(0,1fr)}.pcs{grid-template-columns:repeat(2,minmax(0,1fr))}.cgrid2{grid-template-columns:minmax(0,1fr)}.work.tk{max-width:340px}.slides{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:860px){.cgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.frame{grid-column:1/-1;grid-row:1;width:min(320px,80%);margin:0 auto}.about,.rhead{grid-template-columns:minmax(0,1fr)}.princ{grid-template-columns:minmax(0,1fr)}.more2{grid-template-columns:minmax(0,1fr)}.goth{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:720px){html{scroll-padding-top:112px}.top .wrap{flex-wrap:wrap;height:auto;padding-top:10px;gap:4px 12px}.menu{order:3;width:100%;margin:0 -8px 6px}}
-@media(max-width:600px){body{font-size:17px}.cgrid{grid-template-columns:minmax(0,1fr);margin-top:34px}.lines{display:grid;grid-template-columns:1fr 1fr;column-gap:16px}.lines b{font-size:40px}.job{grid-template-columns:minmax(0,1fr);gap:8px}.jside{grid-column:1}.metric b{font-size:52px}.ai{grid-template-columns:repeat(2,minmax(0,1fr))}.slides,.slides.two,.store{grid-template-columns:minmax(0,1fr)}.slides figure:first-child,.store .big{grid-column:auto}.cstats b{font-size:42px}.bento{grid-template-columns:minmax(0,1fr);grid-auto-rows:auto}.tile{min-height:260px}.t-game,.t-music,.t-photo,.t-tutor{grid-column:auto}.work.row{grid-template-columns:minmax(0,1fr)}.fig{height:420px}.facts div{grid-template-columns:92px minmax(0,1fr)}.duo{height:460px}.phones figure{width:190px}.pcs{gap:10px}.pc figcaption{font-size:22px}}
+@media(max-width:1400px){:root{--top:112px}.top .wrap{flex-wrap:wrap;height:auto;padding-top:10px;padding-bottom:6px;gap:6px 14px}.brand{margin-right:auto}.menu{order:3;width:100%;margin:0 -8px}}
+@media(max-width:1100px){.job{grid-template-columns:150px minmax(0,1fr)}.jside{grid-column:2;align-items:flex-start}.metric{text-align:left}.thumbs{justify-content:flex-start}.mgrid{grid-template-columns:minmax(0,1fr)}.cols{grid-template-columns:minmax(0,1fr)}.gstrip{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:900px){.ctop,.chead2,.cfeat,.feature,.tk,.gtop{grid-template-columns:minmax(0,1fr)}.proof{grid-template-columns:repeat(2,minmax(0,1fr))}.bento{grid-template-columns:repeat(2,minmax(0,1fr))}.t-game{grid-row:span 1}.pcs{grid-template-columns:repeat(3,minmax(0,1fr))}.slides{grid-template-columns:repeat(2,minmax(0,1fr))}.events{grid-template-columns:repeat(2,minmax(0,1fr))}.cw{grid-template-columns:minmax(0,1fr)}.cw article:first-child{max-width:340px}.pkrow{grid-template-columns:minmax(0,1fr)}.swipe{display:block}}
+@media(max-width:860px){.cgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.frame{grid-column:1/-1;grid-row:1;width:min(320px,80%);margin:0 auto}.about,.rhead{grid-template-columns:minmax(0,1fr)}.princ{grid-template-columns:minmax(0,1fr)}.more2{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){body{font-size:17px}.lang button{padding:0 8px}.lang b{display:none}.hire{display:none}.cgrid{grid-template-columns:minmax(0,1fr)}.lines{display:grid;grid-template-columns:1fr 1fr;column-gap:16px}.lines b{font-size:38px}.job{grid-template-columns:minmax(0,1fr);gap:8px}.jside{grid-column:1}.metric b{font-size:52px}.ai{grid-template-columns:repeat(2,minmax(0,1fr))}.slides,.store{grid-template-columns:minmax(0,1fr)}.store .big,.slides figure:first-child{grid-column:auto}.cstats b{font-size:42px}.cstats .hero{flex-direction:column;align-items:flex-start;gap:6px}.bento{grid-template-columns:minmax(0,1fr);grid-auto-rows:auto}.tile{min-height:320px}.t-game,.t-music,.t-tutor,.t-write{grid-column:auto}.facts div{grid-template-columns:92px minmax(0,1fr)}.trio{height:520px}.phones figure{width:190px}.pcs{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.pc figcaption{font-size:21px}.events{grid-auto-rows:190px}.cnum{grid-template-columns:minmax(0,1fr)}.tk .ph{gap:6px}.tk .pframe{border-width:4px;border-radius:16px}.thumbs .pframe{width:150px}}
 </style>
 </head>
 <body>
@@ -285,30 +359,38 @@ dialog#lb::backdrop{background:#0d0809f0}
   <div class="wrap">
     <a class="brand" href="#cover">Hong Bich Ngoc <i>Tran</i></a>
     <nav class="menu" aria-label="Sections">
-      <a href="#about">About me</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#creative">Creative</a><a href="#dimension">Another dimension</a><a href="#contact">Contact</a>
+      <a href="#about"><span lang="en">About</span><span lang="vi">Giới thiệu</span></a><a href="#experience"><span lang="en">Experience</span><span lang="vi">Kinh nghiệm</span></a><a href="#projects"><span lang="en">Projects</span><span lang="vi">Dự án</span></a><a href="#research"><span lang="en">Research</span><span lang="vi">Nghiên cứu</span></a><a href="#community">IU Buddy</a><a href="#creative"><span lang="en">Creative</span><span lang="vi">Sáng tạo</span></a><a href="#dimension"><span lang="en">Beyond work</span><span lang="vi">Ngoài giờ</span></a><a href="#contact"><span lang="en">Contact</span><span lang="vi">Liên hệ</span></a>
     </nav>
-    <a class="btn hire" href="#contact">Let's talk</a>
+    <div class="lang" role="group" aria-label="Language / Ngôn ngữ">
+      <button type="button" data-set="en" aria-pressed="true" title="English"><svg viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#b22234"/><path stroke="#fff" stroke-width="1.54" d="M0 2.31h30M0 5.38h30M0 8.46h30M0 11.54h30M0 14.62h30M0 17.69h30"/><rect width="12.5" height="10.77" fill="#3c3b6e"/><g fill="#fff"><circle cx="2.5" cy="2.2" r=".6"/><circle cx="5.5" cy="2.2" r=".6"/><circle cx="8.5" cy="2.2" r=".6"/><circle cx="4" cy="4.5" r=".6"/><circle cx="7" cy="4.5" r=".6"/><circle cx="10" cy="4.5" r=".6"/><circle cx="2.5" cy="6.8" r=".6"/><circle cx="5.5" cy="6.8" r=".6"/><circle cx="8.5" cy="6.8" r=".6"/><circle cx="4" cy="9" r=".6"/><circle cx="7" cy="9" r=".6"/><circle cx="10" cy="9" r=".6"/></g></svg><b>EN</b></button>
+      <button type="button" data-set="vi" aria-pressed="false" title="Tiếng Việt"><svg viewBox="0 0 30 20" aria-hidden="true"><rect width="30" height="20" fill="#da251d"/><polygon fill="#ff0" points="15,4 16.18,7.6 19.98,7.6 16.9,9.85 18.09,13.45 15,11.2 11.91,13.45 13.1,9.85 10.02,7.6 13.82,7.6"/></svg><b>VI</b></button>
+    </div>
+    <a class="btn hire" href="#contact"><span lang="en">Let's talk</span><span lang="vi">Trò chuyện nhé</span></a>
   </div>
 </header>
 
 <section class="cover band" id="cover">
   <div class="wrap">
-    <div class="issue"><span>Tran Hong Bich Ngoc · Marketing portfolio</span><span>Content · Social media · Digital marketing · Research</span><span>Ho Chi Minh City · 2026</span></div>
-    <h1>Bich <i>Ngoc</i></h1>
+    <div class="issue"><span><span lang="en">Marketing portfolio</span><span lang="vi">Hồ sơ năng lực Marketing</span></span><span><span lang="en">Content · Social media · Digital marketing · Research</span><span lang="vi">Nội dung · Mạng xã hội · Digital marketing · Nghiên cứu</span></span><span><span lang="en">Ho Chi Minh City · 2026</span><span lang="vi">TP. Hồ Chí Minh · 2026</span></span></div>
+    <div class="nameplate">
+      <span class="hi"><span lang="en">Hi, I'm</span><span lang="vi">Xin chào, mình là</span></span>
+      <h1>NGOC</h1>
+      <span class="fullname"><span lang="en">Tran Hong Bich Ngoc · Marketing</span><span lang="vi">Trần Hồng Bích Ngọc · Marketing</span></span>
+    </div>
     <div class="cgrid">
       <div class="intro">
-        <div class="role">Content, strategy and stories that make brands easy to love.</div>
-        <p>Marketing graduate from <b>International University, VNU-HCM</b>. I've run content for a real e-commerce brand, led strategy sections in team projects, and authored <b>peer-reviewed research</b> on Gen Z consumer psychology.</p>
-        <div class="cta"><a class="btn solid" href="#projects">See my work</a><a class="btn" href="#contact">Contact me</a></div>
+        <div class="role"><span lang="en">Content, strategy and stories that make brands easy to love.</span><span lang="vi">Nội dung, chiến lược và những câu chuyện khiến khách hàng thương thương hiệu.</span></div>
+        <p><span lang="en">Marketing graduate from <b>International University, VNU-HCM</b>. I've run content for a real e-commerce brand, led teams and strategy sections in class projects, and authored <b>peer-reviewed research</b> on Gen Z consumer psychology.</span><span lang="vi">Cử nhân Marketing <b>Trường Đại học Quốc tế – ĐHQG TP.HCM</b>. Mình từng vận hành nội dung cho một thương hiệu thương mại điện tử thật, làm trưởng nhóm và dẫn dắt phần chiến lược trong các dự án ở trường, và là tác giả chính của <b>bài nghiên cứu được chấp nhận đăng</b> về tâm lý tiêu dùng Gen Z.</span></p>
+        <div class="cta"><a class="btn solid" href="#projects"><span lang="en">See my work</span><span lang="vi">Xem dự án</span></a><a class="btn" href="#contact"><span lang="en">Contact me</span><span lang="vi">Liên hệ</span></a></div>
       </div>
       <div class="frame">
-        <div class="portrait"><img src="img/about-grad.jpg" data-try="img/portrait.jpg" alt="Bich Ngoc at International University, VNU-HCM"></div>
+        <div class="portrait"><img src="assets/portrait.jpg" alt="Bich Ngoc in her graduation gown"></div>
       </div>
       <ul class="lines" aria-label="Highlights">
-        <li><b>141.7K</b><span>views on my top article for Pan Happy</span></li>
-        <li><b>~33K</b><span>engagements on my top short-form video</span></li>
-        <li><b>39.6K</b><span>likes on my own esports TikTok channel</span></li>
-        <li><b>287</b><span>Gen Z respondents in my accepted research paper</span></li>
+        <li><b>861K</b><span><span lang="en">views on my top video for Pan Happy</span><span lang="vi">lượt xem video top của mình tại Pan Happy</span></span></li>
+        <li><b>304.5K</b><span><span lang="en">views on my esports TikTok in the past year</span><span lang="vi">lượt xem kênh TikTok esports của mình trong 1 năm</span></span></li>
+        <li><b>141.7K</b><span><span lang="en">views on my top article for Pan Happy</span><span lang="vi">lượt xem bài viết top tại Pan Happy</span></span></li>
+        <li><b>287</b><span><span lang="en">Gen Z respondents in my accepted research paper</span><span lang="vi">người Gen Z tham gia khảo sát trong bài nghiên cứu của mình</span></span></li>
       </ul>
     </div>
   </div>
@@ -319,63 +401,65 @@ dialog#lb::backdrop{background:#0d0809f0}
   <div class="wrap">
     <div class="about">
       <div class="rv">
-        <span class="kick">About me</span>
-        <p class="quote2">Curious about people, <em>precise about brands.</em></p>
-        <p class="lead">I'm a <b>Business Administration graduate</b> from International University, VNU-HCM, specializing in <b>Marketing</b>. My work sits between two instincts: the strategist's instinct to <mark>research a market before saying anything</mark>, and the storyteller's instinct to <mark>make that research feel human</mark>.</p>
-        <p>That has meant running content for a real e-commerce brand, leading strategy sections in the classroom, and co-authoring a peer-reviewed study on Gen Z consumer psychology. I'm looking for a marketing role (brand, content, digital or trade) where I can own part of the work and be judged on results.</p>
+        <span class="kick"><span lang="en">About me</span><span lang="vi">Về mình</span></span>
+        <p class="quote2"><span lang="en">Curious about people, <em>precise about brands.</em></span><span lang="vi">Tò mò về con người, <em>tỉ mỉ với thương hiệu.</em></span></p>
+        <p class="lead"><span lang="en">I'm a <b>Business Administration graduate</b> from International University, VNU-HCM, specializing in <b>Marketing</b>. My work sits between two instincts: the strategist's instinct to <mark>research a market before saying anything</mark>, and the storyteller's instinct to <mark>make that research feel human</mark>.</span><span lang="vi">Mình tốt nghiệp ngành <b>Quản trị Kinh doanh</b>, chuyên ngành <b>Marketing</b> tại Trường Đại học Quốc tế – ĐHQG TP.HCM. Cách mình làm việc dựa trên hai bản năng: của người làm chiến lược, <mark>nghiên cứu thị trường trước khi nói bất cứ điều gì</mark>; và của người kể chuyện, <mark>khiến nghiên cứu ấy trở nên gần gũi</mark>.</span></p>
+        <p><span lang="en">That has meant running content for a real e-commerce brand, leading teams and strategy sections in the classroom, and co-authoring a peer-reviewed study on Gen Z consumer psychology. I'm looking for a marketing role (brand, content, digital or trade) where I can own part of the work and be judged on results.</span><span lang="vi">Điều đó thể hiện qua việc vận hành nội dung cho một thương hiệu TMĐT thật, làm trưởng nhóm và dẫn dắt phần chiến lược trong các dự án ở trường, và đồng tác giả một nghiên cứu về tâm lý tiêu dùng Gen Z. Mình đang tìm một vị trí marketing (brand, content, digital hoặc trade) nơi mình được làm chủ một phần công việc và được đánh giá bằng kết quả.</span></p>
         <div class="edu">
-          <h3>International University, VNU-HCM</h3>
-          <div class="meta">Bachelor of Business Administration · Marketing (English Program) · <b>Graduated Nov 2026</b> · Classification: Good · English B2 (writing ≈ IELTS 6.5)</div>
-          <ul class="chips" aria-label="Relevant coursework"><li>Marketing Strategy</li><li>International Marketing</li><li>E-commerce</li><li>Principles of Management</li><li>Organizational Behavior</li><li>Business Communication</li></ul>
+          <h3><span lang="en">International University, VNU-HCM</span><span lang="vi">Trường Đại học Quốc tế – ĐHQG TP.HCM</span></h3>
+          <div class="meta"><span lang="en">Bachelor of Business Administration · Marketing (English Program) · <b>Graduated Nov 2026</b> · English B2 (writing ≈ IELTS 6.5)</span><span lang="vi">Cử nhân Quản trị Kinh doanh · Chuyên ngành Marketing (chương trình tiếng Anh) · <b>Tốt nghiệp 11/2026</b> · Tiếng Anh B2 (kỹ năng viết ≈ IELTS 6.5)</span></div>
+          <ul class="chips" aria-label="Relevant coursework"><li><span lang="en">Marketing Strategy</span><span lang="vi">Chiến lược Marketing</span></li><li><span lang="en">International Marketing</span><span lang="vi">Marketing quốc tế</span></li><li><span lang="en">E-commerce</span><span lang="vi">Thương mại điện tử</span></li><li><span lang="en">Principles of Management</span><span lang="vi">Nguyên lý quản trị</span></li><li><span lang="en">Organizational Behavior</span><span lang="vi">Hành vi tổ chức</span></li><li><span lang="en">Business Communication</span><span lang="vi">Giao tiếp kinh doanh</span></li></ul>
         </div>
       </div>
-      <div class="duo rv">
-        <figure><button class="shot" data-g="about" type="button"><img src="img/about-present.jpg" alt="Presenting research chapters in class" loading="lazy"></button><figcaption>Presenting in class</figcaption></figure>
-        <figure><button class="shot" data-g="about" type="button"><img src="img/about-grad.jpg" alt="At the gate of International University, VNU-HCM" loading="lazy"></button><figcaption>International University, VNU-HCM</figcaption></figure>
+      <div class="trio rv">
+        <figure class="f1"><button class="shot" data-g="about" type="button"><img src="assets/about-present-thesis.jpg" alt="Presenting my thesis" data-vi="Thuyết trình khóa luận" loading="lazy"></button><figcaption><span lang="en">Presenting my thesis</span><span lang="vi">Thuyết trình khóa luận</span></figcaption></figure>
+        <figure class="f2"><button class="shot" data-g="about" type="button"><img src="assets/about-international-university.jpg" alt="Graduation at International University, VNU-HCM" data-vi="Tốt nghiệp tại Trường Đại học Quốc tế" loading="lazy"></button><figcaption>International University, VNU-HCM</figcaption></figure>
+        <figure class="f3"><button class="shot" data-g="about" type="button"><img src="assets/about-grad.jpg" alt="Graduation day" data-vi="Ngày tốt nghiệp" loading="lazy" style="object-position:68% 50%"></button><figcaption><span lang="en">Graduation day</span><span lang="vi">Ngày tốt nghiệp</span></figcaption></figure>
       </div>
     </div>
     <div class="princ rv">
-      <div><h3>Research first</h3><p>Every plan starts with the category, the competitor set and the consumer, <b>not the creative</b>.</p></div>
-      <div><h3>Story-led</h3><p>Strategy only works once it's translated into something a real audience <b>wants to read, watch or buy</b>.</p></div>
-      <div><h3>Data-informed</h3><p>Recommendations are backed by numbers: <b>market share, engagement metrics or statistical significance</b>.</p></div>
+      <div><h3><span lang="en">Research first</span><span lang="vi">Nghiên cứu trước</span></h3><p><span lang="en">Every plan starts with the category, the competitor set and the consumer, <b>not the creative</b>.</span><span lang="vi">Mọi kế hoạch bắt đầu từ ngành hàng, đối thủ và người tiêu dùng, <b>không phải từ ý tưởng sáng tạo</b>.</span></p></div>
+      <div><h3><span lang="en">Story-led</span><span lang="vi">Kể bằng câu chuyện</span></h3><p><span lang="en">Strategy only works once it's translated into something a real audience <b>wants to read, watch or buy</b>.</span><span lang="vi">Chiến lược chỉ hiệu quả khi được chuyển thành thứ mà khán giả thật <b>muốn đọc, muốn xem hoặc muốn mua</b>.</span></p></div>
+      <div><h3><span lang="en">Data-informed</span><span lang="vi">Dựa trên dữ liệu</span></h3><p><span lang="en">Recommendations are backed by numbers: <b>market share, engagement metrics or statistical significance</b>.</span><span lang="vi">Mọi đề xuất đều có số liệu đi kèm: <b>thị phần, chỉ số tương tác hoặc ý nghĩa thống kê</b>.</span></p></div>
     </div>
   </div>
 </section>
 
 <section class="band exp" id="experience">
   <div class="wrap">
-    <span class="kick">Experience</span>
-    <h2>From marketplace operations <i>to content at scale</i></h2>
+    <span class="kick"><span lang="en">Experience</span><span lang="vi">Kinh nghiệm</span></span>
+    <h2><span lang="en">From marketplace operations <i>to content at scale</i></span><span lang="vi">Từ vận hành sàn TMĐT <i>đến sản xuất nội dung quy mô lớn</i></span></h2>
     <ol class="tl">
-      <li class="job rv"><div class="when">Jul – Sep 2026<small>Operations</small></div>
-        <div><h3>Training Assistant</h3><div class="org">Allied Technologies (Saigon) Co., Ltd</div>
-        <ul><li>Recorded and verified training results and worker assessment scores in Excel, keeping records <b>accurate and audit-ready</b>.</li><li>Supported technical training on manufacturing procedures, workplace safety and machine operation, following set materials and lesson plans.</li></ul></div>
-        <div class="jside"></div></li>
-      <li class="job rv"><div class="when">Apr – Jul 2026<small>Content marketing</small></div>
-        <div><h3>Marketing AI Intern</h3><div class="org">Pan Happy, Green Retailing Co., Ltd</div>
-        <ul><li>Produced short-form videos and daily social posts for health-supplement products across Facebook and other platforms.</li><li>Top video reached <mark>~33K engagements</mark> and top post <mark>~16K engagements</mark>, supporting sales.</li><li>Used AI tools (ChatGPT, Gemini and others) to <b>speed up content ideation and visual generation</b>.</li></ul>
-        <a class="more" href="#case-pan">See the full case study ↓</a></div>
-        <div class="jside"><div class="metric"><b>~33K</b><span>engagements on top video</span></div><div class="thumbs"><button class="shot" data-g="exp" type="button"><img src="img/ph-33k.jpg" alt="Insights for the top video: 33K engagements, 29K clicks, 3.9K reactions, 563 saves" loading="lazy"></button><button class="shot" data-g="exp" type="button"><img src="img/ph-16k.jpg" alt="Insights for the top post: 16K engagements" loading="lazy"></button></div></div></li>
-      <li class="job rv"><div class="when">Jun – Aug 2025<small>Sales &amp; CRM</small></div>
-        <div><h3>Telemarketing Intern</h3><div class="org">Kyna English, Dream Viet Education JSC</div>
-        <ul><li>Promoted English courses to prospective learners through <mark>500 outbound calls per day</mark>; qualified leads and updated CRM records.</li><li>Shared customer insights with the marketing team to <b>improve messaging and outreach</b>.</li></ul></div>
-        <div class="jside"><div class="metric"><b>500</b><span>outbound calls per day</span></div><div class="thumbs"><button class="shot wide" data-g="exp" type="button"><img src="img/kyna-dash.jpg" alt="Kyna call-center dashboard tracking daily calls" loading="lazy"></button></div></div></li>
-      <li class="job rv"><div class="when">Oct 2023 – May 2026<small>Community &amp; leadership</small></div>
+      <li class="job rv"><div class="when"><span lang="en">Jul – Sep 2026</span><span lang="vi">07 – 09/2026</span><small><span lang="en">Operations</span><span lang="vi">Vận hành</span></small></div>
+        <div><h3><span lang="en">Training Assistant</span><span lang="vi">Trợ lý Đào tạo</span></h3><div class="org">Allied Technologies (Saigon) Co., Ltd</div>
+        <ul><li><span lang="en">Recorded and verified training results and worker assessment scores in Excel, keeping records <b>accurate and audit-ready</b>.</span><span lang="vi">Ghi nhận và kiểm tra kết quả đào tạo, điểm đánh giá công nhân trên Excel, đảm bảo hồ sơ <b>chính xác và sẵn sàng cho audit</b>.</span></li><li><span lang="en">Compiled <mark>production audit findings</mark> and tracked their follow-up status in Excel reports.</span><span lang="vi">Tổng hợp <mark>kết quả audit sản xuất</mark> và theo dõi tình trạng khắc phục trên báo cáo Excel.</span></li><li><span lang="en">Supported technical training on manufacturing procedures, workplace safety and machine operation.</span><span lang="vi">Hỗ trợ đào tạo kỹ thuật về quy trình sản xuất, an toàn lao động và vận hành máy.</span></li></ul></div>
+        <div class="jside"><div class="thumbs" data-gal="allied"></div></div></li>
+      <li class="job rv"><div class="when"><span lang="en">Apr – Jul 2026</span><span lang="vi">04 – 07/2026</span><small>Content marketing</small></div>
+        <div><h3><span lang="en">Marketing AI Intern</span><span lang="vi">Thực tập sinh Marketing AI</span></h3><div class="org">Pan Happy, Green Retailing Co., Ltd</div>
+        <ul><li><span lang="en">Produced <mark>10 posts per working day</mark> for the main Facebook page and <b>2 AI videos a day</b>, and scheduled the edited videos ahead of time.</span><span lang="vi">Sản xuất <mark>10 bài đăng mỗi ngày làm việc</mark> cho fanpage chính cùng <b>2 video AI mỗi ngày</b>, và lên lịch đăng cho các video đã dựng.</span></li><li><span lang="en">Top video reached <mark>861K views</mark> and <mark>33.6K engagements</mark>, bringing <b>1,459 new followers</b>.</span><span lang="vi">Video top đạt <mark>861K lượt xem</mark> và <mark>33,6K lượt tương tác</mark>, mang về <b>1.459 người theo dõi mới</b>.</span></li><li><span lang="en">Supported <b>Zalo marketing</b>: added existing customers and sent them offers as a direct sales channel.</span><span lang="vi">Hỗ trợ <b>marketing trên Zalo</b>: kết nối khách hàng cũ và gửi ưu đãi như một kênh bán hàng trực tiếp.</span></li><li><span lang="en">Used AI tools (ChatGPT, Gemini and others) to <b>speed up ideation and visual generation</b>.</span><span lang="vi">Dùng công cụ AI (ChatGPT, Gemini…) để <b>tăng tốc lên ý tưởng và tạo hình ảnh</b>.</span></li></ul>
+        <a class="more" href="#case-pan"><span lang="en">See the full case study ↓</span><span lang="vi">Xem chi tiết dự án ↓</span></a></div>
+        <div class="jside"><div class="metric"><b>861K</b><span><span lang="en">views on my top video</span><span lang="vi">lượt xem video top</span></span></div><div class="thumbs" data-gal="phexp"></div></div></li>
+      <li class="job rv"><div class="when"><span lang="en">Jun – Aug 2025</span><span lang="vi">06 – 08/2025</span><small>Sales &amp; CRM</small></div>
+        <div><h3><span lang="en">Telemarketing Intern</span><span lang="vi">Thực tập sinh Telemarketing</span></h3><div class="org">Kyna English, Dream Viet Education JSC</div>
+        <ul><li><span lang="en">Promoted English courses to prospective learners through <mark>500 outbound calls per day</mark>; qualified leads and updated CRM records.</span><span lang="vi">Tư vấn khóa học tiếng Anh qua <mark>500 cuộc gọi mỗi ngày</mark>; sàng lọc khách hàng tiềm năng và cập nhật dữ liệu CRM.</span></li><li><span lang="en">Shared customer insights with the marketing team to <b>improve messaging and outreach</b>.</span><span lang="vi">Chia sẻ insight khách hàng với team marketing để <b>cải thiện thông điệp và cách tiếp cận</b>.</span></li></ul></div>
+        <div class="jside"><div class="metric"><b>500</b><span><span lang="en">outbound calls per day</span><span lang="vi">cuộc gọi mỗi ngày</span></span></div><div class="thumbs" data-gal="kyna" data-show="3"></div></div></li>
+      <li class="job rv"><div class="when"><span lang="en">Oct 2023 – May 2026</span><span lang="vi">10/2023 – 05/2026</span><small><span lang="en">Community &amp; leadership</span><span lang="vi">Cộng đồng &amp; lãnh đạo</span></small></div>
         <div><h3>Content Creator</h3><div class="org">IU Buddy Club, International University</div>
-        <ul><li>Managed social media content for the club and <b>coordinated cultural workshops</b>.</li><li>Mentored exchange students in a multicultural, English-speaking setting.</li></ul></div>
-        <div class="jside"><div class="thumbs"><button class="shot" data-g="exp" type="button"><img src="img/buddy-post.jpg" alt="IU Buddy Facebook recap of the charity trip 'Heart: I'mperfect'" loading="lazy"></button></div></div></li>
-      <li class="job rv"><div class="when">Apr – Oct 2023<small>E-commerce</small></div>
-        <div><h3>Sales &amp; E-commerce Assistant</h3><div class="org">E-Team, E-Commerce JSC</div>
-        <ul><li>Operated <mark>50–80 marketplace seller accounts</mark> in parallel, keeping listings and store operations running.</li><li>Sourced and listed <b>8–9 products per day</b> across marketplaces; processed orders and tracked monthly sales.</li></ul></div>
-        <div class="jside"><div class="metric"><b>50–80</b><span>seller accounts at once</span></div></div></li>
+        <ul><li><span lang="en">Managed social media content for the club and <b>coordinated cultural workshops</b>.</span><span lang="vi">Quản lý nội dung mạng xã hội của CLB và <b>điều phối các workshop văn hóa</b>.</span></li><li><span lang="en">Mentored exchange students in a multicultural, English-speaking setting.</span><span lang="vi">Đồng hành cùng sinh viên trao đổi trong môi trường đa văn hóa, giao tiếp bằng tiếng Anh.</span></li></ul>
+        <a class="more" href="#community"><span lang="en">See my club memories ↓</span><span lang="vi">Xem kỷ niệm ở CLB ↓</span></a></div>
+        <div class="jside"><div class="thumbs"><div class="pframe vid"><video controls preload="none" playsinline poster="assets/buddypost-video-poster.jpg" src="assets/buddypost-video.mp4" aria-label="Screen recording of IU Buddy posts I made"></video></div></div></div></li>
+      <li class="job rv"><div class="when"><span lang="en">Apr – Oct 2023</span><span lang="vi">04 – 10/2023</span><small><span lang="en">E-commerce</span><span lang="vi">Thương mại điện tử</span></small></div>
+        <div><h3><span lang="en">Sales &amp; E-commerce Assistant</span><span lang="vi">Trợ lý Sales &amp; TMĐT</span></h3><div class="org">E-Team, E-Commerce JSC</div>
+        <ul><li><span lang="en">Operated <mark>50–80 marketplace seller accounts</mark> in parallel, keeping listings and store operations running.</span><span lang="vi">Vận hành song song <mark>50–80 tài khoản người bán</mark> trên sàn, duy trì listing và hoạt động gian hàng.</span></li><li><span lang="en">Sourced and listed <b>8–9 products per day</b> across marketplaces; processed orders and tracked monthly sales.</span><span lang="vi">Tìm nguồn và đăng <b>8–9 sản phẩm mỗi ngày</b>; xử lý đơn hàng và theo dõi doanh số hằng tháng.</span></li></ul></div>
+        <div class="jside"><div class="metric"><b>50–80</b><span><span lang="en">seller accounts at once</span><span lang="vi">tài khoản bán hàng cùng lúc</span></span></div><div class="thumbs" data-gal="eteam"></div></div></li>
     </ol>
   </div>
 </section>
 
 <section class="band chead" id="projects">
   <div class="wrap">
-    <span class="kick">Projects</span>
-    <h2>Five cases, from real feeds <i>to boardroom-style plans</i></h2>
+    <span class="kick"><span lang="en">Projects</span><span lang="vi">Dự án</span></span>
+    <h2><span lang="en">Five cases, from real feeds <i>to boardroom-style plans</i></span><span lang="vi">Năm dự án, từ bảng tin thật <i>đến kế hoạch chuẩn phòng họp</i></span></h2>
   </div>
 </section>
 
@@ -383,29 +467,35 @@ dialog#lb::backdrop{background:#0d0809f0}
   <div class="wrap">
     <div class="ctop rv">
       <div>
-        <span class="ctag">Case 1 · E-commerce content · Health &amp; wellness</span>
-        <h3 class="title">Pan Happy: <i>scaling content across a catalog</i></h3>
-        <div class="team">Marketing AI Internship · Apr – Jul 2026</div>
+        <span class="ctag"><span lang="en">Case 1 · E-commerce content · Health &amp; wellness</span><span lang="vi">Dự án 1 · Nội dung TMĐT · Sức khỏe</span></span>
+        <h3 class="title"><span lang="en">Pan Happy: <i>scaling content across a catalog</i></span><span lang="vi">Pan Happy: <i>nhân rộng nội dung cho cả danh mục</i></span></h3>
+        <div class="team"><span lang="en">Marketing AI Internship · Apr – Jul 2026</span><span lang="vi">Thực tập Marketing AI · 04 – 07/2026</span></div>
       </div>
-      <div class="cstats"><div><b>141.7K</b><span>views on the top article</span></div><div><b>~33K</b><span>engagements on the top video</span></div><div><b>150+</b><span>comments on the top article</span></div><div><b>24+</b><span>partner brands covered</span></div></div>
+      <div class="cstats">
+        <div class="hero"><b>861K</b><span><span lang="en">views on my top video, with 567K viewers and +1,459 followers</span><span lang="vi">lượt xem video top, 567K người xem và +1.459 người theo dõi</span></span></div>
+        <div><b>33.6K</b><span><span lang="en">engagements on that video</span><span lang="vi">lượt tương tác trên video đó</span></span></div>
+        <div><b>10</b><span><span lang="en">posts per working day, plus 2 AI videos</span><span lang="vi">bài đăng mỗi ngày làm việc, kèm 2 video AI</span></span></div>
+        <div><b>141.7K</b><span><span lang="en">views on the top article</span><span lang="vi">lượt xem bài viết top</span></span></div>
+        <div><b>24+</b><span><span lang="en">partner brands covered</span><span lang="vi">thương hiệu đối tác</span></span></div>
+      </div>
     </div>
     <div class="cols rv">
-      <div><h4>Context</h4><p>Pan Happy sells health and nutrition products in Vietnam. The internship became a <b>full content operation</b>: research, production and distribution across <mark>10+ product lines</mark> and <mark>24+ partner brands</mark>, including Webber Naturals, Codecage, Anbio and Dragon Superfoods.</p></div>
-      <div><h4>My role</h4><ul><li>Product research and content writing</li><li>Filmed, photographed and edited product content, <b>using AI tools</b> to move faster</li><li>Published on <b>3 Facebook pages</b> and cross-posted into <b>2 groups</b></li><li>Ran <b>Zalo customer care</b> as a direct sales channel</li></ul></div>
-      <div><h4>Approach</h4><p>Tested formats side by side: <b>infographics, multi-image layouts, short videos and knowledge articles</b>, then doubled down on what earned saves and comments.</p></div>
+      <div><h4><span lang="en">Context</span><span lang="vi">Bối cảnh</span></h4><p><span lang="en">Pan Happy sells health and nutrition products in Vietnam. The internship became a <b>full content operation</b>: research, production and distribution across <mark>10+ product lines</mark> and <mark>24+ partner brands</mark>, including Webber Naturals, Codecage, Anbio and Dragon Superfoods.</span><span lang="vi">Pan Happy kinh doanh sản phẩm sức khỏe và dinh dưỡng tại Việt Nam. Kỳ thực tập trở thành <b>một quy trình nội dung trọn vẹn</b>: nghiên cứu, sản xuất và phân phối cho <mark>hơn 10 dòng sản phẩm</mark> và <mark>hơn 24 thương hiệu đối tác</mark> như Webber Naturals, Codecage, Anbio, Dragon Superfoods.</span></p></div>
+      <div><h4><span lang="en">My role</span><span lang="vi">Vai trò</span></h4><ul><li><span lang="en"><b>10 posts per working day</b> on the main page, <b>2 AI videos a day</b>, and scheduling the edited videos</span><span lang="vi"><b>10 bài/ngày làm việc</b> trên fanpage chính, <b>2 video AI/ngày</b> và lên lịch đăng video đã dựng</span></li><li><span lang="en">Product research and content writing</span><span lang="vi">Nghiên cứu sản phẩm và viết nội dung</span></li><li><span lang="en">Filmed, photographed and edited product content <b>with AI tools</b></span><span lang="vi">Quay, chụp và dựng nội dung sản phẩm <b>với công cụ AI</b></span></li><li><span lang="en">Published on <b>3 Facebook pages</b> and <b>2 groups</b>; ran <b>Zalo</b> customer care</span><span lang="vi">Đăng trên <b>3 fanpage</b> và <b>2 group</b>; chăm sóc khách hàng qua <b>Zalo</b></span></li></ul></div>
+      <div><h4><span lang="en">Approach</span><span lang="vi">Cách làm</span></h4><p><span lang="en">Tested formats side by side: <b>infographics, multi-image layouts, short videos and knowledge articles</b>, then doubled down on what earned saves and comments.</span><span lang="vi">Thử nghiệm song song nhiều định dạng: <b>infographic, bài nhiều ảnh, video ngắn và bài kiến thức</b>, rồi tập trung vào định dạng được lưu và bình luận nhiều nhất.</span></p></div>
     </div>
-    <p class="pull rv">Knowledge-style posts that explain a nutrition fact consistently beat straight product promotion. The audience wanted a reason to trust the product, not just a reason to buy it.</p>
-    <div class="glabel">Proof from the feed <small>Tap any image to enlarge · press play on the video</small></div>
-    <div class="proof rv">
-      <figure><div class="pframe vid" data-video="img/pan-ai-video.mp4" data-poster="img/ai-9.jpg"><button class="shot" data-g="pan" type="button"><img src="img/ai-9.jpg" alt="AI mascot short video" loading="lazy"></button></div><figcaption class="cap">AI mascot short video</figcaption></figure>
-      <figure><div class="pframe"><button class="shot" data-g="pan" type="button"><img src="img/ph-33k.jpg" alt="Top video insights: ~33K engagements, 29K clicks, 3.9K reactions, 563 saves" loading="lazy"></button></div><figcaption class="cap"><b>~33K</b> engagements, top video</figcaption></figure>
-      <figure><div class="pframe"><button class="shot" data-g="pan" type="button"><img src="img/ph-16k.jpg" alt="Top post insights: ~16K engagements" loading="lazy"></button></div><figcaption class="cap"><b>~16K</b> engagements, top post</figcaption></figure>
-      <figure><div class="pframe"><button class="shot" data-g="pan" type="button"><img src="img/post-a.jpg" alt="Video insights: 41,811 views and 2,932 engagements" loading="lazy"></button></div><figcaption class="cap"><b>41.8K</b> views on one video</figcaption></figure>
+    <p class="pull rv"><span lang="en">Knowledge-style posts that explain a nutrition fact consistently beat straight product promotion. The audience wanted a reason to trust the product, not just a reason to buy it.</span><span lang="vi">Những bài chia sẻ kiến thức dinh dưỡng luôn hiệu quả hơn bài quảng cáo sản phẩm thuần túy. Khán giả cần lý do để tin sản phẩm, chứ không chỉ lý do để mua.</span></p>
+    <div class="glabel"><span lang="en">Watch: my AI mascot video</span><span lang="vi">Xem: video mascot AI mình làm</span></div>
+    <div class="feature rv">
+      <div class="vbox w"><video controls preload="none" playsinline poster="assets/pan-ai-video-poster.jpg" src="assets/pan-ai-video.mp4" aria-label="AI mascot video for Pan Happy"></video></div>
+      <div><h4><span lang="en">A mascot that explains nutrition</span><span lang="vi">Mascot giải thích dinh dưỡng</span></h4><p><span lang="en">An AI-generated character that turns a product benefit into a short, friendly story: one of the <b>2 AI videos I produced every day</b>.</span><span lang="vi">Nhân vật tạo bằng AI biến công dụng sản phẩm thành một câu chuyện ngắn, thân thiện: một trong <b>2 video AI mình sản xuất mỗi ngày</b>.</span></p></div>
     </div>
-    <div class="glabel">AI-assisted visuals I produced</div>
-    <div class="ai rv" id="g-ai"></div>
-    <div class="glabel">More top-performing posts <span class="arrows"><button type="button" data-dir="-1" data-for="g-posts" aria-label="Previous posts">←</button><button type="button" data-dir="1" data-for="g-posts" aria-label="Next posts">→</button></span></div>
-    <div class="phones" id="g-posts" tabindex="0" aria-label="Top-performing posts"></div>
+    <div class="glabel"><span lang="en">Proof from the feed</span><span lang="vi">Bằng chứng từ bảng tin</span> <small><span lang="en">Tap any image to enlarge</span><span lang="vi">Bấm vào ảnh để phóng to</span></small></div>
+    <div class="proof rv" data-gal="proof" data-kind="phones"></div>
+    <div class="glabel"><span lang="en">AI-assisted visuals I produced</span><span lang="vi">Hình ảnh mình tạo với AI</span></div>
+    <div class="ai rv" data-gal="ai" data-kind="grid"></div>
+    <div class="glabel"><span lang="en">More top-performing posts</span><span lang="vi">Thêm bài đăng hiệu quả</span> <span class="arrows"><button type="button" data-dir="-1" aria-label="Previous posts">←</button><button type="button" data-dir="1" aria-label="Next posts">→</button></span></div>
+    <div class="phones" id="g-posts" data-gal="posts" data-kind="phones" tabindex="0" aria-label="Top-performing posts"></div>
   </div>
 </section>
 
@@ -413,20 +503,20 @@ dialog#lb::backdrop{background:#0d0809f0}
   <div class="wrap">
     <div class="ctop rv">
       <div>
-        <span class="ctag">Case 2 · Category market analysis · Fintech</span>
-        <h3 class="title">MoMo: <i>mapping the Philippines e-wallet category</i></h3>
-        <div class="team">International Marketing coursework · Report lead, team of 7</div>
+        <span class="ctag"><span lang="en">Case 2 · Category market analysis · Fintech</span><span lang="vi">Dự án 2 · Phân tích thị trường ngành · Fintech</span></span><span class="lead-badge">★ <span lang="en">Team leader</span><span lang="vi">Trưởng nhóm</span></span>
+        <h3 class="title"><span lang="en">MoMo: <i>mapping the Philippines e-wallet category</i></span><span lang="vi">MoMo: <i>phân tích thị trường ví điện tử Philippines</i></span></h3>
+        <div class="team"><span lang="en"><b>Team leader &amp; report lead</b> of 7 · International Marketing coursework</span><span lang="vi"><b>Trưởng nhóm &amp; phụ trách báo cáo</b> nhóm 7 người · Môn Marketing quốc tế</span></div>
       </div>
-      <div class="cstats"><div><b>~80%</b><span>market held by GCash and PayMaya together</span></div><div><b>5</b><span>layers: PESTEL, category, company, STP, entry mode</span></div></div>
+      <div class="cstats"><div><b>7</b><span><span lang="en">teammates I led from brief to final submission</span><span lang="vi">thành viên mình dẫn dắt từ đề bài đến bài nộp cuối</span></span></div><div><b>~80%</b><span><span lang="en">market held by GCash and PayMaya together</span><span lang="vi">thị phần thuộc về GCash và PayMaya</span></span></div></div>
     </div>
     <div class="cols rv">
-      <div><h4>Context</h4><p>MoMo, <b>Vietnam's leading e-wallet</b>, was considering expansion into the Philippines. The team split the analysis into layers before assembling <b>one report</b>.</p></div>
-      <div><h4>My role</h4><p><mark>Category (micro) market analysis</mark> plus <mark>report lead</mark>: built the report flow, owned the cover and formatting, and submitted the final report and slide deck.</p></div>
-      <div><h4>Approach</h4><p>Mapped the competitive landscape, where <b>GCash and PayMaya hold roughly 80%</b> of the market, and analyzed local consumer habits and attitudes toward e-wallets.</p></div>
+      <div><h4><span lang="en">Context</span><span lang="vi">Bối cảnh</span></h4><p><span lang="en">MoMo, <b>Vietnam's leading e-wallet</b>, was considering expansion into the Philippines. The analysis had five layers (PESTEL, category, company, STP, entry mode) that had to become <b>one coherent report</b>.</span><span lang="vi">MoMo, <b>ví điện tử hàng đầu Việt Nam</b>, cân nhắc mở rộng sang Philippines. Bài phân tích gồm năm lớp (PESTEL, ngành, doanh nghiệp, STP, phương thức thâm nhập) cần ghép thành <b>một báo cáo thống nhất</b>.</span></p></div>
+      <div><h4><span lang="en">My role</span><span lang="vi">Vai trò</span></h4><p><span lang="en"><mark>Team leader and report lead</mark>: split the work across 7 members, set deadlines, built the report flow, owned the <b>category (micro) market analysis</b>, the cover and formatting, and submitted the final report and deck.</span><span lang="vi"><mark>Trưởng nhóm và phụ trách báo cáo</mark>: phân công cho 7 thành viên, đặt deadline, xây dựng mạch báo cáo, phụ trách <b>phân tích thị trường ngành (vi mô)</b>, trang bìa và định dạng, và nộp báo cáo cùng slide cuối cùng.</span></p></div>
+      <div><h4><span lang="en">Approach</span><span lang="vi">Cách làm</span></h4><p><span lang="en">Mapped the competitive landscape, where <b>GCash and PayMaya hold roughly 80%</b> of the market, and analyzed local consumer habits and attitudes toward e-wallets.</span><span lang="vi">Vẽ bức tranh cạnh tranh, nơi <b>GCash và PayMaya nắm khoảng 80%</b> thị trường, và phân tích thói quen, thái độ của người dùng địa phương với ví điện tử.</span></p></div>
     </div>
-    <p class="pull rv">Knowing who the real competitors are and how locals actually pay is what turns a market-entry idea into a plan someone could execute.</p>
-    <div class="glabel">From the report</div>
-    <div class="slides rv" id="g-momo"></div>
+    <p class="pull rv"><span lang="en">Knowing who the real competitors are and how locals actually pay is what turns a market-entry idea into a plan someone could execute.</span><span lang="vi">Hiểu đối thủ thật sự là ai và người dân địa phương thanh toán thế nào là điều biến ý tưởng thâm nhập thị trường thành một kế hoạch có thể thực thi.</span></p>
+    <div class="glabel"><span lang="en">From the report</span><span lang="vi">Trích từ báo cáo</span></div>
+    <div class="slides rv" data-gal="momo" data-kind="slides"></div>
   </div>
 </section>
 
@@ -434,20 +524,20 @@ dialog#lb::backdrop{background:#0d0809f0}
   <div class="wrap">
     <div class="ctop rv">
       <div>
-        <span class="ctag">Case 3 · Marketing strategy &amp; design · Personal care</span>
-        <h3 class="title">Dove Deep Moisture: <i>leading the strategy section</i></h3>
-        <div class="team">Principles of Marketing coursework · Team leader of 5</div>
+        <span class="ctag"><span lang="en">Case 3 · Marketing strategy &amp; design · Personal care</span><span lang="vi">Dự án 3 · Chiến lược marketing &amp; thiết kế · Chăm sóc cá nhân</span></span><span class="lead-badge">★ <span lang="en">Team leader</span><span lang="vi">Trưởng nhóm</span></span>
+        <h3 class="title"><span lang="en">Dove Deep Moisture: <i>leading the strategy</i></span><span lang="vi">Dove Deep Moisture: <i>dẫn dắt chiến lược</i></span></h3>
+        <div class="team"><span lang="en"><b>Team leader</b> of 5 · Principles of Marketing coursework</span><span lang="vi"><b>Trưởng nhóm</b> 5 người · Môn Nguyên lý Marketing</span></div>
       </div>
-      <div class="cstats"><div><b>5</b><span>plan sections coordinated as team leader</span></div><div><b>1</b><span>"Real Beauty" narrative every tactic stayed inside</span></div></div>
+      <div class="cstats"><div><b>5</b><span><span lang="en">members I coordinated across every section</span><span lang="vi">thành viên mình điều phối ở mọi phần</span></span></div><div><b>1</b><span><span lang="en">"Real Beauty" narrative every tactic stayed inside</span><span lang="vi">câu chuyện "Real Beauty" xuyên suốt mọi chiến thuật</span></span></div></div>
     </div>
     <div class="cols rv">
-      <div><h4>Context</h4><p>A full marketing plan for <b>Dove Deep Moisture Body Wash</b>. I co-owned Section 3, Marketing Strategy &amp; Final Design: the part that <mark>turns analysis into an actual plan</mark>.</p></div>
-      <div><h4>My role</h4><p><b>Team lead</b> across Situation Analysis, SWOT and Objectives, Action Programs and Executive Summary, and <b>co-owner</b> of Marketing Strategy &amp; Final Design.</p></div>
-      <div><h4>Approach</h4><p>Directed how the SWOT became <b>concrete tactics</b>, and co-designed the final creative direction while keeping every recommendation inside Dove's <mark>"Real Beauty"</mark> narrative.</p></div>
+      <div><h4><span lang="en">Context</span><span lang="vi">Bối cảnh</span></h4><p><span lang="en">A full marketing plan for <b>Dove Deep Moisture Body Wash</b>. Section 3, Marketing Strategy &amp; Final Design, is the part that <mark>turns analysis into an actual plan</mark>.</span><span lang="vi">Một kế hoạch marketing hoàn chỉnh cho <b>sữa tắm Dove Deep Moisture</b>. Phần 3, Chiến lược Marketing &amp; Thiết kế, là nơi <mark>biến phân tích thành kế hoạch thực tế</mark>.</span></p></div>
+      <div><h4><span lang="en">My role</span><span lang="vi">Vai trò</span></h4><p><span lang="en"><mark>Team leader</mark>: coordinated 5 members across Situation Analysis, SWOT &amp; Objectives, Action Programs and Executive Summary, and <b>co-owned Marketing Strategy &amp; Final Design</b>.</span><span lang="vi"><mark>Trưởng nhóm</mark>: điều phối 5 thành viên qua các phần Phân tích tình hình, SWOT &amp; Mục tiêu, Chương trình hành động và Tóm tắt, đồng thời <b>đồng phụ trách Chiến lược Marketing &amp; Thiết kế</b>.</span></p></div>
+      <div><h4><span lang="en">Approach</span><span lang="vi">Cách làm</span></h4><p><span lang="en">Directed how the SWOT became <b>concrete tactics</b>, and co-designed the final creative direction while keeping every recommendation inside Dove's <mark>"Real Beauty"</mark> narrative.</span><span lang="vi">Định hướng cách chuyển SWOT thành <b>chiến thuật cụ thể</b>, đồng thiết kế hướng sáng tạo cuối cùng và giữ mọi đề xuất trong câu chuyện <mark>"Real Beauty"</mark> của Dove.</span></p></div>
     </div>
-    <p class="pull rv">A plan's strategy section is where all the earlier research either pays off or falls apart.</p>
-    <div class="glabel">From the plan</div>
-    <div class="slides rv" id="g-dove"></div>
+    <p class="pull rv"><span lang="en">A plan's strategy section is where all the earlier research either pays off or falls apart.</span><span lang="vi">Phần chiến lược là nơi mọi nghiên cứu trước đó hoặc phát huy giá trị, hoặc đổ vỡ.</span></p>
+    <div class="glabel"><span lang="en">From the plan</span><span lang="vi">Trích từ kế hoạch</span></div>
+    <div class="slides rv" data-gal="dove" data-kind="slides"></div>
   </div>
 </section>
 
@@ -455,20 +545,20 @@ dialog#lb::backdrop{background:#0d0809f0}
   <div class="wrap">
     <div class="ctop rv">
       <div>
-        <span class="ctag">Case 4 · Target market analysis (STP) · Media-commerce</span>
-        <h3 class="title">Yeah1 Group: <i>who is "shoppertainment" for?</i></h3>
-        <div class="team">Marketing Strategy coursework · Member of a team of 8</div>
+        <span class="ctag"><span lang="en">Case 4 · Target market analysis (STP) · Media-commerce</span><span lang="vi">Dự án 4 · Phân tích thị trường mục tiêu (STP) · Media-commerce</span></span>
+        <h3 class="title"><span lang="en">Yeah1 Group: <i>who is "shoppertainment" for?</i></span><span lang="vi">Yeah1 Group: <i>"shoppertainment" dành cho ai?</i></span></h3>
+        <div class="team"><span lang="en">Marketing Strategy coursework · Member of a team of 8</span><span lang="vi">Môn Chiến lược Marketing · Thành viên nhóm 8 người</span></div>
       </div>
-      <div class="cstats"><div><b>2</b><span>primary personas built</span></div><div><b>3</b><span>players mapped: Yeah1, VieON, POPS</span></div></div>
+      <div class="cstats"><div><b>2</b><span><span lang="en">primary personas built</span><span lang="vi">chân dung khách hàng chính</span></span></div><div><b>3</b><span><span lang="en">players mapped: Yeah1, VieON, POPS</span><span lang="vi">đối thủ được định vị: Yeah1, VieON, POPS</span></span></div></div>
     </div>
     <div class="cols rv">
-      <div><h4>Context</h4><p>Yeah1 was repositioning from traditional media into a <b>content-to-commerce ecosystem</b>. My section answered: <mark>who exactly is this for</mark>, and where does Yeah1 sit against competitors?</p></div>
-      <div><h4>My role</h4><p><b>Market segmentation</b>, target market pen portraits, <b>positioning with a perceptual map</b> and entry mode, plus standardization vs. adaptation for premium content.</p></div>
-      <div><h4>Approach</h4><p>Segmented around the shift toward <b>Gen Z and Millennials</b> and the rise of shoppertainment, built two personas, then positioned Yeah1 against <b>VieON and POPS Worldwide</b>.</p></div>
+      <div><h4><span lang="en">Context</span><span lang="vi">Bối cảnh</span></h4><p><span lang="en">Yeah1 was repositioning from traditional media into a <b>content-to-commerce ecosystem</b>. My section answered: <mark>who exactly is this for</mark>, and where does Yeah1 sit against competitors?</span><span lang="vi">Yeah1 đang tái định vị từ truyền thông truyền thống sang <b>hệ sinh thái từ nội dung đến thương mại</b>. Phần của mình trả lời: <mark>chính xác là dành cho ai</mark>, và Yeah1 đứng ở đâu so với đối thủ?</span></p></div>
+      <div><h4><span lang="en">My role</span><span lang="vi">Vai trò</span></h4><p><span lang="en"><b>Market segmentation</b>, target market pen portraits, <b>positioning with a perceptual map</b> and entry mode, plus standardization vs. adaptation for premium content.</span><span lang="vi"><b>Phân khúc thị trường</b>, chân dung khách hàng mục tiêu, <b>định vị bằng bản đồ nhận thức</b> và phương thức thâm nhập, cùng bài toán chuẩn hóa hay thích ứng cho nội dung cao cấp.</span></p></div>
+      <div><h4><span lang="en">Approach</span><span lang="vi">Cách làm</span></h4><p><span lang="en">Segmented around the shift toward <b>Gen Z and Millennials</b> and the rise of shoppertainment, built two personas, then positioned Yeah1 against <b>VieON and POPS Worldwide</b>.</span><span lang="vi">Phân khúc dựa trên sự dịch chuyển sang <b>Gen Z và Millennials</b> cùng xu hướng shoppertainment, xây hai chân dung khách hàng, rồi định vị Yeah1 so với <b>VieON và POPS Worldwide</b>.</span></p></div>
     </div>
-    <p class="pull rv">Positioning isn't just where the logo sits on a chart. It only means something once you've defined who is supposed to recognize it there.</p>
-    <div class="glabel">From the deck</div>
-    <div class="slides rv" id="g-yeah1"></div>
+    <p class="pull rv"><span lang="en">Positioning isn't just where the logo sits on a chart. It only means something once you've defined who is supposed to recognize it there.</span><span lang="vi">Định vị không chỉ là vị trí logo trên biểu đồ. Nó chỉ có ý nghĩa khi bạn đã xác định ai sẽ nhận ra thương hiệu ở vị trí đó.</span></p>
+    <div class="glabel"><span lang="en">From the deck</span><span lang="vi">Trích từ slide</span></div>
+    <div class="slides rv" data-gal="yeah1" data-kind="slides"></div>
   </div>
 </section>
 
@@ -476,39 +566,36 @@ dialog#lb::backdrop{background:#0d0809f0}
   <div class="wrap">
     <div class="ctop rv">
       <div>
-        <span class="ctag">Case 5 · E-commerce brand &amp; email marketing · Gaming peripherals</span>
-        <h3 class="title">Pumpkinrekaf: <i>selling a Faker-edition mouse</i></h3>
-        <div class="team">E-commerce coursework · Founder / CEO role in a simulated store</div>
-        <div class="tools"><span><b>HubSpot</b> · email campaign</span><span><b>HeyGen</b> · AI promo video</span><span><b>Canva Sites</b> · store website</span></div>
-        <a class="btn visit" href="https://pumpkinrekaf.my.canva.site/">Visit the store website ↗</a>
+        <span class="ctag"><span lang="en">Case 5 · E-commerce brand &amp; email marketing · Gaming</span><span lang="vi">Dự án 5 · Thương hiệu TMĐT &amp; email marketing · Gaming</span></span>
+        <h3 class="title"><span lang="en">Pumpkinrekaf: <i>selling a Faker-edition mouse</i></span><span lang="vi">Pumpkinrekaf: <i>bán chuột phiên bản Faker</i></span></h3>
+        <div class="team"><span lang="en">E-commerce coursework · <b>Founder / CEO</b> of a simulated store</span><span lang="vi">Môn Thương mại điện tử · <b>Founder / CEO</b> một cửa hàng giả lập</span></div>
+        <div class="tools"><span><b>HubSpot</b> · <span lang="en">email campaign</span><span lang="vi">chiến dịch email</span></span><span><b>HeyGen</b> · <span lang="en">AI promo video</span><span lang="vi">video quảng cáo AI</span></span><span><b>Canva Sites</b> · <span lang="en">store website</span><span lang="vi">website cửa hàng</span></span></div>
+        <a class="btn visit" href="https://pumpkinrekaf.my.canva.site/"><span lang="en">Visit the store website ↗</span><span lang="vi">Xem website cửa hàng ↗</span></a>
       </div>
-      <div class="cstats"><div><b>50</b><span>first online customers: the scarcity hook</span></div><div><b>50%</b><span>maximum discount in the launch window</span></div></div>
+      <div class="cstats"><div><b>50</b><span><span lang="en">first online customers: the scarcity hook</span><span lang="vi">khách hàng online đầu tiên: điểm nhấn khan hiếm</span></span></div><div><b>50%</b><span><span lang="en">maximum discount in the launch window</span><span lang="vi">mức giảm tối đa trong đợt ra mắt</span></span></div></div>
     </div>
     <div class="cols rv">
-      <div><h4>Context</h4><p>I ran the seller side of e-commerce myself, building a brand, <b>Pumpkinrekaf</b>, from scratch to sell the <b>Razer DeathAdder V3 Pro Faker Edition</b> to gamers and fans of Faker and T1.</p></div>
-      <div><h4>My role</h4><p><mark>Brand identity</mark>, a <mark>retail website</mark>, an <mark>email campaign sent through HubSpot</mark>, and a promotional AI video made with HeyGen.</p></div>
-      <div><h4>Approach</h4><p>Built around acquisition and conversion: <b>first 50 online customers</b>, a limited window, <b>up to 50% off</b>, and a fan-styled testimonial speaking to the audience.</p></div>
+      <div><h4><span lang="en">Context</span><span lang="vi">Bối cảnh</span></h4><p><span lang="en">I ran the seller side of e-commerce myself, building a brand, <b>Pumpkinrekaf</b>, from scratch to sell the <b>Razer DeathAdder V3 Pro Faker Edition</b> to gamers and fans of Faker and T1.</span><span lang="vi">Mình tự vận hành phía người bán, xây dựng thương hiệu <b>Pumpkinrekaf</b> từ con số 0 để bán <b>Razer DeathAdder V3 Pro Faker Edition</b> cho game thủ và fan của Faker, T1.</span></p></div>
+      <div><h4><span lang="en">My role</span><span lang="vi">Vai trò</span></h4><p><span lang="en"><mark>Brand identity</mark>, a <mark>retail website</mark>, an <mark>email campaign sent through HubSpot</mark>, and a promotional AI video made with HeyGen.</span><span lang="vi"><mark>Nhận diện thương hiệu</mark>, <mark>website bán hàng</mark>, <mark>chiến dịch email gửi qua HubSpot</mark> và video quảng cáo AI làm bằng HeyGen.</span></p></div>
+      <div><h4><span lang="en">Approach</span><span lang="vi">Cách làm</span></h4><p><span lang="en">Built around acquisition and conversion: <b>first 50 online customers</b>, a limited window, <b>up to 50% off</b>, and a fan-styled message speaking to the audience.</span><span lang="vi">Xoay quanh thu hút và chuyển đổi: <b>50 khách online đầu tiên</b>, thời gian giới hạn, <b>giảm đến 50%</b> và thông điệp mang chất fan.</span></p></div>
     </div>
-    <p class="pull rv">A promotion converts better when the scarcity is specific: 50 customers, until June 15. A real deadline is what moves someone from reading to buying.</p>
-    <div class="glabel">The store, the video and the emails</div>
-    <div class="store rv">
-      <figure class="big"><button class="shot" data-g="pk" type="button"><img src="img/pk-web-1.jpg" alt="Pumpkinrekaf store website: home page" loading="lazy"></button><figcaption class="cap">Store website home page, built with Canva Sites</figcaption></figure>
-      <figure><button class="shot" data-g="pk" type="button"><img src="img/pk-web-2.jpg" alt="Pumpkinrekaf website: About us, with me as CEO" loading="lazy"></button><figcaption class="cap">"About us": me as the store's CEO</figcaption></figure>
-      <figure><button class="shot" data-g="pk" type="button"><img src="img/pk-web-3.jpg" alt="Pumpkinrekaf website: product feature section" loading="lazy"></button><figcaption class="cap">Product feature section</figcaption></figure>
-      <figure class="big"><div class="vid" data-video="img/pk-video.mp4" data-poster="img/pk-3.jpg"><button class="shot" data-g="pk" type="button"><img src="img/pk-3.jpg" alt="AI-presenter promo video made with HeyGen" loading="lazy"></button></div><figcaption class="cap">AI-presenter promo video made with HeyGen</figcaption></figure>
-      <figure class="tall"><button class="shot" data-g="pk" type="button"><img src="img/pk-1.jpg" alt="HubSpot email campaign: summer launch" loading="lazy"></button><figcaption class="cap">HubSpot email: summer launch</figcaption></figure>
-      <figure class="tall"><button class="shot" data-g="pk" type="button"><img src="img/pk-2.jpg" alt="HubSpot email: offer for the first 50 online customers" loading="lazy"></button><figcaption class="cap">HubSpot email: first-50-customers offer</figcaption></figure>
+    <p class="pull rv"><span lang="en">A promotion converts better when the scarcity is specific: 50 customers, until June 15. A real deadline is what moves someone from reading to buying.</span><span lang="vi">Khuyến mãi chuyển đổi tốt hơn khi sự khan hiếm thật cụ thể: 50 khách, đến hết 15/6. Một deadline thật là thứ khiến người ta chuyển từ đọc sang mua.</span></p>
+    <div class="glabel"><span lang="en">The store, the video and the email</span><span lang="vi">Website, video và email</span></div>
+    <div class="store rv" data-gal="pkweb" data-kind="store"></div>
+    <div class="pkrow rv">
+      <div><div class="yt w" data-yt="8NppanSAUCI"><img src="assets/pk-video-poster.jpg" alt="" loading="lazy"><button class="play" type="button" aria-label="Play the HeyGen promo video">▶</button></div><p class="cap"><span lang="en">AI-presenter promo video made with HeyGen</span><span lang="vi">Video quảng cáo với người dẫn AI làm bằng HeyGen</span> · <a class="ytl" href="https://www.youtube.com/watch?v=8NppanSAUCI">YouTube ↗</a></p></div>
+      <figure class="mail" style="margin:0"><button class="shot" data-g="pkweb" type="button"><img src="assets/pk-1.jpg" alt="HubSpot email campaign" data-vi="Chiến dịch email trên HubSpot" loading="lazy"></button><figcaption class="cap"><span lang="en">HubSpot email: summer launch and first-50 offer</span><span lang="vi">Email HubSpot: ra mắt mùa hè và ưu đãi 50 khách đầu tiên</span></figcaption></figure>
     </div>
   </div>
 </section>
 
 <section class="band" style="padding-top:clamp(48px,5vw,72px)">
   <div class="wrap">
-    <span class="kick">More strategy work</span>
-    <h2>Two more <i>analysis projects</i></h2>
+    <span class="kick"><span lang="en">More strategy work</span><span lang="vi">Thêm dự án chiến lược</span></span>
+    <h2><span lang="en">Two more <i>analysis projects</i></span><span lang="vi">Hai dự án <i>phân tích khác</i></span></h2>
     <div class="more2">
-      <article class="rv" style="--c:#1f36c7"><div class="art" style="background:#1f36c7" data-photo="img/unilever-1.jpg" data-g="more" data-alt="Unilever purpose-led strategy">Unilever</div><div class="body"><h3>Unilever: purpose-led strategy</h3><p>Analyzed the <b>trade-off between corporate purpose and profitability</b> in Unilever's strategy.</p></div></article>
-      <article class="rv" style="--c:#b8603a"><div class="art" style="background:#b8603a" data-photo="img/lenly-1.jpg" data-g="more" data-alt="Lenly Craft startup business proposal">Lenly Craft</div><div class="body"><h3>Lenly Craft: startup business proposal</h3><p>Built a business proposal with <b>SWOT and a financial break-even analysis</b>.</p></div></article>
+      <article class="rv" style="--c:#1f36c7"><div class="art" style="background:#1f36c7">Unilever</div><div class="body"><h3><span lang="en">Unilever: purpose-led strategy</span><span lang="vi">Unilever: chiến lược dẫn dắt bởi mục đích</span></h3><p><span lang="en">Analyzed the <b>trade-off between corporate purpose and profitability</b> in Unilever's strategy.</span><span lang="vi">Phân tích <b>sự đánh đổi giữa mục đích doanh nghiệp và lợi nhuận</b> trong chiến lược của Unilever.</span></p></div></article>
+      <article class="rv" style="--c:#b8603a"><div class="art" style="background:#b8603a"><button class="shot" data-g="more" type="button"><img src="assets/lenly-1.jpg" alt="Lenly Craft financial statements" data-vi="Báo cáo tài chính Lenly Craft" loading="lazy"></button></div><div class="body"><h3><span lang="en">Lenly Craft: startup business proposal</span><span lang="vi">Lenly Craft: đề xuất kinh doanh khởi nghiệp</span></h3><p><span lang="en">Built a business proposal with <b>SWOT, financial statements and a break-even analysis</b>.</span><span lang="vi">Xây dựng đề xuất kinh doanh với <b>SWOT, báo cáo tài chính và phân tích điểm hòa vốn</b>.</span></p></div></article>
     </div>
   </div>
 </section>
@@ -517,85 +604,128 @@ dialog#lb::backdrop{background:#0d0809f0}
   <div class="wrap">
     <div class="rhead rv">
       <div>
-        <span class="kick">Research</span>
+        <span class="kick"><span lang="en">Research</span><span lang="vi">Nghiên cứu</span></span>
         <h2 class="quote">Scrolling Into Action: How FOMO and Materialism Mediate the Impact of TikTok Influencers on Gen Z Purchase Intentions in Vietnam</h2>
       </div>
       <dl class="facts">
-        <div><dt>Journal</dt><dd>International Journal of Innovation Scientific Research and Review (IJISRR)</dd></div>
-        <div><dt>Status</dt><dd>Accepted · Manuscript ID 67261 · May 2026</dd></div>
-        <div><dt>My role</dt><dd>First &amp; corresponding author</dd></div>
-        <div><dt>Method</dt><dd>Survey design, PLS-SEM in SmartPLS 4</dd></div>
-        <div><dt>Sample</dt><dd>287 Vietnamese Gen Z respondents</dd></div>
-        <div><dt>Supervisor</dt><dd>MSc. Lai Vinh Phuc</dd></div>
+        <div><dt><span lang="en">Journal</span><span lang="vi">Tạp chí</span></dt><dd>International Journal of Innovation Scientific Research and Review (IJISRR)</dd></div>
+        <div><dt><span lang="en">Status</span><span lang="vi">Trạng thái</span></dt><dd><span lang="en">Accepted · Manuscript ID 67261 · May 2026</span><span lang="vi">Đã được chấp nhận · Mã bản thảo 67261 · 05/2026</span></dd></div>
+        <div><dt><span lang="en">My role</span><span lang="vi">Vai trò</span></dt><dd><span lang="en">First &amp; corresponding author</span><span lang="vi">Tác giả chính &amp; tác giả liên hệ</span></dd></div>
+        <div><dt><span lang="en">Method</span><span lang="vi">Phương pháp</span></dt><dd><span lang="en">Survey design, PLS-SEM in SmartPLS 4</span><span lang="vi">Thiết kế khảo sát, PLS-SEM trên SmartPLS 4</span></dd></div>
+        <div><dt><span lang="en">Sample</span><span lang="vi">Mẫu</span></dt><dd><span lang="en">287 Vietnamese Gen Z respondents</span><span lang="vi">287 người Gen Z Việt Nam</span></dd></div>
+        <div><dt><span lang="en">Supervisor</span><span lang="vi">Hướng dẫn</span></dt><dd>MSc. Lai Vinh Phuc</dd></div>
       </dl>
     </div>
     <div class="model rv">
-      <div class="fig" role="img" aria-label="Research model: TikTok influencers affect FOMO and materialism, which in turn affect Gen Z purchase intention. The model explains 53.2% of the variance in purchase intention."><svg id="svg"></svg></div>
-      <div class="big"><b>53.2%</b><p>of the variance in Gen Z purchase intention explained by the model. I translated the results into insights on how influencers, FOMO and materialism drive buying.</p></div>
-      <div class="paper"><button class="shot" data-g="paper" type="button"><img src="img/paper.jpg" alt="First page of the research article" loading="lazy"></button><div class="cap">First page of the article</div></div>
+      <div class="mgrid">
+        <div>
+          <div class="fig" role="img" aria-label="Research model: exposure to TikTok influencers leads to imitation of influencers (H0), which leads to social comparison (H1) and materialism (H2). Social comparison leads to FOMO (H3), buying intention (H4) and materialism (H5). Buying intention links to materialism (H6). Gender moderates the social comparison to FOMO path (H7)."><svg id="svg"></svg></div>
+          <div class="swipe"><span lang="en">Swipe to see the whole model →</span><span lang="vi">Vuốt ngang để xem toàn bộ mô hình →</span></div>
+          <div class="legend"><span><i></i><span lang="en">Hypothesized path (H0–H6)</span><span lang="vi">Giả thuyết (H0–H6)</span></span><span><i class="d"></i><span lang="en">Moderating effect of gender (H7)</span><span lang="vi">Tác động điều tiết của giới tính (H7)</span></span></div>
+        </div>
+        <div class="big"><b>53.2%</b><p><span lang="en">of the variance in Gen Z purchase intention explained by the model. I translated the results into insights on how influencers, FOMO and materialism drive buying.</span><span lang="vi">biến thiên trong ý định mua của Gen Z được mô hình giải thích. Mình chuyển kết quả thành insight về cách influencer, FOMO và chủ nghĩa vật chất thúc đẩy hành vi mua.</span></p>
+          <div class="paper"><button class="shot" data-g="paper" type="button"><img src="assets/paper.jpg" alt="First page of the research article" data-vi="Trang đầu bài báo" loading="lazy"></button><div class="cap"><span lang="en">First page of the article</span><span lang="vi">Trang đầu bài báo</span></div></div>
+        </div>
+      </div>
     </div>
+  </div>
+</section>
+
+<section class="band club" id="community">
+  <div class="wrap">
+    <div class="chead2 rv">
+      <div>
+        <span class="kick">IU Buddy Club · <span lang="en">Oct 2023 – May 2026</span><span lang="vi">10/2023 – 05/2026</span></span>
+        <h2><span lang="en">My second home <i>during my university journey</i></span><span lang="vi">Ngôi nhà thứ hai <i>trong hành trình đại học</i></span></h2>
+        <p class="lead"><span lang="en">IU Buddy is the International University club that welcomes and supports exchange students. As a <b>Content Creator in the Marketing team</b>, I ran the club's social content, coordinated cultural workshops and mentored exchange students, from orientation day and welcome dinners to a charity trip, the International Fair and many farewells.</span><span lang="vi">IU Buddy là CLB của Trường Đại học Quốc tế chào đón và hỗ trợ sinh viên trao đổi. Là <b>Content Creator trong ban Marketing</b>, mình phụ trách nội dung mạng xã hội, điều phối workshop văn hóa và đồng hành cùng sinh viên quốc tế, từ ngày định hướng, tiệc chào mừng đến chuyến thiện nguyện, International Fair và những buổi chia tay.</span></p>
+      </div>
+      <div class="cnum"><div><b>2.5</b><span><span lang="en">years in the club</span><span lang="vi">năm gắn bó</span></span></div><div><b>10+</b><span><span lang="en">events captured here</span><span lang="vi">sự kiện được lưu lại</span></span></div><div><b>~100</b><span><span lang="en">international students at International Fair 2024</span><span lang="vi">sinh viên quốc tế tại International Fair 2024</span></span></div></div>
+    </div>
+    <div class="cfeat rv">
+      <div class="vbox w"><video controls preload="none" playsinline poster="assets/buddy-video-poster.jpg" src="assets/buddy-video.mp4" aria-label="IU Buddy recap video"></video></div>
+      <div class="press">
+        <span class="src"><span lang="en">In the press · Tiền Phong</span><span lang="vi">Báo chí · Tiền Phong</span></span>
+        <h3><span lang="en">IU's student exchange model, featured by Tiền Phong (Aug 2024)</span><span lang="vi">Mô hình giao lưu sinh viên quốc tế của IU trên báo Tiền Phong (08/2024)</span></h3>
+        <p><span lang="en">The article highlights the International Fair run with IU Buddy: nearly 100 international students explored food cultures from different countries at more than 10 food and drink booths.</span><span lang="vi">Bài báo nhắc đến International Fair tổ chức cùng IU Buddy: gần 100 sinh viên quốc tế khám phá văn hóa ẩm thực các nước qua hơn 10 gian hàng đồ ăn, thức uống.</span></p>
+        <a href="https://svvn.tienphong.vn/an-tuong-voi-mo-hinh-day-manh-cac-hoat-dong-giao-luu-trao-doi-sinh-vien-quoc-te-cua-sinh-vien-tp-hcm-post1663202.tpo"><span lang="en">Read the article ↗</span><span lang="vi">Đọc bài báo ↗</span></a>
+      </div>
+    </div>
+    <div class="events" id="events"></div>
   </div>
 </section>
 
 <section class="band" id="creative">
   <div class="wrap">
-    <span class="kick">Videos &amp; creative works</span>
-    <h2>Things I make <i>when the brief is mine</i></h2>
-    <div class="cgrid2">
-      <article class="work tk rv"><div class="vid" data-video="img/tiktok-video.mp4" data-poster="img/tiktok.jpg"><button class="shot" data-g="works" type="button"><img src="img/tiktok.jpg" alt="My League of Legends and esports TikTok channel" loading="lazy"></button></div><div class="tg">Personal project</div><h3>LoL &amp; esports TikTok</h3><p>An organic League of Legends / esports fan channel built from scratch, now at <mark>39.6K likes</mark>.</p></article>
-      <div class="hstack">
-      <article class="work row rv"><div class="vid h" data-video="img/garnier-video.mp4" data-poster="img/garnier.jpg"><button class="shot" data-g="works" type="button"><img src="img/garnier.jpg" alt="Garnier Micellar Water customer journey video" loading="lazy"></button></div><div class="txt"><div class="tg">Sales Management coursework</div><h3>Garnier customer journey</h3><p>A product video mapping the customer experience <b>from pre-purchase to post-purchase</b>.</p></div></article>
-      <article class="work row rv"><div class="vid h" data-video="img/ob-video.mp4"><div class="obcard"><div>With great power comes <span>great responsibility</span></div></div></div><div class="txt"><div class="tg">Organizational Behavior coursework</div><h3>Power &amp; ethics video</h3><p>A video exploring <b>leadership, power and ethics</b> in organizations.</p></div></article>
+    <span class="kick"><span lang="en">Videos &amp; creative works</span><span lang="vi">Video &amp; tác phẩm sáng tạo</span></span>
+    <h2><span lang="en">Things I make <i>when the brief is mine</i></span><span lang="vi">Những thứ mình làm <i>khi tự ra đề bài</i></span></h2>
+    <div class="tk rv">
+      <div class="ph">
+        <div class="pframe vid"><video controls preload="none" playsinline poster="assets/tiktok-video-poster.jpg" src="assets/tiktok-video.mp4" aria-label="Screen recording of my TikTok profile"></video></div>
+        <div class="pframe"><button class="shot" data-g="tiktok" type="button"><img src="assets/tiktok-1.jpg" alt="TikTok analytics: 304.5K post views, 38.8K likes, 4.3K shares in 365 days" data-vi="Số liệu TikTok: 304,5K lượt xem, 38,8K lượt thích, 4,3K lượt chia sẻ trong 365 ngày" loading="lazy"></button></div>
+        <div class="pframe"><button class="shot" data-g="tiktok" type="button"><img src="assets/tiktok.jpg" alt="TikTok viewers: 237.5K total viewers, 137.5K new viewers" data-vi="Người xem TikTok: 237,5K người xem, 137,5K người xem mới" loading="lazy"></button></div>
+      </div>
+      <div>
+        <div class="tg"><span lang="en">Personal project · my own channel</span><span lang="vi">Dự án cá nhân · kênh của mình</span></div>
+        <h3><span lang="en">LoL &amp; esports <i>TikTok</i></span><span lang="vi">TikTok <i>LMHT &amp; esports</i></span></h3>
+        <p><span lang="en">An organic League of Legends and esports fan channel I built from scratch. <mark>78.8% of views came from the For You feed</mark>: the algorithm kept picking the videos up.</span><span lang="vi">Kênh fan Liên Minh Huyền Thoại và esports mình tự xây từ con số 0. <mark>78,8% lượt xem đến từ trang Dành cho bạn</mark>: thuật toán liên tục đề xuất video của kênh.</span></p>
+        <div class="tnum"><div><b>304.5K</b><span><span lang="en">post views</span><span lang="vi">lượt xem bài đăng</span></span></div><div><b>237.5K</b><span><span lang="en">viewers, 137.5K of them new</span><span lang="vi">người xem, 137,5K người mới</span></span></div><div><b>38.8K</b><span><span lang="en">likes</span><span lang="vi">lượt thích</span></span></div><div><b>4.3K</b><span><span lang="en">shares</span><span lang="vi">lượt chia sẻ</span></span></div></div>
+        <p class="cap" style="color:#9d9daa"><span lang="en">TikTok Analytics, last 365 days (Dec 2025 – Dec 2026)</span><span lang="vi">TikTok Analytics, 365 ngày gần nhất (12/2025 – 12/2026)</span></p>
       </div>
     </div>
-    <div class="goth rv">
-      <button class="shot" data-g="works" type="button"><img src="img/gothic.jpg" data-try="img/gothic-1.jpg" alt="Gothic and romantic photo series" loading="lazy"></button>
-      <div><div class="tg" style="font-size:14.5px;font-weight:700;color:var(--gold)">Personal project</div><h3>Gothic photo series</h3><p><b>Creative direction and photography</b> with a gothic, romantic aesthetic: character-driven photos built on mood, styling and composition.</p></div>
+    <div class="cw">
+      <article class="rv"><div class="yt v" data-yt="_tH68GUdtJY" data-start="40"><img src="assets/garnier-video-poster.jpg" alt="" loading="lazy"><button class="play" type="button" aria-label="Play the Garnier video">▶</button></div><div class="tg"><span lang="en">Sales Management coursework</span><span lang="vi">Môn Quản trị bán hàng</span></div><h3><span lang="en">Garnier customer journey</span><span lang="vi">Hành trình khách hàng Garnier</span></h3><p><span lang="en">A product video for Garnier Micellar Water mapping the customer experience <b>from pre-purchase to post-purchase</b>.</span><span lang="vi">Video sản phẩm nước tẩy trang Garnier mô tả trải nghiệm khách hàng <b>từ trước đến sau khi mua</b>.</span></p><a class="ytl ext" href="https://www.youtube.com/watch?v=_tH68GUdtJY&amp;t=40s"><span lang="en">Watch on YouTube ↗</span><span lang="vi">Xem trên YouTube ↗</span></a></article>
+      <article class="rv"><div class="yt w" data-yt="srfGQlneq70"><img src="assets/ob-video-poster.jpg" alt="" loading="lazy"><button class="play" type="button" aria-label="Play the Organizational Behavior video">▶</button></div><div class="tg"><span lang="en">Organizational Behavior coursework</span><span lang="vi">Môn Hành vi tổ chức</span></div><h3><span lang="en">Power &amp; ethics video</span><span lang="vi">Video về quyền lực &amp; đạo đức</span></h3><p><span lang="en">A short film exploring <b>leadership, power and ethics</b> in organizations.</span><span lang="vi">Phim ngắn khai thác chủ đề <b>lãnh đạo, quyền lực và đạo đức</b> trong tổ chức.</span></p><a class="ytl ext" href="https://www.youtube.com/watch?v=srfGQlneq70"><span lang="en">Watch on YouTube ↗</span><span lang="vi">Xem trên YouTube ↗</span></a></article>
     </div>
-    <ul class="chips" style="margin-top:36px" aria-label="Toolkit"><li>Canva</li><li>CapCut</li><li>Meta Business Suite</li><li>HubSpot</li><li>HeyGen</li><li>Microsoft Office</li><li>Excel</li><li>SmartPLS 4</li><li>Google Forms</li><li>ChatGPT</li><li>Claude</li><li>Gemini</li><li>Grok</li></ul>
+    <div class="goth rv">
+      <div class="gtop">
+        <button class="shot" data-g="gothic" type="button"><img src="assets/gothic.jpg" alt="Instagram profile of the gothic photo series" data-vi="Trang Instagram của bộ ảnh gothic" loading="lazy"></button>
+        <div><div class="tg" style="color:#e2b862"><span lang="en">Personal project · Instagram</span><span lang="vi">Dự án cá nhân · Instagram</span></div><h3><span lang="en">Gothic <i>photo series</i></span><span lang="vi">Bộ ảnh <i>gothic</i></span></h3><p><span lang="en"><b>Creative direction, styling and photography</b> with a gothic, romantic aesthetic: character-driven photos built on mood, costume and composition, published as a series on my own Instagram.</span><span lang="vi"><b>Lên ý tưởng, styling và chụp ảnh</b> theo phong cách gothic lãng mạn: những bức ảnh xây dựng nhân vật qua không khí, trang phục và bố cục, đăng thành series trên Instagram của mình.</span></p></div>
+      </div>
+      <div class="gstrip" data-gal="gothic" data-kind="grid"></div>
+    </div>
+    <ul class="toolkit rv" id="toolkit" aria-label="Toolkit"></ul>
   </div>
 </section>
 
 <section class="band dim" id="dimension">
   <div class="wrap">
-    <h2>Ngoc in <i>another dimension</i></h2>
-    <p class="lead">Off the clock I'm a gamer, a concert regular, a home baker and a traveller. It's where most of my content instincts come from.</p>
+    <h2><span lang="en">Ngoc in <i>another dimension</i></span><span lang="vi">Ngọc ở <i>một chiều không gian khác</i></span></h2>
+    <p class="lead"><span lang="en">Off the clock I'm a gamer, a concert regular, a home baker, a painter, a tutor, a writer and a traveller. It's where most of my content instincts come from.</span><span lang="vi">Ngoài giờ làm, mình là game thủ, fan concert, thợ làm bánh tại gia, người vẽ tranh, gia sư, người viết và kẻ mê du lịch. Phần lớn cảm hứng nội dung của mình đến từ đây.</span></p>
     <div class="bento">
-      <div class="tile t-game rv" data-photo="img/dim-gamer.jpg" data-alt="Gaming and T1">
-        <svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#e2b862" stroke-opacity=".35"><circle cx="300" cy="110" r="90"/><circle cx="300" cy="110" r="60"/><path d="M300 20v180M210 110h180"/></g><path d="M300 60l18 50-18 50-18-50z" fill="#c8102e"/></svg>
-        <div class="who">As a gamer</div><h3>T1 until the end</h3>
-        <p>League of Legends player and <b>devoted T1 fan</b>. I follow the LoL esports scene closely, run a fan channel on TikTok, and play plenty of other games too.</p>
-        <div class="tags"><span>League of Legends</span><span>T1</span><span>Esports</span><span>Other games</span></div>
+      <div class="tile t-game rv" data-gal="gamer">
+        <div class="who"><span lang="en">As a gamer</span><span lang="vi">Là game thủ</span></div><h3>T1 until the end</h3>
+        <p><span lang="en">League of Legends player and <b>devoted T1 and Faker fan</b>. I follow the esports scene closely, run a fan channel on TikTok, and play plenty of other games too.</span><span lang="vi">Người chơi Liên Minh Huyền Thoại và <b>fan cứng của T1, Faker</b>. Mình theo sát esports, làm kênh fan trên TikTok và chơi thêm nhiều game khác.</span></p>
+        <div class="tags"><span>League of Legends</span><span>T1</span><span>Esports</span><span><span lang="en">Other games</span><span lang="vi">Nhiều game khác</span></span></div>
       </div>
-      <div class="tile t-music rv" data-photo="img/dim-concert.jpg" data-alt="Concerts and music festivals">
-        <svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="#e2b862" fill-opacity=".18"><path d="M80 0l40 200H40z"/><path d="M200 0l50 200h-100z"/><path d="M320 0l40 200h-80z"/></g></svg>
-        <div class="who">As a concert-goer</div><h3>Concerts &amp; festivals</h3>
-        <p>Big shows and music festivals are my favourite kind of night out.</p>
-        <div class="tags"><span>BigBang</span><span>Sơn Tùng M-TP</span><span>Y-Fest</span><span>GENfest</span></div>
+      <div class="tile t-music rv" data-gal="concert">
+        <div class="who"><span lang="en">As a concert-goer</span><span lang="vi">Là fan concert</span></div><h3><span lang="en">Concerts &amp; festivals</span><span lang="vi">Concert &amp; lễ hội âm nhạc</span></h3>
+        <p><span lang="en">Big shows and music festivals are my favourite kind of night out.</span><span lang="vi">Những đêm diễn lớn và lễ hội âm nhạc là kiểu đi chơi mình thích nhất.</span></p>
+        <div class="tags"><span>BigBang · G-Dragon</span><span><span lang="en">Son Tung M-TP</span><span lang="vi">Sơn Tùng M-TP</span></span><span>Y-Fest</span><span>GENfest</span></div>
       </div>
-      <div class="tile t-bake rv" data-photo="img/dim-baking.jpg" data-alt="Baking">
-        <svg viewBox="0 0 200 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#e2b862" stroke-opacity=".45" stroke-width="2"><path d="M110 80h70l-8 40h-54z"/><path d="M118 80q27-40 54 0"/><circle cx="145" cy="52" r="5"/></g></svg>
-        <div class="who">As a home baker</div><h3>Baking days</h3>
-        <p>Baking is how I unwind.</p>
+      <div class="tile rv" data-gal="baking">
+        <div class="who"><span lang="en">As a home baker</span><span lang="vi">Là thợ làm bánh</span></div><h3><span lang="en">Baking days</span><span lang="vi">Ngày làm bánh</span></h3>
+        <p><span lang="en">Cookies, dessert cups and pancakes: baking is how I unwind.</span><span lang="vi">Bánh quy, bánh cốc, pancake: làm bánh là cách mình thư giãn.</span></p>
       </div>
-      <div class="tile t-cafe rv" data-photo="img/dim-cafe.jpg" data-alt="Cafés and photos">
-        <svg viewBox="0 0 200 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#e2b862" stroke-opacity=".4" stroke-width="2"><path d="M120 40h50v40a25 25 0 0 1-50 0z"/><path d="M170 50h10a10 10 0 0 1 0 20h-10"/><path d="M135 28c0-8 8-8 8-16M152 28c0-8 8-8 8-16"/></g></svg>
-        <div class="who">As a café hopper</div><h3>Coffee &amp; camera</h3>
-        <p>Pretty cafés and far too many photos.</p>
+      <div class="tile rv" data-gal="painting">
+        <span class="prize"><span lang="en">2nd prize</span><span lang="vi">Giải Nhì</span></span>
+        <div class="who"><span lang="en">As a painter</span><span lang="vi">Là người vẽ</span></div><h3><span lang="en">Drawing &amp; painting</span><span lang="vi">Vẽ tranh</span></h3>
+        <p><span lang="en">Posters and paintings since school, including a 2nd prize in the Thu Duc District traffic-safety drawing contest (2020).</span><span lang="vi">Vẽ poster và tranh từ thời đi học, từng đạt Giải Nhì hội thi vẽ tranh An toàn giao thông quận Thủ Đức (2020).</span></p>
+        <a href="https://web.archive.org/web/20201108110200/https://plo.vn/thoi-su/thanh-thieu-nien-quan-thu-duc-soi-noi-tim-hieu-luat-atgt-948782.html"><span lang="en">News (PLO) ↗</span><span lang="vi">Báo PLO ↗</span></a>
       </div>
-      <div class="tile t-photo rv" data-photo="img/gothic.jpg" data-alt="Gothic portrait series">
-        <div class="who">As a creative</div><h3>Gothic portraits</h3>
-        <p>Styling, mood and composition for my own photo series.</p>
+      <div class="tile t-tutor rv" data-gal="tutor">
+        <div class="who"><span lang="en">As a tutor</span><span lang="vi">Là gia sư</span></div><h3><span lang="en">Explaining simply</span><span lang="vi">Giải thích thật dễ hiểu</span></h3>
+        <p><span lang="en">Before marketing I tutored young students. Parents' thank-you messages are the feedback I'm proudest of, and making things easy to understand is a habit I still use in content.</span><span lang="vi">Trước khi làm marketing, mình từng dạy kèm các bạn nhỏ. Lời cảm ơn của phụ huynh là phản hồi mình tự hào nhất, và thói quen giải thích thật dễ hiểu vẫn theo mình vào công việc làm nội dung.</span></p>
+        <div class="tags"><span><span lang="en">Parent feedback inside</span><span lang="vi">Có phản hồi của phụ huynh</span></span></div>
       </div>
-      <div class="tile t-tutor rv" data-photo="img/dim-tutor.jpg" data-alt="Tutoring">
-        <svg viewBox="0 0 400 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g fill="none" stroke="#e2b862" stroke-opacity=".4" stroke-width="2"><path d="M250 50l55 18 55-18v86l-55 18-55-18z"/><path d="M305 68v86"/></g></svg>
-        <div class="who">As a tutor</div><h3>Explaining simply</h3>
-        <p>Before marketing, I worked as a tutor. Making things easy to understand is a habit I still use in content.</p>
+      <div class="tile t-write rv" data-gal="writer">
+        <span class="prize"><span lang="en">3rd prize · City level</span><span lang="vi">Giải Ba · Cấp Thành phố</span></span>
+        <div class="who"><span lang="en">As a writer</span><span lang="vi">Là người viết</span></div><h3><span lang="en">Words first</span><span lang="vi">Yêu con chữ</span></h3>
+        <p><span lang="en">I love writing. In grade 12 I won <b>3rd prize in Literature</b> at the Ho Chi Minh City excellent-student exam (2021–2022).</span><span lang="vi">Mình thích viết lách. Năm lớp 12, mình đạt <b>Giải Ba môn Ngữ văn</b> kỳ thi Học sinh giỏi cấp Thành phố (năm học 2021–2022).</span></p>
       </div>
     </div>
     <div class="travel rv">
-      <h3>Mountains <i>and</i> sea</h3>
-      <p class="lead">Places I've travelled, from the high passes of the north to the southern coast.</p>
+      <h3><span lang="en">Mountains <i>and</i> sea</span><span lang="vi">Núi <i>và</i> biển</span></h3>
+      <p class="lead"><span lang="en">Ten provinces so far, from the high passes of the north to the Mekong Delta.</span><span lang="vi">Mười tỉnh thành đã đi qua, từ những con đèo phía Bắc đến miền Tây sông nước.</span></p>
       <div class="pcs" id="pcs"></div>
     </div>
   </div>
@@ -604,31 +734,31 @@ dialog#lb::backdrop{background:#0d0809f0}
 <section class="band">
   <div class="testi rv">
     <blockquote>She is a quick learner with diverse experience across various marketing tasks. She consistently demonstrates a positive attitude and takes a proactive approach to her work. I believe Bich Ngoc will be a valuable asset to any team or organization she joins.</blockquote>
-    <cite>Mr. Le Quang Phat<span>Operations Manager, Green Retailing (Pan Happy)</span></cite>
+    <cite>Mr. Le Quang Phat<span><span lang="en">Operations Manager, Green Retailing (Pan Happy)</span><span lang="vi">Quản lý vận hành, Green Retailing (Pan Happy)</span></span></cite>
   </div>
 </section>
 
 <section class="band contact" id="contact">
   <div class="wrap">
-    <h2>Let's build something <i>worth scrolling for</i></h2>
-    <p>Open to marketing roles. I'd love to bring the same curiosity to your team.</p>
+    <h2><span lang="en">Let's build something <i>worth scrolling for</i></span><span lang="vi">Cùng tạo nên điều <i>đáng để lướt xem</i></span></h2>
+    <p><span lang="en">Open to marketing roles. I'd love to bring the same curiosity to your team.</span><span lang="vi">Mình đang tìm cơ hội ở vị trí marketing và rất mong được mang sự tò mò này đến đội ngũ của bạn.</span></p>
     <div class="mail">cv.thbngoc@gmail.com</div>
     <div class="row">
-      <button class="btn solid" type="button" id="copy">Copy email</button>
-      <a class="btn" href="mailto:cv.thbngoc@gmail.com">Send an email</a>
+      <button class="btn solid" type="button" id="copy"><span lang="en">Copy email</span><span lang="vi">Sao chép email</span></button>
+      <a class="btn" href="mailto:cv.thbngoc@gmail.com"><span lang="en">Send an email</span><span lang="vi">Gửi email</span></a>
       <a class="btn" href="https://www.linkedin.com/in/ng%E1%BB%8Dc-tr%E1%BA%A7n-8208a7257">LinkedIn</a>
-      <a class="btn" href="tel:+84888228652">Call 0888 228 652</a>
+      <a class="btn" href="tel:+84888228652"><span lang="en">Call</span><span lang="vi">Gọi</span> 0888 228 652</a>
     </div>
     <div id="copied" aria-live="polite"></div>
-    <p style="font-size:15px">References available on request.</p>
+    <p style="font-size:15px"><span lang="en">References available on request.</span><span lang="vi">Thông tin người tham chiếu được cung cấp khi có yêu cầu.</span></p>
   </div>
 </section>
 </main>
-<footer><span>© 2026 Tran Hong Bich Ngoc</span><a href="#cover">Back to top ↑</a></footer>
+<footer><span>© 2026 Tran Hong Bich Ngoc</span><a href="#cover"><span lang="en">Back to top ↑</span><span lang="vi">Lên đầu trang ↑</span></a></footer>
 
 <dialog id="lb" aria-label="Image viewer">
   <div class="lbin">
-    <div class="lbbar"><span id="lbcount"></span><button type="button" id="lbx">Close ✕</button></div>
+    <div class="lbbar"><span id="lbcount"></span><button type="button" id="lbx"><span lang="en">Close</span><span lang="vi">Đóng</span> ✕</button></div>
     <div class="lbimg"><img id="lbimg" alt=""></div>
     <div class="lbnav"><button type="button" id="lbp" aria-label="Previous image">←</button><div id="lbcap"></div><button type="button" id="lbn" aria-label="Next image">→</button></div>
   </div>
@@ -636,79 +766,120 @@ dialog#lb::backdrop{background:#0d0809f0}
 
 <script>
 {
-document.documentElement.classList.add('js');
+const root=document.documentElement;root.classList.add('js');
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const shot=(g,f,a)=>`<button class="shot" data-g="${g}" type="button"><img src="img/${f}.jpg" alt="${esc(a)}" loading="lazy"></button>`;
+const t=(en,vi)=>`<span lang="en">${en}</span><span lang="vi">${vi||en}</span>`;
+const isVi=()=>root.dataset.l==='vi';
+const shot=(g,[f,en,v],cls='')=>`<button class="shot ${cls}" data-g="${esc(g)}" type="button"><img src="assets/${f}.jpg" alt="${esc(en)}" data-vi="${esc(v||en)}" loading="lazy"></button>`;
 
+/* every gallery: [file in assets/, English caption, Vietnamese caption] */
 const G={
- ai:[['ai-1','Product styling: detox drink set'],['ai-2','Chia seed benefits post'],['ai-3','Banana, coconut and cocoa smoothie recipe'],['ai-4','4 treats made with organic coconut sugar'],['ai-5','Flaxseed powder: how to use it'],['ai-6','Omega-3 Triple Strength promotion'],['ai-7','Buy 1 box, get 1 diet cracker'],['ai-8','Magnesium: benefits and dosage']],
- posts:[['post-i','"Best time to drink chia" video: 3.7K reactions, 143 comments, 142 shares'],['post-b','Pan Happy reels feed'],['post-g','Chia seed post for women’s health'],['post-c','Chia vs. basil seed quiz post'],['post-d','Comment-led selling on the chia timing post'],['post-e','Calcium product post answered in comments'],['post-f','Omega-3 offer posted in a Facebook group'],['post-j','Calcium and Omega-3 Q&A post']],
- momo:[['momo-1','Executive summary'],['momo-2','Competitor analysis: GCash and PayMaya'],['momo-3','Competitive challenges for MoMo'],['momo-4','Consumer habits, attitudes and key learning']],
- dove:[['dove-1','Current situation of Dove Deep Moisture'],['dove-2','Promotion plan'],['dove-3','SWOT, objectives and target audience'],['dove-4','Product, price and place']],
- yeah1:[['yeah1-1','Target market and personas'],['yeah1-2','Market segmentation'],['yeah1-3','Positioning statement and perceptual map']]
+ allied:[['allied-production-audit-result-follow-up','Production audit findings and follow-up tracker','Theo dõi kết quả audit sản xuất và khắc phục']],
+ phexp:[['ph-task','My task sheet: 10 posts per working day, 2 AI videos per day','Bảng công việc: 10 bài/ngày làm việc, 2 video AI/ngày'],['post-n','Top video insights: 861,170 views, 33,630 engagements, +1,459 follows','Số liệu video top: 861.170 lượt xem, 33.630 tương tác, +1.459 theo dõi']],
+ kyna:[['kyna-dash','Kyna call-center dashboard','Dashboard tổng đài Kyna'],['kyna-dash1','Calls per day over 10 days, peaking at 539','Số cuộc gọi mỗi ngày trong 10 ngày, cao nhất 539'],['kyna-dash5','Daily call summary','Tổng kết cuộc gọi trong ngày'],['kyna-dash3','801 calls tracked in the dashboard','801 cuộc gọi trên dashboard'],['kyna-dash2','Lead records updated in the CRM','Cập nhật thông tin khách hàng tiềm năng trên CRM'],['kyna-dash4','An outbound call in progress','Một cuộc gọi tư vấn']],
+ eteam:[['eteam-1','A marketplace product listing I published','Sản phẩm mình đăng bán trên sàn'],['eteam-2','My listing tracker','Bảng theo dõi listing']],
+ proof:[['post-n','861,170 views and 33,630 engagements on my top video','861.170 lượt xem và 33.630 tương tác trên video top'],['ph-33k','Same video: 29K clicks, 3.9K reactions, 563 saves','Cùng video: 29K lượt click, 3,9K cảm xúc, 563 lượt lưu'],['ph-16k','Top post insights: ~16K engagements','Bài đăng top: ~16K tương tác'],['post-a','41,811 views and 2,932 engagements on another video','41.811 lượt xem và 2.932 tương tác trên một video khác']],
+ ai:[['ai-1','Product styling: detox drink set','Chụp sản phẩm: bộ đồ uống detox'],['ai-10','Product scene: dried plums','Bối cảnh sản phẩm: mận sấy'],['ai-11','Recipe scene: coconut milk','Bối cảnh công thức: sữa dừa'],['ai-12','Cooking with olive oil','Nấu ăn với dầu ô liu'],['ai-2','Chia seed benefits post','Bài lợi ích hạt chia'],['ai-3','Banana, coconut and cocoa smoothie recipe','Công thức sinh tố chuối dừa cacao'],['ai-4','4 treats made with organic coconut sugar','4 món ngon từ đường thốt nốt hữu cơ'],['ai-5','Skincare serum visual','Hình ảnh serum dưỡng da'],['ai-6','Omega-3 Triple Strength promotion','Khuyến mãi Omega-3 Triple Strength'],['ai-7','Buy 1 box, get 1 diet cracker','Mua 1 hộp tặng 1 bánh ăn kiêng'],['ai-8','Magnesium: benefits and dosage','Magie: công dụng và liều dùng'],['ai-9','Body lotion visual','Hình ảnh kem dưỡng thể']],
+ posts:[['post-i','"Golden hour for chia" video: 3.7K reactions, 143 comments, 142 shares','Video "khung giờ vàng uống hạt chia": 3,7K cảm xúc, 143 bình luận, 142 chia sẻ'],['post-h','The chia video in page search','Video hạt chia trong tìm kiếm của page'],['post-b','Pan Happy reels feed','Trang reels của Pan Happy'],['post-g','Chia seed post for women’s health','Bài hạt chia cho sức khỏe phụ nữ'],['post-c','Chia vs. basil seed quiz post','Bài đố vui hạt chia và hạt é'],['post-k','Longevity tips post','Bài bí quyết sống thọ'],['post-d','Comment-led selling on the chia post','Bán hàng qua bình luận trên bài hạt chia'],['post-l','Answering customer questions in comments','Trả lời khách hàng trong phần bình luận'],['post-o','Product Q&A in comments','Hỏi đáp sản phẩm trong bình luận'],['post-e','Calcium product post answered in comments','Bài sản phẩm canxi và phần trả lời bình luận'],['post-f','Omega-3 offer posted in a Facebook group','Ưu đãi Omega-3 đăng trong group Facebook'],['post-j','Calcium and Omega-3 Q&A post','Bài hỏi đáp canxi và Omega-3']],
+ momo:[['momo-1','Executive summary','Tóm tắt'],['momo-2','Competitor analysis: GCash and PayMaya','Phân tích đối thủ: GCash và PayMaya'],['momo-3','Competitive challenges for MoMo','Thách thức cạnh tranh của MoMo'],['momo-4','Consumer habits, attitudes and key learning','Thói quen, thái độ người dùng và bài học chính']],
+ dove:[['dove-1','Current situation of Dove Deep Moisture','Tình hình hiện tại của Dove Deep Moisture'],['dove-2','SWOT analysis','Phân tích SWOT'],['dove-3','Objectives','Mục tiêu'],['dove-4','Product, price, place and promotion','Sản phẩm, giá, phân phối và xúc tiến']],
+ yeah1:[['yeah1-2','Market segmentation','Phân khúc thị trường'],['yeah1-1','Segmentation table: demographic, behavioural, psychographic','Bảng phân khúc: nhân khẩu học, hành vi, tâm lý'],['yeah1-3','Target market and personas','Thị trường mục tiêu và chân dung khách hàng'],['yeah1-4','Positioning statement and perceptual map','Tuyên bố định vị và bản đồ nhận thức']],
+ pkweb:[['pk-web-1','Store website home page, built with Canva Sites','Trang chủ website cửa hàng, làm bằng Canva Sites'],['pk-web-2','"About us": me as the store’s CEO','"Về chúng tôi": mình trong vai CEO'],['pk-web-3','Product feature section','Phần giới thiệu sản phẩm']],
+ gothic:[1,2,3,4,5,6,7,8].map(i=>['gothic-'+i,'Gothic series, photo '+i,'Bộ ảnh gothic, ảnh '+i]),
+ gamer:[['dim-gamer2','With the T1 champions banner','Bên banner vô địch của T1'],['dim-gamer1','Game night','Một đêm chơi game'],['dim-gamer4','Faker fan photo cards','Photo card fan Faker'],['dim-gamer3','T1 photo booth strip','Ảnh photobooth T1']],
+ concert:[['dim-concert1','Y-Fest night','Đêm Y-Fest'],['dim-concert2','G-Dragon Übermensch world tour','World tour Übermensch của G-Dragon']],
+ baking:[['dim-baking3','Homemade cookies','Bánh quy tự làm'],['dim-baking1','Sugar-dusted buns','Bánh phủ đường'],['dim-baking2','Dessert cups','Bánh cốc'],['dim-baking4','Pancakes on the stove','Làm pancake']],
+ painting:[['painting-6','Traffic-safety drawing','Tranh vẽ an toàn giao thông'],['painting-11','Prize ceremony','Lễ trao giải'],['painting-2','Lantern festival','Lễ hội đèn lồng'],['painting-3','Phineas and Ferb fan art','Tranh fan art Phineas and Ferb'],['painting-8','Don Quixote poster','Poster Don Quixote'],['painting-7','Isaac Newton poster','Poster Isaac Newton'],['painting-10','Wartime scene','Tranh đề tài chiến tranh'],['painting-1','Christmas card','Thiệp Giáng sinh'],['painting-4','Watercolour landscape','Tranh phong cảnh màu nước'],['painting-9','Pencil sketch','Phác thảo bút chì'],['painting-5','Tam Phu High School 20th-anniversary logo','Logo kỷ niệm 20 năm trường THPT Tam Phú']],
+ tutor:[['dim-tutor1','Teaching handwriting online','Dạy viết chữ online'],['dim-tutor2','A parent’s thank-you message','Lời cảm ơn của phụ huynh'],['dim-tutor3','Another parent’s thanks','Lời cảm ơn của một phụ huynh khác'],['dim-tutor4','A parent’s message after a year of lessons','Tin nhắn phụ huynh sau một năm học']],
+ writer:[['dim-literature','3rd prize in Literature, Ho Chi Minh City excellent-student exam 2021–2022','Giải Ba môn Ngữ văn, kỳ thi HSG cấp Thành phố 2021–2022']]
 };
-const places=[['saigon','Sài Gòn','Home city','#7a1d39','#2a0a12'],['hanoi','Hà Nội','The capital','#8a5a1f','#2a1a08'],['hagiang','Hà Giang','Mountain passes','#2f5d4a','#0d1a14'],['laocai','Lào Cai','Northern highlands','#3d5a6e','#0e161c'],['dalat','Đà Lạt','Pine hills','#4a5f2e','#12180b'],['danang','Đà Nẵng','Central coast','#1f5f8a','#0a1a26'],['phanthiet','Phan Thiết','Dunes and sea','#b0702f','#2a170a'],['vungtau','Vũng Tàu','Southern coast','#2a6f8f','#0a1c24']];
+/* IU Buddy events: [English name, Vietnamese name, tile size, photos] */
+const EV=[
+ ['International Fair 2024','International Fair 2024','w2 h2',[['buddy-international-fair-3','International Fair 2024'],['buddy-international-fair-2','Our booth'],['buddy-international-fair-4','Eating challenge'],['buddy-international-fair','The university’s post about the fair']]],
+ ['Orientation Day','Ngày định hướng','w2',[['buddy-orientation-day','Orientation Day'],['buddy-orientation-day-1','Welcoming exchange students'],['buddy-orientation-day-2','Ice-breaking games']]],
+ ['Welcome dinners','Tiệc chào mừng','',[['buddy-welcome-dinner-3','Welcome dinner'],['buddy-welcome-dinner','At the table'],['buddy-welcome-dinner-2','Welcome dinner'],['buddy-welcome-dinner-4','Welcome dinner'],['buddy-welcome-lunch','Welcome lunch']]],
+ ['IU 20th anniversary','Kỷ niệm 20 năm IU','',[['buddy-iu-20th-anniversary-1','Our anniversary board'],['buddy-iu-20th-anniversary-2','IU 20th anniversary'],['buddy-iu-20th-anniversary','IU 20th anniversary']]],
+ ['Charity trip','Chuyến đi thiện nguyện','w2',[['buddy-charity-2','Charity trip'],['buddy-charity','Charity trip'],['buddy-charity-1','Charity trip']]],
+ ['Farewell dinners','Tiệc chia tay','h2',[['buddy-farewell-dinner','Farewell dinner'],['buddy-farewell-dinner-2','Farewell dinner'],['buddy-farewell-dinner-1','Farewell dinner'],['buddy-farewell-dinner-3','Farewell dinner'],['buddy-farewell-dinner-4','Farewell dinner']]],
+ ['Viet Now','Viet Now','',[['buddy-viet-now','Viet Now']]],
+ ['Club Fair','Ngày hội CLB','',[['buddy-club-fair','Club Fair']]],
+ ['Bonding trip to Da Lat','Chuyến đi gắn kết Đà Lạt','',[['buddy-bonding-da-lat','Bonding trip to Da Lat']]],
+ ['Marketing team','Ban Marketing','',[['buddy-marketing-team','Marketing team recruitment poster']]]
+];
+const PL=[['saigon','Sai Gon','Home city','Thành phố của mình','#7a1d39','#2a0a12'],['hanoi','Ha Noi','The capital','Thủ đô','#8a5a1f','#2a1a08'],['tuyenquang','Tuyen Quang','Northern mountain passes','Đèo núi phía Bắc','#2f5d4a','#0d1a14'],['laocai','Lao Cai','Fansipan summit','Đỉnh Fansipan','#3d5a6e','#0e161c'],['lamdong','Lam Dong','Pine hills','Đồi thông','#4a5f2e','#12180b'],['danang','Da Nang','Central coast','Biển miền Trung','#1f5f8a','#0a1a26'],['binhthuan','Binh Thuan','Dunes and sea','Đồi cát và biển','#b0702f','#2a170a'],['vungtau','Vung Tau','Southern coast','Biển phương Nam','#2a6f8f','#0a1c24'],['tiengiang','Tien Giang','Mekong Delta','Miền Tây sông nước','#3f7a3a','#0f1d0d'],['vinhphuc','Vinh Phuc','Misty hills','Núi đồi mây phủ','#58607a','#151821']];
+/* toolkit: [name, simple-icons key, brand colour, monogram when no icon] */
+const TOOLS=[['Canva','canva','#00C4CC'],['CapCut','','#111','Cc'],['Meta Business Suite','meta','#0467DF'],['HubSpot','hubspot','#FF7A59'],['HeyGen','','#7559FF','Hg'],['Microsoft Office','microsoftoffice','#D83B01'],['Excel','microsoftexcel','#217346'],['SmartPLS 4','','#1E4E8C','PLS'],['Google Forms','googleforms','#7248B9'],['ChatGPT','openai','#10A37F'],['Claude','claude','#D97757'],['Gemini','googlegemini','#8E75B2'],['Grok','','#000','Gk']];
+const LOGO={"canva":"M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zM6.962 7.68c.754 0 1.337.549 1.405 1.2.069.583-.171 1.097-.822 1.406-.343.171-.48.172-.549.069-.034-.069 0-.137.069-.206.617-.514.617-.926.548-1.508-.034-.378-.308-.618-.583-.618-1.2 0-2.914 2.674-2.674 4.629.103.754.549 1.646 1.509 1.646.308 0 .65-.103.96-.24.5-.264.799-.47 1.097-.8-.073-.885.704-2.046 1.851-2.046.515 0 .926.205.96.583.068.514-.377.582-.514.582s-.378-.034-.378-.17c-.034-.138.309-.07.275-.378-.035-.206-.24-.274-.446-.274-.72 0-1.131.994-1.029 1.611.035.275.172.549.447.549.205 0 .514-.31.617-.755.068-.308.343-.514.583-.514.102 0 .17.034.205.171v.138c-.034.137-.137.548-.102.651 0 .069.034.171.17.171.092 0 .436-.18.777-.459.117-.59.253-1.298.253-1.357.034-.24.137-.48.617-.48.103 0 .171.034.205.171v.138l-.136.617c.445-.583 1.097-.994 1.508-.994.172 0 .309.102.309.274 0 .103 0 .274-.069.446-.137.377-.309.96-.412 1.474 0 .137.035.274.207.274.171 0 .685-.206 1.096-.754l.007-.004c-.002-.068-.007-.134-.007-.202 0-.411.035-.754.104-.994.068-.274.411-.514.617-.514.103 0 .205.069.205.171 0 .035 0 .103-.034.137-.137.446-.24.857-.24 1.269 0 .24.034.582.102.788 0 .034.035.069.07.069.068 0 .548-.445.89-1.028-.308-.206-.48-.549-.48-.96 0-.72.446-1.097.858-1.097.343 0 .617.24.617.72 0 .308-.103.65-.274.96h.102a.77.77 0 0 0 .584-.24.293.293 0 0 1 .134-.117c.335-.425.83-.74 1.41-.74.48 0 .924.205.959.582.068.515-.378.618-.515.618l-.002-.002c-.138 0-.377-.035-.377-.172 0-.137.309-.068.274-.376-.034-.206-.24-.275-.446-.275-.686 0-1.13.891-1.028 1.611.034.275.171.583.445.583.206 0 .515-.308.652-.754.068-.274.343-.514.583-.514.103 0 .17.034.205.171 0 .069 0 .206-.137.652-.17.308-.171.48-.137.617.034.274.171.48.309.583.034.034.068.102.068.102 0 .069-.034.138-.137.138-.034 0-.068 0-.103-.035-.514-.205-.72-.548-.789-.891-.205.24-.445.377-.72.377-.445 0-.89-.411-.96-.926a1.609 1.609 0 0 1 .075-.649c-.203.13-.422.203-.623.203h-.17c-.447.652-.927 1.098-1.27 1.303a.896.896 0 0 1-.377.104c-.068 0-.171-.035-.205-.104-.095-.152-.156-.392-.193-.667-.481.527-1.145.805-1.453.805-.343 0-.548-.206-.582-.55v-.376c.102-.754.377-1.2.377-1.337a.074.074 0 0 0-.069-.07c-.24 0-1.028.824-1.166 1.373l-.103.445c-.068.309-.377.515-.582.515-.103 0-.172-.035-.206-.172v-.137l.046-.233c-.435.31-.87.508-1.075.508-.308 0-.48-.172-.514-.412-.206.274-.445.412-.754.412-.352 0-.696-.24-.862-.593-.244.275-.523.553-.852.764-.48.309-1.028.549-1.68.549-.582 0-1.097-.309-1.371-.583-.412-.377-.651-.96-.686-1.509-.205-1.68.823-3.84 2.4-4.8.378-.205.755-.343 1.132-.343zm9.77 3.291c-.104 0-.172.172-.172.343 0 .274.137.583.309.755a1.74 1.74 0 0 0 .102-.583c0-.343-.137-.515-.24-.515z","meta":"M6.915 4.03c-1.968 0-3.683 1.28-4.871 3.113C.704 9.208 0 11.883 0 14.449c0 .706.07 1.369.21 1.973a6.624 6.624 0 0 0 .265.86 5.297 5.297 0 0 0 .371.761c.696 1.159 1.818 1.927 3.593 1.927 1.497 0 2.633-.671 3.965-2.444.76-1.012 1.144-1.626 2.663-4.32l.756-1.339.186-.325c.061.1.121.196.183.3l2.152 3.595c.724 1.21 1.665 2.556 2.47 3.314 1.046.987 1.992 1.22 3.06 1.22 1.075 0 1.876-.355 2.455-.843a3.743 3.743 0 0 0 .81-.973c.542-.939.861-2.127.861-3.745 0-2.72-.681-5.357-2.084-7.45-1.282-1.912-2.957-2.93-4.716-2.93-1.047 0-2.088.467-3.053 1.308-.652.57-1.257 1.29-1.82 2.05-.69-.875-1.335-1.547-1.958-2.056-1.182-.966-2.315-1.303-3.454-1.303zm10.16 2.053c1.147 0 2.188.758 2.992 1.999 1.132 1.748 1.647 4.195 1.647 6.4 0 1.548-.368 2.9-1.839 2.9-.58 0-1.027-.23-1.664-1.004-.496-.601-1.343-1.878-2.832-4.358l-.617-1.028a44.908 44.908 0 0 0-1.255-1.98c.07-.109.141-.224.211-.327 1.12-1.667 2.118-2.602 3.358-2.602zm-10.201.553c1.265 0 2.058.791 2.675 1.446.307.327.737.871 1.234 1.579l-1.02 1.566c-.757 1.163-1.882 3.017-2.837 4.338-1.191 1.649-1.81 1.817-2.486 1.817-.524 0-1.038-.237-1.383-.794-.263-.426-.464-1.13-.464-2.046 0-2.221.63-4.535 1.66-6.088.454-.687.964-1.226 1.533-1.533a2.264 2.264 0 0 1 1.088-.285z","hubspot":"M18.164 7.93V5.084a2.198 2.198 0 001.267-1.978v-.067A2.2 2.2 0 0017.238.845h-.067a2.2 2.2 0 00-2.193 2.193v.067a2.196 2.196 0 001.252 1.973l.013.006v2.852a6.22 6.22 0 00-2.969 1.31l.012-.01-7.828-6.095A2.497 2.497 0 104.3 4.656l-.012.006 7.697 5.991a6.176 6.176 0 00-1.038 3.446c0 1.343.425 2.588 1.147 3.607l-.013-.02-2.342 2.343a1.968 1.968 0 00-.58-.095h-.002a2.033 2.033 0 102.033 2.033 1.978 1.978 0 00-.1-.595l.005.014 2.317-2.317a6.247 6.247 0 104.782-11.134l-.036-.005zm-.964 9.378a3.206 3.206 0 113.215-3.207v.002a3.206 3.206 0 01-3.207 3.207z","microsoftoffice":"M21.53 4.306v15.363q0 .807-.472 1.433-.472.627-1.253.85l-6.888 1.974q-.136.037-.29.055-.156.019-.293.019-.396 0-.72-.105-.321-.106-.656-.292l-4.505-2.544q-.248-.137-.391-.366-.143-.23-.143-.515 0-.434.304-.738.304-.305.739-.305h5.831V4.964l-4.38 1.563q-.533.187-.856.658-.322.472-.322 1.03v8.078q0 .496-.248.912-.25.416-.683.651l-2.072 1.13q-.286.148-.571.148-.497 0-.844-.347-.348-.347-.348-.844V6.563q0-.62.33-1.19.328-.571.874-.881L11.07.285q.248-.136.534-.21.285-.075.57-.075.211 0 .38.031.166.031.364.093l6.888 1.899q.384.11.7.329.317.217.547.52.23.305.353.67.125.367.125.764zm-1.588 15.363V4.306q0-.273-.16-.478-.163-.204-.423-.28l-3.388-.93q-.397-.111-.794-.23-.397-.117-.794-.216v19.68l4.976-1.427q.26-.074.422-.28.161-.204.161-.477z","microsoftexcel":"M23 1.5q.41 0 .7.3.3.29.3.7v19q0 .41-.3.7-.29.3-.7.3H7q-.41 0-.7-.3-.3-.29-.3-.7V18H1q-.41 0-.7-.3-.3-.29-.3-.7V7q0-.41.3-.7Q.58 6 1 6h5V2.5q0-.41.3-.7.29-.3.7-.3zM6 13.28l1.42 2.66h2.14l-2.38-3.87 2.34-3.8H7.46l-1.3 2.4-.05.08-.04.09-.64-1.28-.66-1.29H2.59l2.27 3.82-2.48 3.85h2.16zM14.25 21v-3H7.5v3zm0-4.5v-3.75H12v3.75zm0-5.25V7.5H12v3.75zm0-5.25V3H7.5v3zm8.25 15v-3h-6.75v3zm0-4.5v-3.75h-6.75v3.75zm0-5.25V7.5h-6.75v3.75zm0-5.25V3h-6.75v3Z","googleforms":"M14.727 6h6l-6-6v6zm0 .727H14V0H4.91c-.905 0-1.637.732-1.637 1.636v20.728c0 .904.732 1.636 1.636 1.636h14.182c.904 0 1.636-.732 1.636-1.636V6.727h-6zM7.91 17.318a.819.819 0 1 1 .001-1.638.819.819 0 0 1 0 1.638zm0-3.273a.819.819 0 1 1 .001-1.637.819.819 0 0 1 0 1.637zm0-3.272a.819.819 0 1 1 .001-1.638.819.819 0 0 1 0 1.638zm9 6.409h-6.818v-1.364h6.818v1.364zm0-3.273h-6.818v-1.364h6.818v1.364zm0-3.273h-6.818V9.273h6.818v1.363z","openai":"M22.2819 9.8211a5.9847 5.9847 0 0 0-.5157-4.9108 6.0462 6.0462 0 0 0-6.5098-2.9A6.0651 6.0651 0 0 0 4.9807 4.1818a5.9847 5.9847 0 0 0-3.9977 2.9 6.0462 6.0462 0 0 0 .7427 7.0966 5.98 5.98 0 0 0 .511 4.9107 6.051 6.051 0 0 0 6.5146 2.9001A5.9847 5.9847 0 0 0 13.2599 24a6.0557 6.0557 0 0 0 5.7718-4.2058 5.9894 5.9894 0 0 0 3.9977-2.9001 6.0557 6.0557 0 0 0-.7475-7.0729zm-9.022 12.6081a4.4755 4.4755 0 0 1-2.8764-1.0408l.1419-.0804 4.7783-2.7582a.7948.7948 0 0 0 .3927-.6813v-6.7369l2.02 1.1686a.071.071 0 0 1 .038.052v5.5826a4.504 4.504 0 0 1-4.4945 4.4944zm-9.6607-4.1254a4.4708 4.4708 0 0 1-.5346-3.0137l.142.0852 4.783 2.7582a.7712.7712 0 0 0 .7806 0l5.8428-3.3685v2.3324a.0804.0804 0 0 1-.0332.0615L9.74 19.9502a4.4992 4.4992 0 0 1-6.1408-1.6464zM2.3408 7.8956a4.485 4.485 0 0 1 2.3655-1.9728V11.6a.7664.7664 0 0 0 .3879.6765l5.8144 3.3543-2.0201 1.1685a.0757.0757 0 0 1-.071 0l-4.8303-2.7865A4.504 4.504 0 0 1 2.3408 7.872zm16.5963 3.8558L13.1038 8.364 15.1192 7.2a.0757.0757 0 0 1 .071 0l4.8303 2.7913a4.4944 4.4944 0 0 1-.6765 8.1042v-5.6772a.79.79 0 0 0-.407-.667zm2.0107-3.0231l-.142-.0852-4.7735-2.7818a.7759.7759 0 0 0-.7854 0L9.409 9.2297V6.8974a.0662.0662 0 0 1 .0284-.0615l4.8303-2.7866a4.4992 4.4992 0 0 1 6.6802 4.66zM8.3065 12.863l-2.02-1.1638a.0804.0804 0 0 1-.038-.0567V6.0742a4.4992 4.4992 0 0 1 7.3757-3.4537l-.142.0805L8.704 5.459a.7948.7948 0 0 0-.3927.6813zm1.0976-2.3654l2.602-1.4998 2.6069 1.4998v2.9994l-2.5974 1.4997-2.6067-1.4997Z","claude":"m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z","googlegemini":"M11.04 19.32Q12 21.51 12 24q0-2.49.93-4.68.96-2.19 2.58-3.81t3.81-2.55Q21.51 12 24 12q-2.49 0-4.68-.93a12.3 12.3 0 0 1-3.81-2.58 12.3 12.3 0 0 1-2.58-3.81Q12 2.49 12 0q0 2.49-.96 4.68-.93 2.19-2.55 3.81a12.3 12.3 0 0 1-3.81 2.58Q2.49 12 0 12q2.49 0 4.68.96 2.19.93 3.81 2.55t2.55 3.81"};
 
-$('#g-ai').innerHTML=G.ai.map(([f,a])=>shot('ai',f,a)).join('');
-$('#g-posts').innerHTML=G.posts.map(([f,a])=>`<figure><div class="pframe">${shot('posts',f,a)}</div></figure>`).join('');
-for(const k of ['momo','dove','yeah1'])$('#g-'+k).innerHTML=G[k].map(([f,a])=>`<figure>${shot(k,f,a)}<figcaption class="cap">${esc(a)}</figcaption></figure>`).join('');
-$('#pcs').innerHTML=places.map(([f,n,s,g1,g2])=>`<figure class="pc" style="--g1:${g1};--g2:${g2}" data-photo="img/travel-${f}.jpg" data-g="travel" data-alt="${esc(n)}"><figcaption>${esc(n)}<small>${esc(s)}</small></figcaption></figure>`).join('');
+/* render galleries */
+document.querySelectorAll('[data-gal]').forEach(el=>{
+  const g=el.dataset.gal,list=G[g]||[],k=el.dataset.kind;
+  if(el.classList.contains('tile')){
+    el.insertAdjacentHTML('afterbegin',list.map((x,i)=>shot(g,x,i?'x':'')).join(''));
+    if(list.length>1)el.insertAdjacentHTML('beforeend',`<span class="cnt">${list.length} ${t('photos','ảnh')}</span>`);return}
+  if(el.classList.contains('thumbs')){
+    const n=+el.dataset.show||list.length;
+    el.innerHTML=list.map((x,i)=>{const w=/dash$|task|audit/.test(x[0])?'wide':'';let h=shot(g,x,w+(i>=n?' x':''));if(i===n-1&&list.length>n)h=h.replace('</button>',`<span class="more-n">+${list.length-n}</span></button>`);return h}).join('');return}
+  if(k==='grid'){el.innerHTML=list.map(x=>shot(g,x)).join('');return}
+  if(k==='phones'){el.innerHTML=list.map(x=>`<figure><div class="pframe">${shot(g,x)}</div>${el.id?'':`<figcaption class="cap">${t(esc(x[1]),esc(x[2]))}</figcaption>`}</figure>`).join('');return}
+  if(k==='slides'||k==='store')el.innerHTML=list.map((x,i)=>`<figure class="${k==='store'&&!i?'big':''}">${shot(g,x)}<figcaption class="cap">${t(esc(x[1]),esc(x[2]))}</figcaption></figure>`).join('');
+});
+$('#events').innerHTML=EV.map(([en,v,cls,ph],j)=>`<div class="ev ${cls} rv">${ph.map((p,i)=>shot('ev'+j,[p[0],p[1],v],i?'x':'')).join('')}${ph.length>1?`<span class="cnt">${ph.length} ${t('photos','ảnh')}</span>`:''}<h3>${t(esc(en),esc(v))}</h3></div>`).join('');
+$('#pcs').innerHTML=PL.map(([f,n,en,v,g1,g2],i)=>`<figure class="pc rv" style="background:linear-gradient(170deg,${g1},${g2})">${shot('travel',['travel-'+f,n+': '+en,n+': '+v])}<span class="num">${String(i+1).padStart(2,'0')}</span><figcaption>${n}<small>${t(en,v)}</small></figcaption></figure>`).join('');
+$('#toolkit').innerHTML=TOOLS.map(([n,s,c,m])=>`<li><span class="lg" style="background:${c}">${s&&LOGO[s]?`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${LOGO[s]}"/></svg>`:m}</span>${n}</li>`).join('');
 
-/* optional media: files appear automatically once added to img/ */
-/* any image may be .jpg, .png, .PNG, .jpeg or .JPG: try the next extension when one is missing */
-const EXT=['.jpg','.png','.PNG','.jpeg','.JPG'];
-const nextExt=src=>{const m=/^(.*?)(\.(?:jpg|png|PNG|jpeg|JPG))$/.exec(src||'');if(!m)return null;const k=EXT.indexOf(m[2]);return k<EXT.length-1?m[1]+EXT[k+1]:null};
-const retry=im=>{const n=nextExt(im.getAttribute('src'));if(n)im.src=n};
-document.addEventListener('error',e=>{if(e.target.tagName==='IMG')retry(e.target)},true);
-document.querySelectorAll('img').forEach(im=>{if(im.complete&&!im.naturalWidth)retry(im)});
-const probe=(src,ok)=>{const i=new Image();i.onload=()=>ok(src);i.onerror=()=>{const n=nextExt(src);if(n)probe(n,ok)};i.src=src};
-document.querySelectorAll('img[data-try]').forEach(im=>probe(im.dataset.try,s=>{im.src=s}));
-document.querySelectorAll('[data-photo]').forEach(el=>probe(el.dataset.photo,s=>{const b=document.createElement('button');b.type='button';b.className='shot';b.dataset.g=el.dataset.g||'dim';const im=document.createElement('img');im.src=s;im.alt=el.dataset.alt||'';b.append(im);el.prepend(b);el.classList.add('has')}));
-document.querySelectorAll('[data-video]').forEach(el=>{const v=document.createElement('video');v.preload='metadata';v.controls=true;v.playsInline=true;v.setAttribute('playsinline','');if(el.dataset.poster)v.poster=el.dataset.poster;v.addEventListener('loadedmetadata',()=>{el.replaceChildren(v);el.classList.add('has')},{once:true});v.src=el.dataset.video});
+/* language switch: remembered, and ?lang=vi opens the Vietnamese version */
+const setLang=l=>{root.dataset.l=l;root.lang=l;document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.set===l)));try{localStorage.setItem('lang',l)}catch(e){}};
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.set)));
+setLang(root.dataset.l==='vi'?'vi':'en');
 
-document.querySelectorAll('.arrows button').forEach(b=>b.addEventListener('click',()=>{const r=document.getElementById(b.dataset.for),f=r.querySelector('figure');r.scrollBy({left:+b.dataset.dir*(f?f.offsetWidth+18:248)*2,behavior:'smooth'})}));
+/* YouTube loads only when asked */
+document.querySelectorAll('.yt').forEach(y=>y.querySelector('.play').addEventListener('click',()=>{const f=document.createElement('iframe');f.src=`https://www.youtube-nocookie.com/embed/${y.dataset.yt}?autoplay=1&rel=0${y.dataset.start?'&start='+y.dataset.start:''}`;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.title='YouTube video';y.append(f)}));
+/* one video at a time */
+document.addEventListener('play',e=>{document.querySelectorAll('video').forEach(v=>{if(v!==e.target)v.pause()})},true);
+
+document.querySelectorAll('.arrows button').forEach(b=>b.addEventListener('click',()=>{const r=$('#g-posts'),f=r.querySelector('figure');r.scrollBy({left:+b.dataset.dir*(f?f.offsetWidth+18:248)*2,behavior:'smooth'})}));
 $('#g-posts').addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();e.currentTarget.scrollBy({left:(e.key==='ArrowLeft'?-1:1)*248,behavior:'smooth'})}});
 
+/* lightbox */
 const lb=$('#lb'),li=$('#lbimg');let list=[],idx=0;
-const show=()=>{const im=list[idx].querySelector('img');li.src=im.src;li.alt=im.alt;$('#lbcap').textContent=im.alt;$('#lbcount').textContent=list.length>1?`${idx+1} / ${list.length}`:'';$('#lbp').style.visibility=$('#lbn').style.visibility=list.length>1?'visible':'hidden'};
+const show=()=>{const im=list[idx].querySelector('img');li.src=im.src;const c=isVi()?im.dataset.vi||im.alt:im.alt;li.alt=c;$('#lbcap').textContent=c;$('#lbcount').textContent=list.length>1?`${idx+1} / ${list.length}`:'';$('#lbp').style.visibility=$('#lbn').style.visibility=list.length>1?'visible':'hidden'};
 const step=d=>{idx=(idx+d+list.length)%list.length;show()};
-document.addEventListener('click',e=>{const b=e.target.closest('.shot');if(!b||!b.querySelector('img'))return;list=[...document.querySelectorAll(`.shot[data-g="${b.dataset.g}"]`)].filter(x=>x.querySelector('img'));idx=list.indexOf(b);show();try{lb.showModal()}catch(err){lb.setAttribute('open','')}});
+document.addEventListener('click',e=>{if(e.target.closest('a,video,.yt,.lang,dialog'))return;let b=e.target.closest('.shot');if(!b){const h=e.target.closest('.tile,.ev,.pc');if(h)b=h.querySelector('.shot')}if(!b)return;list=[...document.querySelectorAll('.shot')].filter(x=>x.dataset.g===b.dataset.g);idx=list.indexOf(b);show();try{lb.showModal()}catch(err){lb.setAttribute('open','')}});
 $('#lbx').addEventListener('click',()=>lb.close());
 $('#lbp').addEventListener('click',()=>step(-1));$('#lbn').addEventListener('click',()=>step(1));
 lb.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});
 lb.addEventListener('click',e=>{if(e.target===lb||e.target.classList.contains('lbimg'))lb.close()});
 
+/* research model, redrawn from the paper's framework: [column, row, label lines, fill, stroke, kind] */
 const svg=$('#svg');
-const node=(x,y,w,h,t,s,cls)=>`<g class="n ${cls||''}"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="16"/><text x="${x+w/2}" y="${y+h/2-3}" text-anchor="middle">${t}</text><text class="sub" x="${x+w/2}" y="${y+h/2+17}" text-anchor="middle">${s}</text></g>`;
+const N={E:[0,1,['Exposure to','TikTok influencers'],'#ffd6e4','#e8507f'],I:[1,1,['Imitation of','influencers'],'#e6dcff','#7b4fe0'],S:[2,1,['Social','comparison'],'#ffe9b3','#d19a1c'],B:[3,1,['Buying','intention'],'#7a1d39','#7a1d39','dep'],F:[2,0,['FOMO'],'#ffd0d0','#d7263d'],M:[2,2,['Materialism'],'#cdeee8','#1f8a7a'],G:[1.25,.38,['Gender'],'#f6f1f2','#8a7a80','mod']};
+const EDG=[['E','I','H0'],['I','S','H1'],['I','M','H2'],['S','F','H3'],['S','B','H4'],['S','M','H5'],['B','M','H6']];
 const draw=()=>{
   const W=svg.clientWidth,H=svg.clientHeight;if(!W)return;
-  const v=W<620,h=72;let A,M1,M2,Y,e;
-  if(!v){const w=Math.min(215,W*.25);A=[0,H/2-h/2,w];M1=[W/2-w/2,18,w];M2=[W/2-w/2,H-18-h,w];Y=[W-w,H/2-h/2,w];
-    const R=n=>[n[0]+n[2],n[1]+h/2],L=n=>[n[0],n[1]+h/2];
-    e=[[R(A),L(M1)],[R(A),L(M2)],[R(M1),L(Y)],[R(M2),L(Y)]].map(([p,q])=>{const m=(p[0]+q[0])/2;return `M${p[0]} ${p[1]}C${m} ${p[1]} ${m} ${q[1]} ${q[0]-6} ${q[1]}`});}
-  else{const w=Math.min(220,(W-14)/2),wy=Math.min(240,W*.7);A=[W/2-wy/2,0,wy];M1=[W/2-w-7,H/2-h/2,w];M2=[W/2+7,H/2-h/2,w];Y=[W/2-wy/2,H-h,wy];
-    const B=n=>[n[0]+n[2]/2,n[1]+h],T=n=>[n[0]+n[2]/2,n[1]];
-    e=[[B(A),T(M1)],[B(A),T(M2)],[B(M1),T(Y)],[B(M2),T(Y)]].map(([p,q])=>{const m=(p[1]+q[1])/2;return `M${p[0]} ${p[1]}C${p[0]} ${m} ${q[0]} ${m} ${q[0]} ${q[1]-6}`});}
-  svg.innerHTML=`<defs><marker id="ar" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path class="arw" d="M0 0L10 5L0 10z"/></marker></defs>`+
-   e.map(d=>`<path class="edge" d="${d}" marker-end="url(#ar)"/>`).join('')+
-   node(A[0],A[1],A[2],h,'TikTok influencers','Starting point')+node(M1[0],M1[1],M1[2],h,'FOMO','Mediator')+node(M2[0],M2[1],M2[2],h,'Materialism','Mediator')+node(Y[0],Y[1],Y[2],h,'Purchase intention','R² = 53.2%','y');
+  const cw=W/4,rh=(H-16)/3,w=Math.min(190,cw-36),h=64;
+  const box=k=>{const[c,r]=N[k],x=cw*(c+.5),y=8+rh*(r+.5),ww=k==='G'?w*.62:w;return{x,y,l:x-ww/2,r:x+ww/2,t:y-h/2,b:y+h/2,w:ww}};
+  const port=(a,b)=>{const A=box(a),B=box(b),dx=B.x-A.x,dy=B.y-A.y;const pt=(X,s)=>{const sx=Math.abs(dx)<1?1e9:(X.w/2)/Math.abs(dx),sy=Math.abs(dy)<1?1e9:(h/2)/Math.abs(dy),k=Math.min(sx,sy);return[X.x+s*dx*k,X.y+s*dy*k]};return[pt(A,1),pt(B,-1)]};
+  let s='<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path class="arw" d="M0 0L10 5L0 10z"/></marker><marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path class="arw2" d="M0 0L10 5L0 10z"/></marker></defs>';
+  for(const[a,b,lab]of EDG){const[[x1,y1],[x2,y2]]=port(a,b);s+=`<path class="edge" d="M${x1} ${y1}L${x2} ${y2}" marker-end="url(#ar)"/>`;const hor=Math.abs(y2-y1)<Math.abs(x2-x1),mx=(x1+x2)/2,my=(y1+y2)/2;s+=`<text class="hl" x="${mx+(hor?0:10)}" y="${my+(hor?-9:5)}" text-anchor="${hor?'middle':'start'}">${lab}</text>`}
+  {const S=box('S'),F=box('F'),G=box('G'),ty=(S.t+F.b)/2;s+=`<path class="edge mod" d="M${G.r} ${G.y}L${S.x-3} ${ty}" marker-end="url(#ar2)"/><text class="hl" x="${(G.r+S.x)/2}" y="${(G.y+ty)/2-9}" text-anchor="middle" style="fill:var(--mute)">H7</text>`}
+  for(const k in N){const b=box(k),[, ,lines,fill,stroke,cls]=N[k];s+=`<g class="n ${cls||''}"><rect x="${b.l}" y="${b.t}" width="${b.w}" height="${h}" rx="14" fill="${fill}" stroke="${stroke}"/>${lines.map((ln,i)=>`<text x="${b.x}" y="${b.y+5+(i-(lines.length-1)/2)*19}" text-anchor="middle">${ln}</text>`).join('')}</g>`}
+  svg.innerHTML=s;
 };
-const ro=new ResizeObserver(draw);ro.observe(svg);
+new ResizeObserver(draw).observe(svg);
 
+/* the pinned menu follows the reader */
 const menu=$('.menu'),links=[...menu.querySelectorAll('a')];
-const spy=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){links.forEach(a=>{const on=a.getAttribute('href')==='#'+en.target.id;a.classList.toggle('on',on);if(on&&menu.scrollWidth>menu.clientWidth)menu.scrollTo({left:a.offsetLeft-menu.offsetLeft-menu.clientWidth/2+a.offsetWidth/2,behavior:'smooth'})})}})},{rootMargin:'-40% 0px -55% 0px'});
-links.forEach(a=>{const s=document.querySelector(a.getAttribute('href'));if(s)spy.observe(s)});
-/* case bands belong to Projects */
-const projLink=links.find(a=>a.getAttribute('href')==='#projects');
-const caseObs=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){links.forEach(a=>a.classList.toggle('on',a===projLink))}}),{rootMargin:'-40% 0px -55% 0px'});
-document.querySelectorAll('.case').forEach(c=>caseObs.observe(c));
-const coverObs=new IntersectionObserver(([en])=>{if(en.isIntersecting)links.forEach(a=>a.classList.remove('on'))},{rootMargin:'-40% 0px -55% 0px'});coverObs.observe($('#cover'));
+const more=$('.more2');if(more)more.closest('section').dataset.proj='';
+const mark=id=>links.forEach(a=>{const on=a.getAttribute('href')==='#'+id;a.classList.toggle('on',on);if(on&&menu.scrollWidth>menu.clientWidth)menu.scrollTo({left:a.offsetLeft-menu.offsetLeft-menu.clientWidth/2+a.offsetWidth/2,behavior:'smooth'})});
+const spy=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;const s=en.target;mark(s.classList.contains('case')||'proj' in s.dataset?'projects':s.id==='cover'?'':s.id)}),{rootMargin:'-40% 0px -55% 0px'});
+document.querySelectorAll('main>section,#cover').forEach(s=>spy.observe(s));
 
 const rev=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');rev.unobserve(en.target)}}),{rootMargin:'0px 0px -8% 0px'});
 document.querySelectorAll('.rv').forEach(el=>rev.observe(el));
 
-$('#copy').addEventListener('click',async()=>{const o=$('#copied');try{await navigator.clipboard.writeText('cv.thbngoc@gmail.com');o.textContent='Email copied.'}catch(err){o.textContent='Could not copy. Select the address above instead.'}});
+$('#copy').addEventListener('click',async()=>{const o=$('#copied');try{await navigator.clipboard.writeText('cv.thbngoc@gmail.com');o.textContent=isVi()?'Đã sao chép email.':'Email copied.'}catch(err){o.textContent=isVi()?'Không sao chép được, hãy bôi đen địa chỉ ở trên.':'Could not copy. Select the address above instead.'}});
 }
 </script>
 </body>

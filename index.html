@@ -102,13 +102,14 @@ video{display:block;width:100%;height:100%;background:#000;object-fit:cover;bord
 .about{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:center}
 .quote2{font:800 clamp(40px,5vw,64px)/1.02 Fraunces,serif;letter-spacing:-.02em}
 .quote2 em{font-style:italic;font-weight:500;color:var(--wtx)}
-.trio{position:relative;height:clamp(520px,52vw,660px)}
+.trio{position:relative;height:clamp(470px,40vw,540px);max-width:600px;margin:0 auto;width:100%}
 .trio figure{position:absolute;margin:0;background:var(--card);padding:10px 10px 0;border-radius:18px;box-shadow:0 24px 50px #1e151524}
 .trio .shot{border-radius:10px}
-.trio .f1{left:0;top:0;width:48%;rotate:-3deg;z-index:1}.trio .f1 .shot{aspect-ratio:3/4}
-.trio .f2{right:0;top:6%;width:56%;rotate:3deg}.trio .f2 .shot{aspect-ratio:4/3}
-.trio .f3{right:8%;bottom:0;width:58%;rotate:-1.5deg;z-index:2}.trio .f3 .shot{aspect-ratio:3/2}
+.trio .f1{left:0;top:2%;width:46%;rotate:-4deg;z-index:1}.trio .f1 .shot{aspect-ratio:3/4}
+.trio .f2{right:0;top:0;width:58%;rotate:3deg}.trio .f2 .shot{aspect-ratio:4/3}
+.trio .f3{right:2%;bottom:0;width:54%;rotate:-1.5deg;z-index:2}.trio .f3 .shot{aspect-ratio:3/2}
 .trio figcaption{font:italic 500 17px Fraunces,serif;padding:8px 4px 10px;color:var(--mute)}
+.trio .f2 figcaption{text-align:right}
 .princ{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:64px}
 .princ div{background:var(--blush);border-radius:22px;padding:26px}
 .princ h3{font-size:30px;margin-bottom:10px;color:var(--wtx)}
@@ -156,6 +157,9 @@ video{display:block;width:100%;height:100%;background:#000;object-fit:cover;bord
 .cstats .hero b{font-size:clamp(56px,6vw,82px);flex:none}
 .cstats .hero span{margin:0;font-size:17px}
 .cstats .span{grid-column:1/-1}
+.pcover{margin:22px 0 0;border-radius:18px;overflow:hidden;box-shadow:0 18px 40px #1d6b3c33;border:4px solid #fff}
+.pcover .shot{aspect-ratio:1600/790;border-radius:0;background:#fff}
+.pcover .shot img{object-fit:contain}
 .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:44px}
 .cols>div{background:light-dark(#ffffffd9,#ffffff0d);border-radius:22px;padding:24px 26px;border-top:5px solid var(--c)}
 .case.dark .cols>div{background:#ffffff0f}
@@ -190,6 +194,12 @@ video{display:block;width:100%;height:100%;background:#000;object-fit:cover;bord
 .pkrow{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:16px;align-items:start;margin-top:16px}
 .pkrow .mail .shot{height:min(560px,62vw);background:#f1dde4}
 .pkrow .mail .shot img{object-position:top}
+.prod{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:32px;align-items:center;margin-top:28px;background:#ffffff0d;border:1px solid #ffffff1f;border-radius:26px;padding:clamp(16px,2.4vw,28px)}
+.pshot{display:block;border-radius:16px;overflow:hidden;box-shadow:0 20px 50px #0008;transition:translate .3s}
+.pshot:hover{translate:0 -4px}
+.pshot img{width:100%}
+.prod h4{font:800 clamp(28px,3vw,38px)/1.08 Fraunces,serif;margin:8px 0 12px;color:#fff}
+.prod p{color:var(--cm);font-size:17px}
 .tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
 .tools>span{font-weight:600;font-size:15px;padding:8px 16px;border-radius:999px;background:#ffffff12;border:1.5px solid var(--c);color:#fff}
 .tools b{color:var(--a)}
@@ -224,7 +234,7 @@ video{display:block;width:100%;height:100%;background:#000;object-fit:cover;bord
 .swipe{display:none;font-size:14px;color:var(--mute);font-weight:600}
 .big b{display:block;font:800 clamp(72px,7.5vw,100px)/1 Fraunces,serif;color:var(--wtx);letter-spacing:-.03em}
 .big p{color:var(--mute);font-size:16.5px;margin-top:10px}
-.big .paper{margin-top:18px;max-width:150px}
+.big .paper{margin:20px auto 0;max-width:170px;text-align:center}
 .paper .shot{aspect-ratio:3/4;border:1px solid var(--line);background:#fff}
 .paper .shot img{object-position:top}
 .legend{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:16px;font-size:14.5px;color:var(--mute);font-weight:600}
@@ -271,7 +281,7 @@ video{display:block;width:100%;height:100%;background:#000;object-fit:cover;bord
 .tnum div{border-radius:18px;padding:16px 18px;background:#1c1c22;border:1px solid #2e2e36}
 .tnum b{display:block;font:800 clamp(34px,3.4vw,46px)/1 Fraunces,serif;color:#25f4ee}
 .tnum div:nth-child(2) b,.tnum div:nth-child(3) b{color:#fe2c55}
-.tnum span{font-size:14px;color:#b5b5c0;font-weight:600}
+.tnum span{display:block;line-height:1.35;margin-top:4px;font-size:14px;color:#b5b5c0;font-weight:600}
 .tg{font-size:14.5px;font-weight:700;color:var(--gold)}
 .cw{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:32px;margin-top:28px;align-items:start}
 .cw article{display:flex;flex-direction:column;gap:10px}
@@ -299,7 +309,7 @@ video{display:block;width:100%;height:100%;background:#000;object-fit:cover;bord
 .bento{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:310px;gap:16px;margin-top:44px}
 .tile{position:relative;border-radius:24px;overflow:hidden;padding:24px;display:flex;flex-direction:column;justify-content:flex-end;border:1px solid #ffffff1a;isolation:isolate;background:#1a1114;cursor:zoom-in}
 .tile>*:not(.shot){pointer-events:none}
-.tile a{pointer-events:auto;color:#e2b862;font-weight:700;font-size:15px;margin-top:8px;align-self:flex-start;cursor:pointer}
+.tile>a{pointer-events:auto!important;position:relative;z-index:2;color:#e2b862;font-weight:700;font-size:15px;margin-top:8px;align-self:flex-start;cursor:pointer}
 .tile>.shot,.pc>.shot{position:absolute;inset:0;z-index:-1;border-radius:0;background:#000}
 .tile>.shot::after,.pc>.shot::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 18%,#000000a6 52%,#000000f2)}
 .tile h3,.tile p,.tile .who{text-shadow:0 1px 12px #000c}
@@ -349,9 +359,9 @@ dialog#lb::backdrop{background:#0d0809f2}
 #lbcap{text-align:center;font:italic 500 21px Fraunces,serif;max-width:60ch}
 @media(max-width:1400px){:root{--top:112px}.top .wrap{flex-wrap:wrap;height:auto;padding-top:10px;padding-bottom:6px;gap:6px 14px}.brand{margin-right:auto}.menu{order:3;width:100%;margin:0 -8px}}
 @media(max-width:1100px){.job{grid-template-columns:150px minmax(0,1fr)}.jside{grid-column:2;align-items:flex-start}.metric{text-align:left}.thumbs{justify-content:flex-start}.mgrid{grid-template-columns:minmax(0,1fr)}.cols{grid-template-columns:minmax(0,1fr)}.gstrip{grid-template-columns:repeat(4,minmax(0,1fr))}}
-@media(max-width:900px){.ctop,.chead2,.cfeat,.feature,.tk,.gtop{grid-template-columns:minmax(0,1fr)}.proof{grid-template-columns:repeat(2,minmax(0,1fr))}.bento{grid-template-columns:repeat(2,minmax(0,1fr))}.t-game{grid-row:span 1}.pcs{grid-template-columns:repeat(3,minmax(0,1fr))}.slides{grid-template-columns:repeat(2,minmax(0,1fr))}.events{grid-template-columns:repeat(2,minmax(0,1fr))}.cw{grid-template-columns:minmax(0,1fr)}.cw article:first-child{max-width:340px}.pkrow{grid-template-columns:minmax(0,1fr)}.swipe{display:block}}
+@media(max-width:900px){.ctop,.chead2,.cfeat,.feature,.tk,.gtop{grid-template-columns:minmax(0,1fr)}.proof{grid-template-columns:repeat(2,minmax(0,1fr))}.bento{grid-template-columns:repeat(2,minmax(0,1fr))}.t-game{grid-row:span 1}.pcs{grid-template-columns:repeat(3,minmax(0,1fr))}.slides{grid-template-columns:repeat(2,minmax(0,1fr))}.events{grid-template-columns:repeat(2,minmax(0,1fr))}.cw,.prod{grid-template-columns:minmax(0,1fr)}.cw article:first-child{max-width:340px}.pkrow{grid-template-columns:minmax(0,1fr)}.swipe{display:block}}
 @media(max-width:860px){.cgrid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.frame{grid-column:1/-1;grid-row:1;width:min(320px,80%);margin:0 auto}.about,.rhead{grid-template-columns:minmax(0,1fr)}.princ{grid-template-columns:minmax(0,1fr)}.more2{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){body{font-size:17px}.lang button{padding:0 8px}.lang b{display:none}.hire{display:none}.cgrid{grid-template-columns:minmax(0,1fr)}.lines{display:grid;grid-template-columns:1fr 1fr;column-gap:16px}.lines b{font-size:38px}.job{grid-template-columns:minmax(0,1fr);gap:8px}.jside{grid-column:1}.metric b{font-size:52px}.ai{grid-template-columns:repeat(2,minmax(0,1fr))}.slides,.store{grid-template-columns:minmax(0,1fr)}.store .big,.slides figure:first-child{grid-column:auto}.cstats b{font-size:42px}.cstats .hero{flex-direction:column;align-items:flex-start;gap:6px}.bento{grid-template-columns:minmax(0,1fr);grid-auto-rows:auto}.tile{min-height:320px}.t-game,.t-music,.t-tutor,.t-write{grid-column:auto}.facts div{grid-template-columns:92px minmax(0,1fr)}.trio{height:520px}.phones figure{width:190px}.pcs{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.pc figcaption{font-size:21px}.events{grid-auto-rows:190px}.cnum{grid-template-columns:minmax(0,1fr)}.tk .ph{gap:6px}.tk .pframe{border-width:4px;border-radius:16px}.thumbs .pframe{width:150px}}
+@media(max-width:600px){body{font-size:17px}.lang button{padding:0 8px}.lang b{display:none}.hire{display:none}.cgrid{grid-template-columns:minmax(0,1fr)}.lines{display:grid;grid-template-columns:1fr 1fr;column-gap:16px}.lines b{font-size:38px}.job{grid-template-columns:minmax(0,1fr);gap:8px}.jside{grid-column:1}.metric b{font-size:52px}.ai{grid-template-columns:repeat(2,minmax(0,1fr))}.slides,.store{grid-template-columns:minmax(0,1fr)}.store .big,.slides figure:first-child{grid-column:auto}.cstats b{font-size:42px}.cstats .hero{flex-direction:column;align-items:flex-start;gap:6px}.bento{grid-template-columns:minmax(0,1fr);grid-auto-rows:auto}.tile{min-height:320px}.t-game,.t-music,.t-tutor,.t-write{grid-column:auto}.facts div{grid-template-columns:92px minmax(0,1fr)}.trio{height:440px}.phones figure{width:190px}.pcs{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.pc figcaption{font-size:21px}.events{grid-auto-rows:190px}.cnum{grid-template-columns:minmax(0,1fr)}.tk .ph{gap:6px}.tk .pframe{border-width:4px;border-radius:16px}.thumbs .pframe{width:150px}}
 </style>
 </head>
 <body>
@@ -389,7 +399,7 @@ dialog#lb::backdrop{background:#0d0809f2}
       <ul class="lines" aria-label="Highlights">
         <li><b>861K</b><span><span lang="en">views on my top video for Pan Happy</span><span lang="vi">lượt xem video top của mình tại Pan Happy</span></span></li>
         <li><b>304.5K</b><span><span lang="en">views on my esports TikTok in the past year</span><span lang="vi">lượt xem kênh TikTok esports của mình trong 1 năm</span></span></li>
-        <li><b>141.7K</b><span><span lang="en">views on my top article for Pan Happy</span><span lang="vi">lượt xem bài viết top tại Pan Happy</span></span></li>
+        <li><b>42K</b><span><span lang="en">views on another top Pan Happy post</span><span lang="vi">lượt xem một bài đăng top khác tại Pan Happy</span></span></li>
         <li><b>287</b><span><span lang="en">Gen Z respondents in my accepted research paper</span><span lang="vi">người Gen Z tham gia khảo sát trong bài nghiên cứu của mình</span></span></li>
       </ul>
     </div>
@@ -450,8 +460,8 @@ dialog#lb::backdrop{background:#0d0809f2}
         <div class="jside"><div class="thumbs"><div class="pframe vid"><video controls preload="none" playsinline poster="assets/buddypost-video-poster.jpg" src="assets/buddypost-video.mp4" aria-label="Screen recording of IU Buddy posts I made"></video></div></div></div></li>
       <li class="job rv"><div class="when"><span lang="en">Apr – Oct 2023</span><span lang="vi">04 – 10/2023</span><small><span lang="en">E-commerce</span><span lang="vi">Thương mại điện tử</span></small></div>
         <div><h3><span lang="en">Sales &amp; E-commerce Assistant</span><span lang="vi">Trợ lý Sales &amp; TMĐT</span></h3><div class="org">E-Team, E-Commerce JSC</div>
-        <ul><li><span lang="en">Operated <mark>50–80 marketplace seller accounts</mark> in parallel, keeping listings and store operations running.</span><span lang="vi">Vận hành song song <mark>50–80 tài khoản người bán</mark> trên sàn, duy trì listing và hoạt động gian hàng.</span></li><li><span lang="en">Sourced and listed <b>8–9 products per day</b> across marketplaces; processed orders and tracked monthly sales.</span><span lang="vi">Tìm nguồn và đăng <b>8–9 sản phẩm mỗi ngày</b>; xử lý đơn hàng và theo dõi doanh số hằng tháng.</span></li></ul></div>
-        <div class="jside"><div class="metric"><b>50–80</b><span><span lang="en">seller accounts at once</span><span lang="vi">tài khoản bán hàng cùng lúc</span></span></div><div class="thumbs" data-gal="eteam"></div></div></li>
+        <ul><li><span lang="en">Operated <mark>50–80 seller accounts</mark> in parallel on international marketplaces: <b>eBay, Amazon and Walmart</b>, keeping listings and store operations running.</span><span lang="vi">Vận hành song song <mark>50–80 tài khoản người bán</mark> trên các sàn TMĐT quốc tế <b>eBay, Amazon và Walmart</b>, duy trì listing và hoạt động gian hàng.</span></li><li><span lang="en">Sourced and listed <b>8–9 products per day</b> across marketplaces; processed orders and tracked monthly sales.</span><span lang="vi">Tìm nguồn và đăng <b>8–9 sản phẩm mỗi ngày</b>; xử lý đơn hàng và theo dõi doanh số hằng tháng.</span></li></ul></div>
+        <div class="jside"><div class="metric"><b>50–80</b><span><span lang="en">seller accounts on eBay, Amazon &amp; Walmart</span><span lang="vi">tài khoản bán hàng trên eBay, Amazon &amp; Walmart</span></span></div><div class="thumbs" data-gal="eteam"></div></div></li>
     </ol>
   </div>
 </section>
@@ -470,12 +480,13 @@ dialog#lb::backdrop{background:#0d0809f2}
         <span class="ctag"><span lang="en">Case 1 · E-commerce content · Health &amp; wellness</span><span lang="vi">Dự án 1 · Nội dung TMĐT · Sức khỏe</span></span>
         <h3 class="title"><span lang="en">Pan Happy: <i>scaling content across a catalog</i></span><span lang="vi">Pan Happy: <i>nhân rộng nội dung cho cả danh mục</i></span></h3>
         <div class="team"><span lang="en">Marketing AI Internship · Apr – Jul 2026</span><span lang="vi">Thực tập Marketing AI · 04 – 07/2026</span></div>
+        <figure class="pcover"><button class="shot" data-g="phcover" type="button"><img src="assets/ph-cover.jpg" alt="Pan Happy website: the health and nutrition store I created content for" data-vi="Website Pan Happy: cửa hàng sức khỏe và dinh dưỡng mình làm nội dung" loading="lazy"></button></figure>
       </div>
       <div class="cstats">
         <div class="hero"><b>861K</b><span><span lang="en">views on my top video, with 567K viewers and +1,459 followers</span><span lang="vi">lượt xem video top, 567K người xem và +1.459 người theo dõi</span></span></div>
         <div><b>33.6K</b><span><span lang="en">engagements on that video</span><span lang="vi">lượt tương tác trên video đó</span></span></div>
         <div><b>10</b><span><span lang="en">posts per working day, plus 2 AI videos</span><span lang="vi">bài đăng mỗi ngày làm việc, kèm 2 video AI</span></span></div>
-        <div><b>141.7K</b><span><span lang="en">views on the top article</span><span lang="vi">lượt xem bài viết top</span></span></div>
+        <div><b>42K</b><span><span lang="en">views on another top post</span><span lang="vi">lượt xem một bài đăng top khác</span></span></div>
         <div><b>24+</b><span><span lang="en">partner brands covered</span><span lang="vi">thương hiệu đối tác</span></span></div>
       </div>
     </div>
@@ -503,15 +514,15 @@ dialog#lb::backdrop{background:#0d0809f2}
   <div class="wrap">
     <div class="ctop rv">
       <div>
-        <span class="ctag"><span lang="en">Case 2 · Category market analysis · Fintech</span><span lang="vi">Dự án 2 · Phân tích thị trường ngành · Fintech</span></span><span class="lead-badge">★ <span lang="en">Team leader</span><span lang="vi">Trưởng nhóm</span></span>
+        <span class="ctag"><span lang="en">Case 2 · Category market analysis · Fintech</span><span lang="vi">Dự án 2 · Phân tích thị trường ngành · Fintech</span></span><span class="lead-badge">★ <span lang="en">Report lead</span><span lang="vi">Phụ trách báo cáo</span></span>
         <h3 class="title"><span lang="en">MoMo: <i>mapping the Philippines e-wallet category</i></span><span lang="vi">MoMo: <i>phân tích thị trường ví điện tử Philippines</i></span></h3>
-        <div class="team"><span lang="en"><b>Team leader &amp; report lead</b> of 7 · International Marketing coursework</span><span lang="vi"><b>Trưởng nhóm &amp; phụ trách báo cáo</b> nhóm 7 người · Môn Marketing quốc tế</span></div>
+        <div class="team"><span lang="en"><b>Report lead</b> in a team of 7 · International Marketing coursework</span><span lang="vi"><b>Phụ trách báo cáo</b> trong nhóm 7 người · Môn Marketing quốc tế</span></div>
       </div>
-      <div class="cstats"><div><b>7</b><span><span lang="en">teammates I led from brief to final submission</span><span lang="vi">thành viên mình dẫn dắt từ đề bài đến bài nộp cuối</span></span></div><div><b>~80%</b><span><span lang="en">market held by GCash and PayMaya together</span><span lang="vi">thị phần thuộc về GCash và PayMaya</span></span></div></div>
+      <div class="cstats"><div><b>7</b><span><span lang="en">members’ sections I pulled into one final report</span><span lang="vi">phần việc của 7 thành viên mình tổng hợp thành một báo cáo</span></span></div><div><b>~80%</b><span><span lang="en">market held by GCash and PayMaya together</span><span lang="vi">thị phần thuộc về GCash và PayMaya</span></span></div></div>
     </div>
     <div class="cols rv">
       <div><h4><span lang="en">Context</span><span lang="vi">Bối cảnh</span></h4><p><span lang="en">MoMo, <b>Vietnam's leading e-wallet</b>, was considering expansion into the Philippines. The analysis had five layers (PESTEL, category, company, STP, entry mode) that had to become <b>one coherent report</b>.</span><span lang="vi">MoMo, <b>ví điện tử hàng đầu Việt Nam</b>, cân nhắc mở rộng sang Philippines. Bài phân tích gồm năm lớp (PESTEL, ngành, doanh nghiệp, STP, phương thức thâm nhập) cần ghép thành <b>một báo cáo thống nhất</b>.</span></p></div>
-      <div><h4><span lang="en">My role</span><span lang="vi">Vai trò</span></h4><p><span lang="en"><mark>Team leader and report lead</mark>: split the work across 7 members, set deadlines, built the report flow, owned the <b>category (micro) market analysis</b>, the cover and formatting, and submitted the final report and deck.</span><span lang="vi"><mark>Trưởng nhóm và phụ trách báo cáo</mark>: phân công cho 7 thành viên, đặt deadline, xây dựng mạch báo cáo, phụ trách <b>phân tích thị trường ngành (vi mô)</b>, trang bìa và định dạng, và nộp báo cáo cùng slide cuối cùng.</span></p></div>
+      <div><h4><span lang="en">My role</span><span lang="vi">Vai trò</span></h4><p><span lang="en"><mark>Report lead</mark>: built the report structure and flow, compiled all 7 members’ sections into one consistent document, owned the <b>category (micro) market analysis</b>, the cover and formatting, and submitted the final report and deck.</span><span lang="vi"><mark>Phụ trách báo cáo</mark>: xây dựng cấu trúc và mạch báo cáo, tổng hợp phần của 7 thành viên thành một tài liệu thống nhất, phụ trách <b>phân tích thị trường ngành (vi mô)</b>, trang bìa và định dạng, và nộp báo cáo cùng slide cuối cùng.</span></p></div>
       <div><h4><span lang="en">Approach</span><span lang="vi">Cách làm</span></h4><p><span lang="en">Mapped the competitive landscape, where <b>GCash and PayMaya hold roughly 80%</b> of the market, and analyzed local consumer habits and attitudes toward e-wallets.</span><span lang="vi">Vẽ bức tranh cạnh tranh, nơi <b>GCash và PayMaya nắm khoảng 80%</b> thị trường, và phân tích thói quen, thái độ của người dùng địa phương với ví điện tử.</span></p></div>
     </div>
     <p class="pull rv"><span lang="en">Knowing who the real competitors are and how locals actually pay is what turns a market-entry idea into a plan someone could execute.</span><span lang="vi">Hiểu đối thủ thật sự là ai và người dân địa phương thanh toán thế nào là điều biến ý tưởng thâm nhập thị trường thành một kế hoạch có thể thực thi.</span></p>
@@ -586,6 +597,14 @@ dialog#lb::backdrop{background:#0d0809f2}
       <div><div class="yt w" data-yt="8NppanSAUCI"><img src="assets/pk-video-poster.jpg" alt="" loading="lazy"><button class="play" type="button" aria-label="Play the HeyGen promo video">▶</button></div><p class="cap"><span lang="en">AI-presenter promo video made with HeyGen</span><span lang="vi">Video quảng cáo với người dẫn AI làm bằng HeyGen</span> · <a class="ytl" href="https://www.youtube.com/watch?v=8NppanSAUCI">YouTube ↗</a></p></div>
       <figure class="mail" style="margin:0"><button class="shot" data-g="pkweb" type="button"><img src="assets/pk-1.jpg" alt="HubSpot email campaign" data-vi="Chiến dịch email trên HubSpot" loading="lazy"></button><figcaption class="cap"><span lang="en">HubSpot email: summer launch and first-50 offer</span><span lang="vi">Email HubSpot: ra mắt mùa hè và ưu đãi 50 khách đầu tiên</span></figcaption></figure>
     </div>
+    <div class="prod rv">
+      <a class="pshot" href="https://pumpkinrekaf.my.canva.site/deathadder-v3-pro-faker-edition"><img src="assets/pk-product.jpg" alt="Product page: launch caption and Faker champion poster" loading="lazy"></a>
+      <div><div class="tg" style="color:var(--a)"><span lang="en">Product page · caption &amp; poster</span><span lang="vi">Trang sản phẩm · caption &amp; poster</span></div>
+        <h4><span lang="en">From scroll to checkout in one page</span><span lang="vi">Từ lướt xem đến đặt hàng chỉ trong một trang</span></h4>
+        <p><span lang="en">A product page that pairs my launch caption with a Faker champion poster: a summer hook, <b>50% off for the first 50 online orders</b>, a free Faker-signature mousepad and 3 player cards, then a clear call to order on the website.</span><span lang="vi">Trang sản phẩm kết hợp caption ra mắt mình viết với poster Faker vô địch: mở đầu bằng không khí mùa hè, <b>giảm 50% cho 50 đơn online đầu tiên</b>, tặng lót chuột có chữ ký Faker và 3 thẻ tuyển thủ, rồi kêu gọi đặt hàng ngay trên website.</span></p>
+        <a class="btn visit" href="https://pumpkinrekaf.my.canva.site/deathadder-v3-pro-faker-edition"><span lang="en">Open the product page ↗</span><span lang="vi">Mở trang sản phẩm ↗</span></a>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -594,7 +613,7 @@ dialog#lb::backdrop{background:#0d0809f2}
     <span class="kick"><span lang="en">More strategy work</span><span lang="vi">Thêm dự án chiến lược</span></span>
     <h2><span lang="en">Two more <i>analysis projects</i></span><span lang="vi">Hai dự án <i>phân tích khác</i></span></h2>
     <div class="more2">
-      <article class="rv" style="--c:#1f36c7"><div class="art" style="background:#1f36c7">Unilever</div><div class="body"><h3><span lang="en">Unilever: purpose-led strategy</span><span lang="vi">Unilever: chiến lược dẫn dắt bởi mục đích</span></h3><p><span lang="en">Analyzed the <b>trade-off between corporate purpose and profitability</b> in Unilever's strategy.</span><span lang="vi">Phân tích <b>sự đánh đổi giữa mục đích doanh nghiệp và lợi nhuận</b> trong chiến lược của Unilever.</span></p></div></article>
+      <article class="rv" style="--c:#1f36c7"><div class="art" style="background:#1f36c7"><button class="shot" data-g="more" type="button"><img src="assets/unilever-1.jpg" alt="Unilever: purpose or perish" data-vi="Unilever: mục đích hay sinh tồn" loading="lazy"></button></div><div class="body"><h3><span lang="en">Unilever: purpose-led strategy</span><span lang="vi">Unilever: chiến lược dẫn dắt bởi mục đích</span></h3><p><span lang="en">Analyzed the <b>trade-off between corporate purpose and profitability</b> in Unilever's strategy.</span><span lang="vi">Phân tích <b>sự đánh đổi giữa mục đích doanh nghiệp và lợi nhuận</b> trong chiến lược của Unilever.</span></p></div></article>
       <article class="rv" style="--c:#b8603a"><div class="art" style="background:#b8603a"><button class="shot" data-g="more" type="button"><img src="assets/lenly-1.jpg" alt="Lenly Craft financial statements" data-vi="Báo cáo tài chính Lenly Craft" loading="lazy"></button></div><div class="body"><h3><span lang="en">Lenly Craft: startup business proposal</span><span lang="vi">Lenly Craft: đề xuất kinh doanh khởi nghiệp</span></h3><p><span lang="en">Built a business proposal with <b>SWOT, financial statements and a break-even analysis</b>.</span><span lang="vi">Xây dựng đề xuất kinh doanh với <b>SWOT, báo cáo tài chính và phân tích điểm hòa vốn</b>.</span></p></div></article>
     </div>
   </div>
@@ -668,8 +687,8 @@ dialog#lb::backdrop{background:#0d0809f2}
         <div class="tg"><span lang="en">Personal project · my own channel</span><span lang="vi">Dự án cá nhân · kênh của mình</span></div>
         <h3><span lang="en">LoL &amp; esports <i>TikTok</i></span><span lang="vi">TikTok <i>LMHT &amp; esports</i></span></h3>
         <p><span lang="en">An organic League of Legends and esports fan channel I built from scratch. <mark>78.8% of views came from the For You feed</mark>: the algorithm kept picking the videos up.</span><span lang="vi">Kênh fan Liên Minh Huyền Thoại và esports mình tự xây từ con số 0. <mark>78,8% lượt xem đến từ trang Dành cho bạn</mark>: thuật toán liên tục đề xuất video của kênh.</span></p>
-        <div class="tnum"><div><b>304.5K</b><span><span lang="en">post views</span><span lang="vi">lượt xem bài đăng</span></span></div><div><b>237.5K</b><span><span lang="en">viewers, 137.5K of them new</span><span lang="vi">người xem, 137,5K người mới</span></span></div><div><b>38.8K</b><span><span lang="en">likes</span><span lang="vi">lượt thích</span></span></div><div><b>4.3K</b><span><span lang="en">shares</span><span lang="vi">lượt chia sẻ</span></span></div></div>
-        <p class="cap" style="color:#9d9daa"><span lang="en">TikTok Analytics, last 365 days (Dec 2025 – Dec 2026)</span><span lang="vi">TikTok Analytics, 365 ngày gần nhất (12/2025 – 12/2026)</span></p>
+        <div class="tnum"><div><b>304.5K</b><span><span lang="en">post views</span><span lang="vi">lượt xem bài đăng</span></span></div><div><b>237.5K</b><span><span lang="en">viewers, 137.5K of them new</span><span lang="vi">người xem, 137,5K người mới</span></span></div><div><b>40K</b><span><span lang="en">total likes since launch (38.8K in the past year)</span><span lang="vi">tổng lượt thích từ khi lập kênh (38,8K trong 1 năm qua)</span></span></div><div><b>4.3K</b><span><span lang="en">shares</span><span lang="vi">lượt chia sẻ</span></span></div></div>
+        <p class="cap" style="color:#9d9daa"><span lang="en">Views, viewers and shares: TikTok Analytics, last 365 days (Dec 2025 – Dec 2026). Likes: channel total.</span><span lang="vi">Lượt xem, người xem, chia sẻ: TikTok Analytics 365 ngày gần nhất (12/2025 – 12/2026). Lượt thích: tổng của kênh.</span></p>
       </div>
     </div>
     <div class="cw">
@@ -678,8 +697,8 @@ dialog#lb::backdrop{background:#0d0809f2}
     </div>
     <div class="goth rv">
       <div class="gtop">
-        <button class="shot" data-g="gothic" type="button"><img src="assets/gothic.jpg" alt="Instagram profile of the gothic photo series" data-vi="Trang Instagram của bộ ảnh gothic" loading="lazy"></button>
-        <div><div class="tg" style="color:#e2b862"><span lang="en">Personal project · Instagram</span><span lang="vi">Dự án cá nhân · Instagram</span></div><h3><span lang="en">Gothic <i>photo series</i></span><span lang="vi">Bộ ảnh <i>gothic</i></span></h3><p><span lang="en"><b>Creative direction, styling and photography</b> with a gothic, romantic aesthetic: character-driven photos built on mood, costume and composition, published as a series on my own Instagram.</span><span lang="vi"><b>Lên ý tưởng, styling và chụp ảnh</b> theo phong cách gothic lãng mạn: những bức ảnh xây dựng nhân vật qua không khí, trang phục và bố cục, đăng thành series trên Instagram của mình.</span></p></div>
+        <button class="shot" data-g="gothic" type="button"><img src="assets/gothic.jpg" alt="The series on my friend’s Instagram" data-vi="Bộ ảnh trên Instagram của bạn mình" loading="lazy"></button>
+        <div><div class="tg" style="color:#e2b862"><span lang="en">Personal project · concept &amp; photography</span><span lang="vi">Dự án cá nhân · ý tưởng &amp; chụp ảnh</span></div><h3><span lang="en">Gothic <i>photo series</i></span><span lang="vi">Bộ ảnh <i>gothic</i></span></h3><p><span lang="en">I came up with the <b>concept, set up the scenes and took the photos</b>: a gothic, romantic look built on mood, costume and composition. My friend modelled, and the series lives on <b>my friend’s Instagram</b>.</span><span lang="vi">Mình <b>lên ý tưởng, setup bối cảnh và chụp ảnh</b> theo phong cách gothic lãng mạn, xây dựng không khí qua trang phục và bố cục. Người mẫu là bạn mình, và bộ ảnh được đăng trên <b>Instagram của bạn ấy</b>.</span></p></div>
       </div>
       <div class="gstrip" data-gal="gothic" data-kind="grid"></div>
     </div>
@@ -704,7 +723,7 @@ dialog#lb::backdrop{background:#0d0809f2}
       </div>
       <div class="tile rv" data-gal="baking">
         <div class="who"><span lang="en">As a home baker</span><span lang="vi">Là thợ làm bánh</span></div><h3><span lang="en">Baking days</span><span lang="vi">Ngày làm bánh</span></h3>
-        <p><span lang="en">Cookies, dessert cups and pancakes: baking is how I unwind.</span><span lang="vi">Bánh quy, bánh cốc, pancake: làm bánh là cách mình thư giãn.</span></p>
+        <p><span lang="en">Cookies, mooncakes, dessert cups and pancakes: baking is how I unwind.</span><span lang="vi">Bánh quy, bánh trung thu, bánh cốc, pancake: làm bánh là cách mình thư giãn.</span></p>
       </div>
       <div class="tile rv" data-gal="painting">
         <span class="prize"><span lang="en">2nd prize</span><span lang="vi">Giải Nhì</span></span>
@@ -714,8 +733,8 @@ dialog#lb::backdrop{background:#0d0809f2}
       </div>
       <div class="tile t-tutor rv" data-gal="tutor">
         <div class="who"><span lang="en">As a tutor</span><span lang="vi">Là gia sư</span></div><h3><span lang="en">Explaining simply</span><span lang="vi">Giải thích thật dễ hiểu</span></h3>
-        <p><span lang="en">Before marketing I tutored young students. Parents' thank-you messages are the feedback I'm proudest of, and making things easy to understand is a habit I still use in content.</span><span lang="vi">Trước khi làm marketing, mình từng dạy kèm các bạn nhỏ. Lời cảm ơn của phụ huynh là phản hồi mình tự hào nhất, và thói quen giải thích thật dễ hiểu vẫn theo mình vào công việc làm nội dung.</span></p>
-        <div class="tags"><span><span lang="en">Parent feedback inside</span><span lang="vi">Có phản hồi của phụ huynh</span></span></div>
+        <p><span lang="en">As a <b>private tutor</b> I taught primary, secondary and high-school students <b>Maths, Literature, English and Natural Science</b>. Parents' thank-you messages are the feedback I'm proudest of, and making things easy to understand is a habit I still use in content.</span><span lang="vi">Là <b>gia sư</b>, mình dạy kèm học sinh cấp 1, 2, 3 các môn <b>Toán, Văn, Anh và Khoa học tự nhiên</b>. Lời cảm ơn của phụ huynh là phản hồi mình tự hào nhất, và thói quen giải thích thật dễ hiểu vẫn theo mình vào công việc làm nội dung.</span></p>
+        <div class="tags"><span><span lang="en">Primary · Secondary · High school</span><span lang="vi">Cấp 1 · 2 · 3</span></span><span><span lang="en">Maths · Literature · English · Science</span><span lang="vi">Toán · Văn · Anh · KHTN</span></span><span><span lang="en">Parent feedback inside</span><span lang="vi">Có phản hồi phụ huynh</span></span></div>
       </div>
       <div class="tile t-write rv" data-gal="writer">
         <span class="prize"><span lang="en">3rd prize · City level</span><span lang="vi">Giải Ba · Cấp Thành phố</span></span>
@@ -779,33 +798,33 @@ const G={
  phexp:[['ph-task','My task sheet: 10 posts per working day, 2 AI videos per day','Bảng công việc: 10 bài/ngày làm việc, 2 video AI/ngày'],['post-n','Top video insights: 861,170 views, 33,630 engagements, +1,459 follows','Số liệu video top: 861.170 lượt xem, 33.630 tương tác, +1.459 theo dõi']],
  kyna:[['kyna-dash','Kyna call-center dashboard','Dashboard tổng đài Kyna'],['kyna-dash1','Calls per day over 10 days, peaking at 539','Số cuộc gọi mỗi ngày trong 10 ngày, cao nhất 539'],['kyna-dash5','Daily call summary','Tổng kết cuộc gọi trong ngày'],['kyna-dash3','801 calls tracked in the dashboard','801 cuộc gọi trên dashboard'],['kyna-dash2','Lead records updated in the CRM','Cập nhật thông tin khách hàng tiềm năng trên CRM'],['kyna-dash4','An outbound call in progress','Một cuộc gọi tư vấn']],
  eteam:[['eteam-1','A marketplace product listing I published','Sản phẩm mình đăng bán trên sàn'],['eteam-2','My listing tracker','Bảng theo dõi listing']],
- proof:[['post-n','861,170 views and 33,630 engagements on my top video','861.170 lượt xem và 33.630 tương tác trên video top'],['ph-33k','Same video: 29K clicks, 3.9K reactions, 563 saves','Cùng video: 29K lượt click, 3,9K cảm xúc, 563 lượt lưu'],['ph-16k','Top post insights: ~16K engagements','Bài đăng top: ~16K tương tác'],['post-a','41,811 views and 2,932 engagements on another video','41.811 lượt xem và 2.932 tương tác trên một video khác']],
+ proof:[['post-n','861,170 views and 33,630 engagements on my top video','861.170 lượt xem và 33.630 tương tác trên video top'],['ph-33k','Same video: 29K clicks, 3.9K reactions, 563 saves','Cùng video: 29K lượt click, 3,9K cảm xúc, 563 lượt lưu'],['ph-16k','Top post insights: ~16K engagements','Bài đăng top: ~16K tương tác'],['post-a','41,811 views and 2,932 engagements on another top post','41.811 lượt xem và 2.932 tương tác trên một bài đăng top khác']],
  ai:[['ai-1','Product styling: detox drink set','Chụp sản phẩm: bộ đồ uống detox'],['ai-10','Product scene: dried plums','Bối cảnh sản phẩm: mận sấy'],['ai-11','Recipe scene: coconut milk','Bối cảnh công thức: sữa dừa'],['ai-12','Cooking with olive oil','Nấu ăn với dầu ô liu'],['ai-2','Chia seed benefits post','Bài lợi ích hạt chia'],['ai-3','Banana, coconut and cocoa smoothie recipe','Công thức sinh tố chuối dừa cacao'],['ai-4','4 treats made with organic coconut sugar','4 món ngon từ đường thốt nốt hữu cơ'],['ai-5','Skincare serum visual','Hình ảnh serum dưỡng da'],['ai-6','Omega-3 Triple Strength promotion','Khuyến mãi Omega-3 Triple Strength'],['ai-7','Buy 1 box, get 1 diet cracker','Mua 1 hộp tặng 1 bánh ăn kiêng'],['ai-8','Magnesium: benefits and dosage','Magie: công dụng và liều dùng'],['ai-9','Body lotion visual','Hình ảnh kem dưỡng thể']],
- posts:[['post-i','"Golden hour for chia" video: 3.7K reactions, 143 comments, 142 shares','Video "khung giờ vàng uống hạt chia": 3,7K cảm xúc, 143 bình luận, 142 chia sẻ'],['post-h','The chia video in page search','Video hạt chia trong tìm kiếm của page'],['post-b','Pan Happy reels feed','Trang reels của Pan Happy'],['post-g','Chia seed post for women’s health','Bài hạt chia cho sức khỏe phụ nữ'],['post-c','Chia vs. basil seed quiz post','Bài đố vui hạt chia và hạt é'],['post-k','Longevity tips post','Bài bí quyết sống thọ'],['post-d','Comment-led selling on the chia post','Bán hàng qua bình luận trên bài hạt chia'],['post-l','Answering customer questions in comments','Trả lời khách hàng trong phần bình luận'],['post-o','Product Q&A in comments','Hỏi đáp sản phẩm trong bình luận'],['post-e','Calcium product post answered in comments','Bài sản phẩm canxi và phần trả lời bình luận'],['post-f','Omega-3 offer posted in a Facebook group','Ưu đãi Omega-3 đăng trong group Facebook'],['post-j','Calcium and Omega-3 Q&A post','Bài hỏi đáp canxi và Omega-3']],
+ posts:[['post-i','"Golden hour for chia" video: 3.7K reactions, 143 comments, 142 shares','Video "khung giờ vàng uống hạt chia": 3,7K cảm xúc, 143 bình luận, 142 chia sẻ'],['post-h','The chia video in page search','Video hạt chia trong tìm kiếm của page'],['post-b','Pan Happy reels feed','Trang reels của Pan Happy'],['post-g','Chia seed post for women’s health','Bài hạt chia cho sức khỏe phụ nữ'],['post-c','Chia vs. basil seed quiz post','Bài đố vui hạt chia và hạt é'],['post-k','Longevity tips post','Bài bí quyết sống thọ'],['post-d','Comment-led selling on the chia post','Bán hàng qua bình luận trên bài hạt chia'],['post-l','Answering customer questions in comments','Trả lời khách hàng trong phần bình luận'],['post-o','Product Q&A in comments','Hỏi đáp sản phẩm trong bình luận'],['post-e','Calcium product post answered in comments','Bài sản phẩm canxi và phần trả lời bình luận'],['post-f','Omega-3 offer posted in a Facebook group','Ưu đãi Omega-3 đăng trong group Facebook'],['post-j','Calcium and Omega-3 Q&A post','Bài hỏi đáp canxi và Omega-3'],['post-p','Mung bean multi-image post for joint health','Bài nhiều ảnh: đậu xanh cho xương khớp']],
  momo:[['momo-1','Executive summary','Tóm tắt'],['momo-2','Competitor analysis: GCash and PayMaya','Phân tích đối thủ: GCash và PayMaya'],['momo-3','Competitive challenges for MoMo','Thách thức cạnh tranh của MoMo'],['momo-4','Consumer habits, attitudes and key learning','Thói quen, thái độ người dùng và bài học chính']],
  dove:[['dove-1','Current situation of Dove Deep Moisture','Tình hình hiện tại của Dove Deep Moisture'],['dove-2','SWOT analysis','Phân tích SWOT'],['dove-3','Objectives','Mục tiêu'],['dove-4','Product, price, place and promotion','Sản phẩm, giá, phân phối và xúc tiến']],
  yeah1:[['yeah1-2','Market segmentation','Phân khúc thị trường'],['yeah1-1','Segmentation table: demographic, behavioural, psychographic','Bảng phân khúc: nhân khẩu học, hành vi, tâm lý'],['yeah1-3','Target market and personas','Thị trường mục tiêu và chân dung khách hàng'],['yeah1-4','Positioning statement and perceptual map','Tuyên bố định vị và bản đồ nhận thức']],
  pkweb:[['pk-web-1','Store website home page, built with Canva Sites','Trang chủ website cửa hàng, làm bằng Canva Sites'],['pk-web-2','"About us": me as the store’s CEO','"Về chúng tôi": mình trong vai CEO'],['pk-web-3','Product feature section','Phần giới thiệu sản phẩm']],
  gothic:[1,2,3,4,5,6,7,8].map(i=>['gothic-'+i,'Gothic series, photo '+i,'Bộ ảnh gothic, ảnh '+i]),
- gamer:[['dim-gamer2','With the T1 champions banner','Bên banner vô địch của T1'],['dim-gamer1','Game night','Một đêm chơi game'],['dim-gamer4','Faker fan photo cards','Photo card fan Faker'],['dim-gamer3','T1 photo booth strip','Ảnh photobooth T1']],
- concert:[['dim-concert1','Y-Fest night','Đêm Y-Fest'],['dim-concert2','G-Dragon Übermensch world tour','World tour Übermensch của G-Dragon']],
- baking:[['dim-baking3','Homemade cookies','Bánh quy tự làm'],['dim-baking1','Sugar-dusted buns','Bánh phủ đường'],['dim-baking2','Dessert cups','Bánh cốc'],['dim-baking4','Pancakes on the stove','Làm pancake']],
- painting:[['painting-6','Traffic-safety drawing','Tranh vẽ an toàn giao thông'],['painting-11','Prize ceremony','Lễ trao giải'],['painting-2','Lantern festival','Lễ hội đèn lồng'],['painting-3','Phineas and Ferb fan art','Tranh fan art Phineas and Ferb'],['painting-8','Don Quixote poster','Poster Don Quixote'],['painting-7','Isaac Newton poster','Poster Isaac Newton'],['painting-10','Wartime scene','Tranh đề tài chiến tranh'],['painting-1','Christmas card','Thiệp Giáng sinh'],['painting-4','Watercolour landscape','Tranh phong cảnh màu nước'],['painting-9','Pencil sketch','Phác thảo bút chì'],['painting-5','Tam Phu High School 20th-anniversary logo','Logo kỷ niệm 20 năm trường THPT Tam Phú']],
+ gamer:[['dim-gamer2','With the T1 champions banner','Bên banner vô địch của T1'],['dim-gamer1','Game night','Một đêm chơi game'],['dim-gamer4','Faker fan photo cards','Photo card fan Faker'],['dim-gamer3','T1 photo booth strip','Ảnh photobooth T1'],['dim-gamer5','My gaming setup','Góc chơi game của mình']],
+ concert:[['dim-concert1','Y-Fest night','Đêm Y-Fest'],['dim-concert2','G-Dragon Übermensch world tour','World tour Übermensch của G-Dragon'],['dim-concert3','Concert night at the stadium','Đêm concert ở sân vận động']],
+ baking:[['dim-baking3','Homemade cookies','Bánh quy tự làm'],['dim-baking1','Sugar-dusted buns','Bánh phủ đường'],['dim-baking2','Dessert cups','Bánh cốc'],['dim-baking4','Pancakes on the stove','Làm pancake'],['dim-baking5','Homemade mooncakes','Bánh trung thu tự làm']],
+ painting:[['painting-6','Traffic-safety drawing','Tranh vẽ an toàn giao thông'],['painting-11','Prize ceremony','Lễ trao giải'],['painting-2','Lantern festival','Lễ hội đèn lồng'],['painting-3','Phineas and Ferb fan art','Tranh fan art Phineas and Ferb'],['painting-8','Don Quixote poster','Poster Don Quixote'],['painting-7','Isaac Newton poster','Poster Isaac Newton'],['painting-10','Wartime scene','Tranh đề tài chiến tranh'],['painting-1','Christmas card','Thiệp Giáng sinh'],['painting-4','Watercolour landscape','Tranh phong cảnh màu nước'],['painting-9','Pencil sketch','Phác thảo bút chì'],['painting-5','Tam Phu High School 20th-anniversary logo: my concept and draft, illustrated on iPad by an artist friend','Logo kỷ niệm 20 năm THPT Tam Phú: mình lên ý tưởng và bản nháp, một chị vẽ lại trên iPad']],
  tutor:[['dim-tutor1','Teaching handwriting online','Dạy viết chữ online'],['dim-tutor2','A parent’s thank-you message','Lời cảm ơn của phụ huynh'],['dim-tutor3','Another parent’s thanks','Lời cảm ơn của một phụ huynh khác'],['dim-tutor4','A parent’s message after a year of lessons','Tin nhắn phụ huynh sau một năm học']],
- writer:[['dim-literature','3rd prize in Literature, Ho Chi Minh City excellent-student exam 2021–2022','Giải Ba môn Ngữ văn, kỳ thi HSG cấp Thành phố 2021–2022']]
+ writer:[['dim-literature','3rd prize in Literature, Ho Chi Minh City excellent-student exam 2021–2022','Giải Ba môn Ngữ văn, kỳ thi HSG cấp Thành phố 2021–2022'],['dim-literature-1','One of my handwritten essays','Một bài văn viết tay của mình']]
 };
 /* IU Buddy events: [English name, Vietnamese name, tile size, photos] */
 const EV=[
- ['International Fair 2024','International Fair 2024','w2 h2',[['buddy-international-fair-3','International Fair 2024'],['buddy-international-fair-2','Our booth'],['buddy-international-fair-4','Eating challenge'],['buddy-international-fair','The university’s post about the fair']]],
+ ['International Fair 2024','International Fair 2024','w2 h2',[['buddy-international-fair-3','International Fair 2024'],['buddy-international-fair-2','Our booth'],['buddy-international-fair-4','Eating challenge'],['buddy-international-fair','The university’s post about the fair'],['buddy-international-fair-japan-booth','The Japan booth','Gian hàng Nhật Bản'],['buddy-international-fair-japan-menu','Japan booth menu','Menu gian hàng Nhật Bản'],['buddy-international-fair-usa-menu','USA booth menu','Menu gian hàng Mỹ']]],
  ['Orientation Day','Ngày định hướng','w2',[['buddy-orientation-day','Orientation Day'],['buddy-orientation-day-1','Welcoming exchange students'],['buddy-orientation-day-2','Ice-breaking games']]],
  ['Welcome dinners','Tiệc chào mừng','',[['buddy-welcome-dinner-3','Welcome dinner'],['buddy-welcome-dinner','At the table'],['buddy-welcome-dinner-2','Welcome dinner'],['buddy-welcome-dinner-4','Welcome dinner'],['buddy-welcome-lunch','Welcome lunch']]],
- ['IU 20th anniversary','Kỷ niệm 20 năm IU','',[['buddy-iu-20th-anniversary-1','Our anniversary board'],['buddy-iu-20th-anniversary-2','IU 20th anniversary'],['buddy-iu-20th-anniversary','IU 20th anniversary']]],
- ['Charity trip','Chuyến đi thiện nguyện','w2',[['buddy-charity-2','Charity trip'],['buddy-charity','Charity trip'],['buddy-charity-1','Charity trip']]],
+ ['IU 20th anniversary','Kỷ niệm 20 năm IU','',[['buddy-iu-20th-anniversary-1','Our anniversary board'],['buddy-iu-20th-anniversary-2','IU 20th anniversary'],['buddy-iu-20th-anniversary','IU 20th anniversary'],['buddy-iu-20th-anniversary-3','IU 20th anniversary']]],
+ ['Charity trip','Chuyến đi thiện nguyện','w2',[['buddy-charity-2','Charity trip'],['buddy-charity','Charity trip'],['buddy-charity-1','Charity trip'],['buddy-charity-5','Charity trip'],['buddy-charity-6','Charity trip'],['buddy-charity-3','Heart: Imperfect charity sale'],['buddy-charity-4','Heart: Imperfect charity sale menu']]],
  ['Farewell dinners','Tiệc chia tay','h2',[['buddy-farewell-dinner','Farewell dinner'],['buddy-farewell-dinner-2','Farewell dinner'],['buddy-farewell-dinner-1','Farewell dinner'],['buddy-farewell-dinner-3','Farewell dinner'],['buddy-farewell-dinner-4','Farewell dinner']]],
- ['Viet Now','Viet Now','',[['buddy-viet-now','Viet Now']]],
- ['Club Fair','Ngày hội CLB','',[['buddy-club-fair','Club Fair']]],
- ['Bonding trip to Da Lat','Chuyến đi gắn kết Đà Lạt','',[['buddy-bonding-da-lat','Bonding trip to Da Lat']]],
- ['Marketing team','Ban Marketing','',[['buddy-marketing-team','Marketing team recruitment poster']]]
+ ['Viet Now','Viet Now','',[['buddy-viet-now','Viet Now'],['buddy-viet-now-2','Viet Now'],['buddy-viet-now-1','Viet Now menu']]],
+ ['Club Fair','Ngày hội CLB','',[['buddy-club-fair','Club Fair'],['buddy-club-fair-1','Our recruitment booth'],['buddy-club-fair-2','Our recruitment booth'],['buddy-club-fair-3','Club Fair']]],
+ ['Bonding trip to Da Lat','Chuyến đi gắn kết Đà Lạt','',[['buddy-bonding-da-lat-2','Bonding trip to Da Lat'],['buddy-bonding-da-lat','Bonding trip to Da Lat'],['buddy-bonding-da-lat-1','Bonding trip to Da Lat']]],
+ ['Marketing team','Ban Marketing','',[['buddy-marketing-team','Marketing team recruitment poster'],['buddy-marketing-team-1','Welcome to the Marketing team: my name on the list']]]
 ];
 const PL=[['saigon','Sai Gon','Home city','Thành phố của mình','#7a1d39','#2a0a12'],['hanoi','Ha Noi','The capital','Thủ đô','#8a5a1f','#2a1a08'],['tuyenquang','Tuyen Quang','Northern mountain passes','Đèo núi phía Bắc','#2f5d4a','#0d1a14'],['laocai','Lao Cai','Fansipan summit','Đỉnh Fansipan','#3d5a6e','#0e161c'],['lamdong','Lam Dong','Pine hills','Đồi thông','#4a5f2e','#12180b'],['danang','Da Nang','Central coast','Biển miền Trung','#1f5f8a','#0a1a26'],['binhthuan','Binh Thuan','Dunes and sea','Đồi cát và biển','#b0702f','#2a170a'],['vungtau','Vung Tau','Southern coast','Biển phương Nam','#2a6f8f','#0a1c24'],['tiengiang','Tien Giang','Mekong Delta','Miền Tây sông nước','#3f7a3a','#0f1d0d'],['vinhphuc','Vinh Phuc','Misty hills','Núi đồi mây phủ','#58607a','#151821']];
 /* toolkit: [name, simple-icons key, brand colour, monogram when no icon] */
@@ -854,17 +873,17 @@ lb.addEventListener('click',e=>{if(e.target===lb||e.target.classList.contains('l
 
 /* research model, redrawn from the paper's framework: [column, row, label lines, fill, stroke, kind] */
 const svg=$('#svg');
-const N={E:[0,1,['Exposure to','TikTok influencers'],'#ffd6e4','#e8507f'],I:[1,1,['Imitation of','influencers'],'#e6dcff','#7b4fe0'],S:[2,1,['Social','comparison'],'#ffe9b3','#d19a1c'],B:[3,1,['Buying','intention'],'#7a1d39','#7a1d39','dep'],F:[2,0,['FOMO'],'#ffd0d0','#d7263d'],M:[2,2,['Materialism'],'#cdeee8','#1f8a7a'],G:[1.25,.38,['Gender'],'#f6f1f2','#8a7a80','mod']};
+const N={E:[0,1,['Exposure to','TikTok influencers'],'#ffd6e4','#e8507f'],I:[1,1,['Imitation of','influencers'],'#e6dcff','#7b4fe0'],S:[2,1,['Social','comparison'],'#ffe9b3','#d19a1c'],B:[3,1,['Buying','intention'],'#7a1d39','#7a1d39','dep'],F:[2,0,['FOMO'],'#ffd0d0','#d7263d'],M:[2,2,['Materialism'],'#cdeee8','#1f8a7a'],G:[1.25,.5,['Gender'],'#f6f1f2','#8a7a80','mod']};
 const EDG=[['E','I','H0'],['I','S','H1'],['I','M','H2'],['S','F','H3'],['S','B','H4'],['S','M','H5'],['B','M','H6']];
 const draw=()=>{
   const W=svg.clientWidth,H=svg.clientHeight;if(!W)return;
   const cw=W/4,rh=(H-16)/3,w=Math.min(190,cw-36),h=64;
-  const box=k=>{const[c,r]=N[k],x=cw*(c+.5),y=8+rh*(r+.5),ww=k==='G'?w*.62:w;return{x,y,l:x-ww/2,r:x+ww/2,t:y-h/2,b:y+h/2,w:ww}};
-  const port=(a,b)=>{const A=box(a),B=box(b),dx=B.x-A.x,dy=B.y-A.y;const pt=(X,s)=>{const sx=Math.abs(dx)<1?1e9:(X.w/2)/Math.abs(dx),sy=Math.abs(dy)<1?1e9:(h/2)/Math.abs(dy),k=Math.min(sx,sy);return[X.x+s*dx*k,X.y+s*dy*k]};return[pt(A,1),pt(B,-1)]};
+  const box=k=>{const[c,r]=N[k],x=cw*(c+.5),y=8+rh*(r+.5),ww=k==='G'?w*.62:w,hh=k==='G'?Math.min(44,rh-h-12):h;return{x,y,l:x-ww/2,r:x+ww/2,t:y-hh/2,b:y+hh/2,w:ww,h:hh}};
+  const port=(a,b)=>{const A=box(a),B=box(b),dx=B.x-A.x,dy=B.y-A.y;const pt=(X,s)=>{const sx=Math.abs(dx)<1?1e9:(X.w/2)/Math.abs(dx),sy=Math.abs(dy)<1?1e9:(X.h/2)/Math.abs(dy),k=Math.min(sx,sy);return[X.x+s*dx*k,X.y+s*dy*k]};return[pt(A,1),pt(B,-1)]};
   let s='<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path class="arw" d="M0 0L10 5L0 10z"/></marker><marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path class="arw2" d="M0 0L10 5L0 10z"/></marker></defs>';
   for(const[a,b,lab]of EDG){const[[x1,y1],[x2,y2]]=port(a,b);s+=`<path class="edge" d="M${x1} ${y1}L${x2} ${y2}" marker-end="url(#ar)"/>`;const hor=Math.abs(y2-y1)<Math.abs(x2-x1),mx=(x1+x2)/2,my=(y1+y2)/2;s+=`<text class="hl" x="${mx+(hor?0:10)}" y="${my+(hor?-9:5)}" text-anchor="${hor?'middle':'start'}">${lab}</text>`}
-  {const S=box('S'),F=box('F'),G=box('G'),ty=(S.t+F.b)/2;s+=`<path class="edge mod" d="M${G.r} ${G.y}L${S.x-3} ${ty}" marker-end="url(#ar2)"/><text class="hl" x="${(G.r+S.x)/2}" y="${(G.y+ty)/2-9}" text-anchor="middle" style="fill:var(--mute)">H7</text>`}
-  for(const k in N){const b=box(k),[, ,lines,fill,stroke,cls]=N[k];s+=`<g class="n ${cls||''}"><rect x="${b.l}" y="${b.t}" width="${b.w}" height="${h}" rx="14" fill="${fill}" stroke="${stroke}"/>${lines.map((ln,i)=>`<text x="${b.x}" y="${b.y+5+(i-(lines.length-1)/2)*19}" text-anchor="middle">${ln}</text>`).join('')}</g>`}
+  {const S=box('S'),G=box('G');s+=`<path class="edge mod" d="M${G.r} ${G.y}L${S.x-3} ${G.y}" marker-end="url(#ar2)"/><text class="hl" x="${(G.r+S.x)/2}" y="${G.y-9}" text-anchor="middle" style="fill:var(--mute)">H7</text>`}
+  for(const k in N){const b=box(k),[, ,lines,fill,stroke,cls]=N[k];s+=`<g class="n ${cls||''}"><rect x="${b.l}" y="${b.t}" width="${b.w}" height="${b.h}" rx="${b.h<50?11:14}" fill="${fill}" stroke="${stroke}"/>${lines.map((ln,i)=>`<text x="${b.x}" y="${b.y+5+(i-(lines.length-1)/2)*19}" text-anchor="middle">${ln}</text>`).join('')}</g>`}
   svg.innerHTML=s;
 };
 new ResizeObserver(draw).observe(svg);
